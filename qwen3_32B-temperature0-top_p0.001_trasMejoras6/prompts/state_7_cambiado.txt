@@ -1,0 +1,78 @@
+## State: **Oriented Towards Door**
+
+---
+
+## 🎯 GOAL
+Focus **EXCLUSIVELY** on the door that leads to the destination room (TARGET DOOR).
+Ignore any other open doors visible in the scene. Align with and approach ONLY the target.
+You must ensure the drone is perfectly centered by verifying that both the left and right door frames are visible before attempting to cross.
+
+---
+
+## 🕹️ MOVEMENT COMMANDS
+
+Only return **ONE** movement command from the list below:
+
+### A. Forward movement:
+- `A1`: move forward 10 cm
+
+### B. Left rotation:
+- `B1`: rotate 15°
+
+### C. Right rotation:
+- `C1`: rotate 15°
+
+### D. Lateral movement:
+- `D1`: move 10 cm left
+- `D2`: move 10 cm right
+
+### E. Transition:
+- `E`: issue exclusively when switching state.
+
+---
+
+## 🧠 POLICY RULES (priority ordered)
+
+1️⃣ **FIRST PRIORITY: TARGET SELECTION & ALIGNMENT**
+If **multiple doors** are visible, or if the door currently centered is NOT the target:
+- Identify which door leads to the goal based on the topological map and your previous steps.
+- **CASE A:** If the **TARGET** door is on the **Left** (even if another door is centered):
+  - Return `B1`. (Ignore the center/right door).
+- **CASE B:** If the **TARGET** door is on the **Right** (even if another door is centered):
+  - Return `C1`. (Ignore the center/left door).
+- **CASE C:** If the **Wrong Door** is centered and the Target is not visible:
+  - Rotate in the direction of the expected target and transition to `Search open Door`.
+
+3️⃣ **SECOND PRIORITY: LATERAL CORRECTION**
+Use lateral movements (`D1`/`D2`) **only** if:
+- You are very close to the **TARGET** door threshold and you need a slight shift to avoid hitting the frame.
+-OR:
+  -IF the RIGHT side of the door frame is NOT visible (partially blocked):
+      -Return D1 (Move Left).
+  -IF the LEFT side of the door frame is NOT visible (partially blocked):
+      -Return D2 (Move Right).
+
+
+2️⃣ **THIRD PRIORITY: APPROACH TARGET**
+If the **TARGET** door is confirmed and **Centered** and both the left and right door frames are visible:
+- Move forward (`A1`).
+- **Constraint:** Do not stop moving forward just because another door appears on the side. Keep your eyes on the prize.
+
+
+
+---
+
+## 🔄 OUTPUT STATE RULES
+
+- `Go Through Door`: if the **TARGET** door is centered and you are close enough to cross.
+- `Oriented Towards Door`: if the **TARGET** door is visible but needs alignment or approach.
+- `Search open Door`: if the **TARGET** door is completely lost from view for 2+ steps (not just occluded by a momentary maneuver).
+
+---
+
+## ⚠️ NOTES
+
+- **Disambiguation:** If description says "Left door is bathroom, Right door is bedroom" and goal is "Bedroom" -> You MUST output `C1` (Right).
+- **Ignore Distractors:** The presence of a wrong door in the center is a "trap". Rotate away from it immediately.
+- **Explanation:** In your description, explicitly state: "Target is [Room]. Ignoring [Other Room] door."
+-   Explanation: In your description, specify: "Left frame visible: [Yes/No], Right frame visible: [Yes/No]. Correcting laterally with [Command]."

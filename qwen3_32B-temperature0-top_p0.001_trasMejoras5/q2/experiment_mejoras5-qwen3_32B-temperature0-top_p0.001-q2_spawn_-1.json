@@ -1,0 +1,55 @@
+{
+  "Experiment_Info": {
+    "experiment_name": "mejoras5-qwen3_32B-temperature0-top_p0.001-q2",
+    "query": "Go to the living room or kitchen",
+    "query_id": 2,
+    "topology": {
+      "living room & kitchen": [
+        "bedroom",
+        "bathroom"
+      ],
+      "bedroom": [
+        "living room & kitchen"
+      ],
+      "bathroom": [
+        "living room & kitchen"
+      ]
+    },
+    "spawn_id": -1
+  },
+  "Step_1": {
+    "step": "1",
+    "position": "[0.  1.5 0. ]",
+    "yaw": "0.0",
+    "collision_state": "1.0",
+    "command": "E",
+    "state": "Stay on Room",
+    "room": "living room & kitchen",
+    "pred_room": "living room & kitchen",
+    "actual_room": "living room & kitchen",
+    "description": "The room has a large sofa, wooden ceiling, and a window with curtains. The door is on the left. (Rule: Room matches the user query and the task is to go to that room, so transition to Stay on Room.)",
+    "door_position": "left",
+    "goal_state": false,
+    "elapsed_time": 202.43621063232422
+  },
+  "Step_2": {
+    "step": "2",
+    "position": "[0.  1.5 0. ]",
+    "yaw": "0.0",
+    "collision_state": "1.0",
+    "command": "E",
+    "state": "Final",
+    "room": "living room & kitchen",
+    "pred_room": "living room & kitchen",
+    "actual_room": "living room & kitchen",
+    "description": "The robot is in the living room with a brown sofa, large window, and a wooden door on the left. Rule: Stay on Room requires remaining stationary.",
+    "door_position": "left",
+    "goal_state": true,
+    "elapsed_time": 27.11302161216736
+  },
+  "End_Info": {
+    "total_steps": 2,
+    "total_time": 229.54923224449158,
+    "result": "goal_reached"
+  }
+}

@@ -1,0 +1,61 @@
+python Simulator.py -a http://127.0.0.1:5001 -l -v -s 100 -q 9 -n mejoras1-qwen3_32B-temperature0-top_p0.001-q9-2
+
+[GIN] 2026/01/17 - 13:01:17 | 200 |          3m3s |       127.0.0.1 | POST     "/api/chat"
+[GIN] 2026/01/17 - 13:01:52 | 200 |   32.1439244s |       127.0.0.1 | POST     "/api/chat"
+[GIN] 2026/01/17 - 13:03:15 | 200 |         1m19s |       127.0.0.1 | POST     "/api/chat"
+[GIN] 2026/01/17 - 13:04:41 | 200 |         1m23s |       127.0.0.1 | POST     "/api/chat"
+[GIN] 2026/01/17 - 13:05:31 | 200 | 46.546610752s |       127.0.0.1 | POST     "/api/chat"
+[GIN] 2026/01/17 - 13:06:05 | 200 | 31.214098248s |       127.0.0.1 | POST     "/api/chat"
+[GIN] 2026/01/17 - 13:07:20 | 200 |         1m11s |       127.0.0.1 | POST     "/api/chat"
+[GIN] 2026/01/17 - 13:08:42 | 200 |         1m18s |       127.0.0.1 | POST     "/api/chat"
+[GIN] 2026/01/17 - 13:09:52 | 200 |          1m7s |       127.0.0.1 | POST     "/api/chat"
+[GIN] 2026/01/17 - 13:11:42 | 200 |         1m47s |       127.0.0.1 | POST     "/api/chat"
+[GIN] 2026/01/17 - 13:12:36 | 200 |   51.4522654s |       127.0.0.1 | POST     "/api/chat"
+[GIN] 2026/01/17 - 13:13:55 | 200 |         1m15s |       127.0.0.1 | POST     "/api/chat"
+[GIN] 2026/01/17 - 13:14:48 | 200 | 49.818372941s |       127.0.0.1 | POST     "/api/chat"
+[GIN] 2026/01/17 - 13:15:58 | 200 |          1m7s |       127.0.0.1 | POST     "/api/chat"
+[GIN] 2026/01/17 - 13:17:05 | 200 |          1m3s |       127.0.0.1 | POST     "/api/chat"
+[GIN] 2026/01/17 - 13:19:58 | 200 |         2m49s |       127.0.0.1 | POST     "/api/chat"
+[GIN] 2026/01/17 - 13:21:25 | 200 |         1m24s |       127.0.0.1 | POST     "/api/chat"
+[GIN] 2026/01/17 - 13:22:09 | 200 | 41.004907141s |       127.0.0.1 | POST     "/api/chat"
+[GIN] 2026/01/17 - 13:22:39 | 200 | 26.167702212s |       127.0.0.1 | POST     "/api/chat"
+[GIN] 2026/01/17 - 13:23:13 | 200 | 29.618320681s |       127.0.0.1 | POST     "/api/chat"
+[GIN] 2026/01/17 - 13:23:57 | 200 | 41.276581769s |       127.0.0.1 | POST     "/api/chat"
+[GIN] 2026/01/17 - 13:24:52 | 200 | 51.842310759s |       127.0.0.1 | POST     "/api/chat"
+[GIN] 2026/01/17 - 13:26:03 | 200 |          1m7s |       127.0.0.1 | POST     "/api/chat"
+[GIN] 2026/01/17 - 13:26:53 | 200 |   46.6202288s |       127.0.0.1 | POST     "/api/chat"
+[GIN] 2026/01/17 - 13:28:05 | 200 |          1m8s |       127.0.0.1 | POST     "/api/chat"
+[GIN] 2026/01/17 - 13:29:01 | 200 |  53.25687654s |       127.0.0.1 | POST     "/api/chat"
+[GIN] 2026/01/17 - 13:29:49 | 200 | 44.581901629s |       127.0.0.1 | POST     "/api/chat"
+[GIN] 2026/01/17 - 13:31:18 | 200 |         1m24s |       127.0.0.1 | POST     "/api/chat"
+
+
+{'room': 'living room & kitchen', 'movement': 'C1', 'state': 'Search open Door', 'description': 'Living room with sofa, window, and closed door on left. Rotating right to scan for an open door to the bathroom.', 'door_position': 'left'}
+{'room': 'living room & kitchen', 'movement': 'C1', 'state': 'Search open Door', 'description': 'The room has a brown leather sofa, two windows with white curtains, and a wooden ceiling. No door is visible. Continuing to rotate right to search for an open door.', 'door_position': 'not_visible'}
+{'room': 'living room & kitchen', 'movement': 'C1', 'state': 'Search open Door', 'description': 'In a living room with a sofa, two windows, and a TV. Rotating to the right to search for an open door to the bathroom.', 'door_position': 'not_visible'}
+{'room': 'living room & kitchen', 'movement': 'C1', 'state': 'Search open Door', 'description': 'In a living room with a sofa, TV, and window. No door visible. Continuing to rotate right to search for an open door.', 'door_position': 'not_visible'}
+{'room': 'living room & kitchen', 'movement': 'C1', 'state': 'Search open Door', 'description': 'The current view shows a window with curtains and a TV on a stand. The room is identified as the living room & kitchen. We are continuing to rotate right to search for an open door.', 'door_position': 'not_visible'}
+{'room': 'living room & kitchen', 'movement': 'C1', 'state': 'Search open Door', 'description': 'The robot is in a room with a TV on a stand and a window with curtains. No door is visible. The robot continues rotating to the right to explore the room.', 'door_position': 'not_visible'}
+{'room': 'living room & kitchen', 'movement': 'C1', 'state': 'Search open Door', 'description': 'The robot is in the living room & kitchen, facing a gray wall and a TV. No door is visible. The robot has been rotating to the right multiple times without success, so it continues rotating to the right to search for an open door.', 'door_position': 'not_visible'}
+{'room': 'unknown', 'movement': 'A1', 'state': 'Search open Door', 'description': 'A corner of a room with a gray wall and a brick wall. A small part of a TV and a wooden frame are visible. No open door is visible. The robot is moving forward to explore the room.', 'door_position': 'not_visible'}
+{'room': 'unknown', 'movement': 'B1', 'state': 'Search open Door', 'description': 'Corner with gray wall and brick wall; no open door visible. Rotating left to search for a door.', 'door_position': 'not_visible'}
+{'room': 'living room & kitchen', 'movement': 'B1', 'state': 'Search open Door', 'description': 'A gray wall and a TV on a stand. No door is visible. The robot is rotating left to continue searching for an open door (3rd priority rule: no door visible, so continue rotating in the same direction for consistency).', 'door_position': 'not_visible'}
+{'room': 'living room & kitchen', 'movement': 'B1', 'state': 'Search open Door', 'description': 'TV on a stand against a wall; no door visible. Continuing left rotation to search for an open door.', 'door_position': 'not_visible'}
+{'room': 'living room & kitchen', 'movement': 'B1', 'state': 'Search open Door', 'description': 'Window and TV visible; no door. Continuing left rotation (B1) to search for a door.', 'door_position': 'not_visible'}
+{'room': 'living room & kitchen', 'movement': 'B1', 'state': 'Search open Door', 'description': 'Room with window, TV, and wooden floor. No door visible. Continuing left rotation to search for an open door.', 'door_position': 'not_visible'}
+{'room': 'living room & kitchen', 'movement': 'B1', 'state': 'Search open Door', 'description': 'The room has a red sofa, two large windows with white curtains, and a TV on a stand. No door is visible. Continuing left rotation to search for an open door.', 'door_position': 'not_visible'}
+{'room': 'living room & kitchen', 'movement': 'B1', 'state': 'Search open Door', 'description': 'A living room with a couch and two windows. No door is visible. Continuing left rotation to search for a door.', 'door_position': 'not_visible'}
+{'room': 'living room & kitchen', 'movement': 'B1', 'state': 'Search open Door', 'description': 'Living room with sofa and window. Closed door on left. No open door visible. Applying 3rd priority: continue rotating left to search for open door.', 'door_position': 'not_visible'}
+{'room': 'living room & kitchen', 'movement': 'C1', 'state': 'Search open Door', 'description': 'The robot is in a living room with a couch, a chair, and a closed wooden door on the left. A window with curtains is on the right. No open door is visible. The robot has been rotating left for several steps and now is rotating right to explore the other side.', 'door_position': 'not_visible'}
+{'room': 'living room & kitchen', 'movement': 'C1', 'state': 'Search open Door', 'description': 'The robot is in the living room & kitchen. A closed wooden door is on the left and a window is on the right. No open door is visible. The robot continues rotating to the right to explore for an open door.', 'door_position': 'not_visible'}
+{'room': 'living room & kitchen', 'movement': 'C1', 'state': 'Search open Door', 'description': 'The robot is in a living room with a couch and two windows. No door is visible. The robot continues rotating right to search for an open door.', 'door_position': 'not_visible'}
+{'room': 'living room & kitchen', 'movement': 'C1', 'state': 'Search open Door', 'description': 'The room has a couch, two windows with curtains, and a TV. No door is visible. Continuing to rotate right to search for an open door.', 'door_position': 'not_visible'}
+{'room': 'living room & kitchen', 'movement': 'C1', 'state': 'Search open Door', 'description': 'The robot is in a room with a window on the left, a TV on a stand on the right, and a red piece of furniture in the corner. No door is visible. The robot continues rotating to the right to search for a door.', 'door_position': 'not_visible'}
+{'room': 'living room & kitchen', 'movement': 'C1', 'state': 'Search open Door', 'description': 'The robot is in a room with a TV on a stand and a window with curtains. No door is visible. The robot is continuing to rotate to the right to search for an open door.', 'door_position': 'not_visible'}
+{'room': 'living room & kitchen', 'movement': 'C1', 'state': 'Search open Door', 'description': 'The robot is facing a wall with a TV on a stand. No door is visible. The robot continues rotating to the right to search for an open door to the bathroom.', 'door_position': 'not_visible'}
+{'room': 'living room & kitchen', 'movement': 'C1', 'state': 'Search open Door', 'description': 'A gray wall and a television on a stand are visible. No door is present in the current view. Continuing to rotate right to search for an open door.', 'door_position': 'not_visible'}
+{'room': 'unknown', 'movement': 'C1', 'state': 'Search open Door', 'description': 'The robot sees a gray wall and a brick wall. No door is visible. The robot has been rotating right for multiple steps without finding a door, so it continues rotating right to explore the environment.', 'door_position': 'not_visible'}
+{'room': 'unknown', 'movement': 'C1', 'state': 'Search open Door', 'description': 'A corner with gray and brick walls; no door visible. Continuing right rotation to search for an open door.', 'door_position': 'not_visible'}
+{'room': 'unknown', 'movement': 'C1', 'state': 'Search open Door', 'description': 'The robot is facing a brick wall (fireplace) with no visible door. After 10 consecutive right rotations (15° each), the field of view has not changed significantly. Continuing to rotate right to search for an open door.', 'door_position': 'not_visible'}
+{'room': 'unknown', 'movement': 'C1', 'state': 'Search open Door', 'description': 'The robot is in a corner with a brick wall on the left and a gray wall on the right. No door is visible. The previous movement was a rotation to the right, so we continue rotating in the same direction to explore further.', 'door_position': 'not_visible'}
+

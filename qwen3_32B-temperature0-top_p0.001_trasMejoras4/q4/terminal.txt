@@ -1,0 +1,48 @@
+python Simulator.py -a http://127.0.0.1:5001 -l -v -s 100 -q 4 -n mejoras4-qwen3_32B-temperature0-top_p0.001-q4
+
+[GIN] 2026/01/18 - 16:22:09 | 200 |         1m46s |       127.0.0.1 | POST     "/api/chat"
+[GIN] 2026/01/18 - 16:22:56 | 200 | 39.697577056s |       127.0.0.1 | POST     "/api/chat"
+[GIN] 2026/01/18 - 16:23:44 | 200 | 41.432539622s |       127.0.0.1 | POST     "/api/chat"
+[GIN] 2026/01/18 - 16:24:23 | 200 | 30.593620732s |       127.0.0.1 | POST     "/api/chat"
+[GIN] 2026/01/18 - 16:26:40 | 200 |          2m9s |       127.0.0.1 | POST     "/api/chat"
+[GIN] 2026/01/18 - 16:29:30 | 200 |         2m41s |       127.0.0.1 | POST     "/api/chat"
+[GIN] 2026/01/18 - 16:31:20 | 200 |         1m47s |       127.0.0.1 | POST     "/api/chat"
+[GIN] 2026/01/18 - 16:35:08 | 200 |         3m46s |       127.0.0.1 | POST     "/api/chat"
+[GIN] 2026/01/18 - 16:36:12 | 200 | 55.766176928s |       127.0.0.1 | POST     "/api/chat"
+[GIN] 2026/01/18 - 16:36:54 | 200 | 34.540430496s |       127.0.0.1 | POST     "/api/chat"
+[GIN] 2026/01/18 - 16:37:37 | 200 |  41.86561188s |       127.0.0.1 | POST     "/api/chat"
+[GIN] 2026/01/18 - 16:38:29 | 200 | 49.181437134s |       127.0.0.1 | POST     "/api/chat"
+[GIN] 2026/01/18 - 16:39:06 | 200 | 35.480044263s |       127.0.0.1 | POST     "/api/chat"
+[GIN] 2026/01/18 - 16:40:39 | 200 |         1m30s |       127.0.0.1 | POST     "/api/chat"
+[GIN] 2026/01/18 - 16:43:30 | 200 |         2m48s |       127.0.0.1 | POST     "/api/chat"
+[GIN] 2026/01/18 - 16:44:45 | 200 |         1m12s |       127.0.0.1 | POST     "/api/chat"
+[GIN] 2026/01/18 - 16:47:21 | 200 |         2m33s |       127.0.0.1 | POST     "/api/chat"
+[GIN] 2026/01/18 - 16:48:47 | 200 |         1m22s |       127.0.0.1 | POST     "/api/chat"
+[GIN] 2026/01/18 - 16:49:28 | 200 |  39.50663572s |       127.0.0.1 | POST     "/api/chat"
+[GIN] 2026/01/18 - 16:51:35 | 200 |          2m5s |       127.0.0.1 | POST     "/api/chat"
+[GIN] 2026/01/18 - 16:52:22 | 200 | 44.147051733s |       127.0.0.1 | POST     "/api/chat"
+[GIN] 2026/01/18 - 16:53:14 | 200 | 50.062737994s |       127.0.0.1 | POST     "/api/chat"
+
+{'room': 'living room & kitchen', 'movement': 'C2', 'state': 'Search Object', 'description': "The room has a sofa, a window, and a wooden door on the left. The refrigerator is not visible. Applying Policy Rule: 'Use small forward steps or in-place rotations to scan the environment' to look for the kitchen area.", 'door_position': 'left'}
+{'room': 'living room & kitchen', 'movement': 'C2', 'state': 'Search Object', 'description': 'No refrigerator visible. Continuing right rotation (C2) to cover more area as per Second Priority: Exploration (No Object Visible) and Consistency Rule (must continue same direction).', 'door_position': 'not_visible'}
+{'room': 'living room & kitchen', 'movement': 'C2', 'state': 'Search Object', 'description': 'The refrigerator is not visible. Continuing consistent right rotation (45°) to cover the room. Applying Priority 2: Exploration (No Object Visible) - Consistency Rule.', 'door_position': 'not_visible'}
+{'room': 'living room & kitchen', 'movement': 'C2', 'state': 'Search Object', 'description': 'No refrigerator visible. Continuing right rotation (C2) as per Second Priority: Exploration (No Object Visible) rule (consistency rule: must continue same direction).', 'door_position': 'not_visible'}
+{'room': 'living room & kitchen', 'movement': 'C2', 'state': 'Search Object', 'description': 'In living room & kitchen, refrigerator not visible. Continuing right rotation to complete 360° scan (4 rotations done, 180°). Applying Priority 2: Exploration (No Object Visible) - must continue same direction rotation.', 'door_position': 'center'}
+{'room': 'living room & kitchen', 'movement': 'A1', 'state': 'Reach Object', 'description': 'The refrigerator (white cabinet) is visible and centered in the frame. Applying Priority 1: CASE A (Roughly Centered) because the object is centered and safe to approach.', 'door_position': 'left'}
+{'room': 'bathroom', 'movement': 'E', 'state': 'Search Object', 'description': 'The refrigerator is not visible in the current frame (bathroom). The object has been missing for 2+ consecutive steps. Applying Priority 4: LOST OBJECT.', 'door_position': 'left'}
+{'room': 'living room & kitchen', 'movement': 'C2', 'state': 'Search Object', 'description': 'The refrigerator is not visible. We have been rotating to the right (5 steps of 45°) and then moved forward. To complete the 360° scan, we continue rotating to the right (C2) to cover more area. Applying Priority 2: Exploration (No Object Visible) and the rule that we must complete a full 360° scan before moving forward.', 'door_position': 'left'}
+{'room': 'living room & kitchen', 'movement': 'C2', 'state': 'Search Object', 'description': 'No refrigerator visible. Continuing right rotation to cover more area (Applying Priority 2: Exploration).', 'door_position': 'not_visible'}
+{'room': 'living room & kitchen', 'movement': 'A1', 'state': 'Reach Object', 'description': 'The refrigerator is visible and centered in the frame. Applying Priority 1: CASE A (Roughly Centered) because the object is visible and centered.', 'door_position': 'right'}
+{'room': 'living room & kitchen', 'movement': 'A1', 'state': 'Reach Object', 'description': 'Refrigerator visible in the background, not close (distance > 1m) and within central 60% of frame. Applying Priority 1: FAR APPROACH to move forward.', 'door_position': 'right'}
+{'room': 'living room & kitchen', 'movement': 'A1', 'state': 'Reach Object', 'description': 'Refrigerator visible in central 60% of frame, not close. Applying Priority 1: FAR APPROACH.', 'door_position': 'right'}
+{'room': 'living room & kitchen', 'movement': 'A1', 'state': 'Reach Object', 'description': 'Refrigerator visible in the center-left of the frame, at a distance greater than 1m. Applying Priority 1: FAR APPROACH to move forward.', 'door_position': 'right'}
+{'room': 'living room & kitchen', 'movement': 'A1', 'state': 'Reach Object', 'description': 'The refrigerator is visible in the center of the frame, not touching the edges. Applying Priority 1: FAR APPROACH (Distance > 1m) because the object is visible within the central 60% of the frame and not close.', 'door_position': 'right'}
+{'room': 'living room & kitchen', 'movement': 'C1', 'state': 'Reach Object', 'description': 'The refrigerator is visible and close (less than 1m) but is slightly to the right of the image center. Applying Priority 3: Close Range Precision (object to the right of center) -> rotate right (C1).', 'door_position': 'not_visible'}
+{'room': 'living room & kitchen', 'movement': 'B1', 'state': 'Reach Object', 'description': 'The refrigerator is visible on the left edge of the frame. Applying Priority 2 (Edge Correction) because the object is touching the left edge. Rotating left to center the object.', 'door_position': 'right'}
+{'room': 'living room & kitchen', 'movement': 'B1', 'state': 'Reach Object', 'description': 'Refrigerator visible in the kitchen, slightly left of center. Applying Priority 3: Close Range Precision (object is close and not centered).', 'door_position': 'not_visible'}
+{'room': 'living room & kitchen', 'movement': 'A1', 'state': 'Reach Object', 'description': 'Refrigerator visible in the kitchen, not close (distance > 1m) and within central 60% of frame. Applying Priority 1: FAR APPROACH.', 'door_position': 'not_visible'}
+{'room': 'living room & kitchen', 'movement': 'A1', 'state': 'Reach Object', 'description': 'Refrigerator visible in the right part of the frame, not touching edges. Applying Priority 1: FAR APPROACH to move closer.', 'door_position': 'not_visible'}
+{'room': 'living room & kitchen', 'movement': 'C1', 'state': 'Reach Object', 'description': 'Refrigerator visible on the right side of the frame. Applying Third Priority: CLOSE RANGE PRECISION (object center to the right of image center) to center the object.', 'door_position': 'not_visible'}
+{'room': 'living room & kitchen', 'movement': 'E', 'state': 'Describe Object', 'description': 'Refrigerator is centered and close (less than 1m). Applying output state rule: transition to Describe Object when object is centered and visually close.', 'door_position': 'not_visible'}
+{'room': 'living room & kitchen', 'movement': 'E', 'state': 'Final', 'description': 'Refrigerator is centered in the image, large, and standing next to a stove. Applying Policy Rule: Do not move the robot. Only assess and describe the visible object in the image.', 'door_position': 'not_visible'}
+Goal reached! Ending simulation.

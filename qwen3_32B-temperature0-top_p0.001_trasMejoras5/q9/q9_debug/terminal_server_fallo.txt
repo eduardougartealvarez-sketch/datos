@@ -1,0 +1,258 @@
+^C(tfg) tfg_eugarte@yisus:~/drone-llm-main$ python server.py 
+Model:  qwen3-vl:32b
+ * Serving Flask app 'server'
+ * Debug mode: on
+WARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5001
+ * Running on http://10.25.224.146:5001
+Press CTRL+C to quit
+ 
+
+Your goal is: Find the toilet in the bathroom
+
+Current room : "unknown"
+
+Current FSM state: Recognize Room
+
+Topology: {"living room & kitchen": ["bedroom", "bathroom"], "bedroom": ["living room & kitchen"], "bathroom": ["living room & kitchen"]}
+
+Movement history: [""]
+current state: Recognize Room
+Current FSM state: Recognize Room
+ Intento 1/5 - Llamando a Ollama (Timeout: 12 min)...
+ [MÉTRICAS OLLAMA - qwen3-vl:32b]
+   - Tokens de entrada (Prompt): 4516
+   - Tokens de salida (Response): 82
+   - Tiempo total: 120.98s (Carga: 0.22s, Inferencia: 3.26s)
+   - Velocidad: 25.13 tokens/s
+------------------------------
+127.0.0.1 - - [29/Jan/2026 18:22:47] "POST /cmd_vel HTTP/1.1" 200 -
+ 
+
+Your goal is: Find the toilet in the bathroom
+
+Current room : "living room & kitchen"
+
+Current FSM state: Search open Door
+
+Topology: {"living room & kitchen": ["bedroom", "bathroom"], "bedroom": ["living room & kitchen"], "bathroom": ["living room & kitchen"]}
+
+Previous movement command: C2
+
+Movement history: ["", "C2"]
+current state: Search open Door
+Current FSM state: Search open Door
+ Intento 1/5 - Llamando a Ollama (Timeout: 12 min)...
+ [MÉTRICAS OLLAMA - qwen3-vl:32b]
+   - Tokens de entrada (Prompt): 2745
+   - Tokens de salida (Response): 75
+   - Tiempo total: 34.85s (Carga: 0.25s, Inferencia: 2.95s)
+   - Velocidad: 25.42 tokens/s
+------------------------------
+127.0.0.1 - - [29/Jan/2026 18:23:28] "POST /cmd_vel HTTP/1.1" 200 -
+ 
+
+Your goal is: Find the toilet in the bathroom
+
+Current room : "living room & kitchen"
+
+Current FSM state: Search open Door
+
+Topology: {"living room & kitchen": ["bedroom", "bathroom"], "bedroom": ["living room & kitchen"], "bathroom": ["living room & kitchen"]}
+
+Previous movement command: C2
+
+Movement history: ["", "C2", "C2"]
+current state: Search open Door
+Current FSM state: Search open Door
+ Intento 1/5 - Llamando a Ollama (Timeout: 12 min)...
+ [MÉTRICAS OLLAMA - qwen3-vl:32b]
+   - Tokens de entrada (Prompt): 2946
+   - Tokens de salida (Response): 69
+   - Tiempo total: 41.63s (Carga: 0.22s, Inferencia: 2.71s)
+   - Velocidad: 25.47 tokens/s
+------------------------------
+127.0.0.1 - - [29/Jan/2026 18:24:16] "POST /cmd_vel HTTP/1.1" 200 -
+ 
+
+Your goal is: Find the toilet in the bathroom
+
+Current room : "living room & kitchen"
+
+Current FSM state: Search open Door
+
+Topology: {"living room & kitchen": ["bedroom", "bathroom"], "bedroom": ["living room & kitchen"], "bathroom": ["living room & kitchen"]}
+
+Previous movement command: C2
+
+Movement history: ["", "C2", "C2", "C2"]
+current state: Search open Door
+Current FSM state: Search open Door
+ Intento 1/5 - Llamando a Ollama (Timeout: 12 min)...
+ [MÉTRICAS OLLAMA - qwen3-vl:32b]
+   - Tokens de entrada (Prompt): 2683
+   - Tokens de salida (Response): 76
+   - Tiempo total: 30.88s (Carga: 0.21s, Inferencia: 2.98s)
+   - Velocidad: 25.47 tokens/s
+------------------------------
+127.0.0.1 - - [29/Jan/2026 18:24:54] "POST /cmd_vel HTTP/1.1" 200 -
+ 
+
+Your goal is: Find the toilet in the bathroom
+
+Current room : "living room & kitchen"
+
+Current FSM state: Search open Door
+
+Topology: {"living room & kitchen": ["bedroom", "bathroom"], "bedroom": ["living room & kitchen"], "bathroom": ["living room & kitchen"]}
+
+Previous movement command: C2
+
+Movement history: ["", "C2", "C2", "C2", "C2"]
+current state: Search open Door
+Current FSM state: Search open Door
+ Intento 1/5 - Llamando a Ollama (Timeout: 12 min)...
+ [MÉTRICAS OLLAMA - qwen3-vl:32b]
+   - Tokens de entrada (Prompt): 5173
+   - Tokens de salida (Response): 68
+   - Tiempo total: 134.80s (Carga: 0.27s, Inferencia: 2.73s)
+   - Velocidad: 24.87 tokens/s
+------------------------------
+127.0.0.1 - - [29/Jan/2026 18:27:16] "POST /cmd_vel HTTP/1.1" 200 -
+ 
+
+Your goal is: Find the toilet in the bathroom
+
+Current room : "living room & kitchen"
+
+Current FSM state: Oriented Towards Door
+
+Topology: {"living room & kitchen": ["bedroom", "bathroom"], "bedroom": ["living room & kitchen"], "bathroom": ["living room & kitchen"]}
+
+Previous movement command: E
+
+Movement history: ["", "C2", "C2", "C2", "C2", "E"]
+current state: Oriented Towards Door
+Current FSM state: Oriented Towards Door
+ Intento 1/5 - Llamando a Ollama (Timeout: 12 min)...
+ [MÉTRICAS OLLAMA - qwen3-vl:32b]
+   - Tokens de entrada (Prompt): 5593
+   - Tokens de salida (Response): 73
+   - Tiempo total: 160.91s (Carga: 0.26s, Inferencia: 2.96s)
+   - Velocidad: 24.66 tokens/s
+------------------------------
+127.0.0.1 - - [29/Jan/2026 18:29:59] "POST /cmd_vel HTTP/1.1" 200 -
+ 
+
+Your goal is: Find the toilet in the bathroom
+
+Current room : "living room & kitchen"
+
+Current FSM state: Oriented Towards Door
+
+Topology: {"living room & kitchen": ["bedroom", "bathroom"], "bedroom": ["living room & kitchen"], "bathroom": ["living room & kitchen"]}
+
+Previous movement command: C1
+
+Movement history: ["", "C2", "C2", "C2", "C2", "E", "C1"]
+current state: Oriented Towards Door
+Current FSM state: Oriented Towards Door
+ Intento 1/5 - Llamando a Ollama (Timeout: 12 min)...
+ [MÉTRICAS OLLAMA - qwen3-vl:32b]
+   - Tokens de entrada (Prompt): 3479
+   - Tokens de salida (Response): 83
+   - Tiempo total: 70.54s (Carga: 0.26s, Inferencia: 3.31s)
+   - Velocidad: 25.08 tokens/s
+------------------------------
+127.0.0.1 - - [29/Jan/2026 18:31:12] "POST /cmd_vel HTTP/1.1" 200 -
+ 
+
+Your goal is: Find the toilet in the bathroom
+
+Current room : "living room & kitchen"
+
+Current FSM state: Oriented Towards Door
+
+Topology: {"living room & kitchen": ["bedroom", "bathroom"], "bedroom": ["living room & kitchen"], "bathroom": ["living room & kitchen"]}
+
+Previous movement command: C1
+
+Movement history: ["", "C2", "C2", "C2", "C2", "E", "C1", "C1"]
+current state: Oriented Towards Door
+Current FSM state: Oriented Towards Door
+ Intento 1/5 - Llamando a Ollama (Timeout: 12 min)...
+ [MÉTRICAS OLLAMA - qwen3-vl:32b]
+   - Tokens de entrada (Prompt): 4599
+   - Tokens de salida (Response): 66
+   - Tiempo total: 116.78s (Carga: 0.24s, Inferencia: 2.64s)
+   - Velocidad: 25.03 tokens/s
+------------------------------
+127.0.0.1 - - [29/Jan/2026 18:33:11] "POST /cmd_vel HTTP/1.1" 200 -
+ 
+
+Your goal is: Find the toilet in the bathroom
+
+Current room : "living room & kitchen"
+
+Current FSM state: Oriented Towards Door
+
+Topology: {"living room & kitchen": ["bedroom", "bathroom"], "bedroom": ["living room & kitchen"], "bathroom": ["living room & kitchen"]}
+
+Previous movement command: A1
+
+Movement history: ["", "C2", "C2", "C2", "C2", "E", "C1", "C1", "A1"]
+current state: Oriented Towards Door
+Current FSM state: Oriented Towards Door
+ Intento 1/5 - Llamando a Ollama (Timeout: 12 min)...
+ [MÉTRICAS OLLAMA - qwen3-vl:32b]
+   - Tokens de entrada (Prompt): 6716
+   - Tokens de salida (Response): 73
+   - Tiempo total: 207.14s (Carga: 0.27s, Inferencia: 2.99s)
+   - Velocidad: 24.44 tokens/s
+------------------------------
+127.0.0.1 - - [29/Jan/2026 18:36:40] "POST /cmd_vel HTTP/1.1" 200 -
+ 
+
+Your goal is: Find the toilet in the bathroom
+
+Current room : "living room & kitchen"
+
+Current FSM state: Oriented Towards Door
+
+Topology: {"living room & kitchen": ["bedroom", "bathroom"], "bedroom": ["living room & kitchen"], "bathroom": ["living room & kitchen"]}
+
+Previous movement command: B1
+
+Movement history: ["", "C2", "C2", "C2", "C2", "E", "C1", "C1", "A1", "B1"]
+current state: Oriented Towards Door
+Current FSM state: Oriented Towards Door
+ Intento 1/5 - Llamando a Ollama (Timeout: 12 min)...
+ [MÉTRICAS OLLAMA - qwen3-vl:32b]
+   - Tokens de entrada (Prompt): 3311
+   - Tokens de salida (Response): 70
+   - Tiempo total: 62.60s (Carga: 0.27s, Inferencia: 2.78s)
+   - Velocidad: 25.22 tokens/s
+------------------------------
+127.0.0.1 - - [29/Jan/2026 18:37:45] "POST /cmd_vel HTTP/1.1" 200 -
+ 
+
+Your goal is: Find the toilet in the bathroom
+
+Current room : "living room & kitchen"
+
+Current FSM state: Oriented Towards Door
+
+Topology: {"living room & kitchen": ["bedroom", "bathroom"], "bedroom": ["living room & kitchen"], "bathroom": ["living room & kitchen"]}
+
+Previous movement command: A1
+
+Movement history: ["", "C2", "C2", "C2", "C2", "E", "C1", "C1", "A1", "B1", "A1"]
+current state: Oriented Towards Door
+Current FSM state: Oriented Towards Door
+ Intento 1/5 - Llamando a Ollama (Timeout: 12 min)...
+ Error o Timeout en intento 1: Server disconnected without sending a response.
+ Reintentando llamada...
+ Intento 2/5 - Llamando a Ollama (Timeout: 12 min)...
+ Error o Timeout en intento 1: Server disconnected without sending a response.
+ Reintentando llamada...

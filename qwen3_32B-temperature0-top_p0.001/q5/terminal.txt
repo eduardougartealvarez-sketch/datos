@@ -1,0 +1,46 @@
+python Simulator.py -a http://127.0.0.1:5001 -l -v -s 100 -q 5 -n qwen3_32B-temperature0-top_p0.001-q5
+
+
+[GIN] 2025/12/27 - 14:34:36 | 200 |         1m31s |       127.0.0.1 | POST     "/api/chat"
+[GIN] 2025/12/27 - 14:36:12 | 200 |         1m33s |       127.0.0.1 | POST     "/api/chat"
+[GIN] 2025/12/27 - 14:37:20 | 200 |          1m4s |       127.0.0.1 | POST     "/api/chat"
+[GIN] 2025/12/27 - 14:40:34 | 200 |         3m10s |       127.0.0.1 | POST     "/api/chat"
+[GIN] 2025/12/27 - 14:42:16 | 200 |         1m39s |       127.0.0.1 | POST     "/api/chat"
+[GIN] 2025/12/27 - 14:43:58 | 200 |         1m39s |       127.0.0.1 | POST     "/api/chat"
+[GIN] 2025/12/27 - 14:46:34 | 200 |         2m32s |       127.0.0.1 | POST     "/api/chat"
+[GIN] 2025/12/27 - 14:48:40 | 200 |          2m2s |       127.0.0.1 | POST     "/api/chat"
+[GIN] 2025/12/27 - 14:50:18 | 200 |         1m35s |       127.0.0.1 | POST     "/api/chat"
+[GIN] 2025/12/27 - 14:53:10 | 200 |         2m42s |       127.0.0.1 | POST     "/api/chat"
+[GIN] 2025/12/27 - 14:54:25 | 200 |         1m12s |       127.0.0.1 | POST     "/api/chat"
+[GIN] 2025/12/27 - 14:55:50 | 200 |         1m21s |       127.0.0.1 | POST     "/api/chat"
+[GIN] 2025/12/27 - 14:56:57 | 200 |          1m4s |       127.0.0.1 | POST     "/api/chat"
+[GIN] 2025/12/27 - 14:57:58 | 200 | 58.043623851s |       127.0.0.1 | POST     "/api/chat"
+[GIN] 2025/12/27 - 14:59:19 | 200 |         1m17s |       127.0.0.1 | POST     "/api/chat"
+[GIN] 2025/12/27 - 15:00:47 | 200 |         1m18s |       127.0.0.1 | POST     "/api/chat"
+[GIN] 2025/12/27 - 15:02:35 | 200 |         1m45s |       127.0.0.1 | POST     "/api/chat"
+[GIN] 2025/12/27 - 15:03:41 | 200 |          1m3s |       127.0.0.1 | POST     "/api/chat"
+[GIN] 2025/12/27 - 15:05:40 | 200 |         1m55s |       127.0.0.1 | POST     "/api/chat"
+[GIN] 2025/12/27 - 15:13:53 | 500 |          8m9s |       127.0.0.1 | POST     "/api/chat"
+
+
+
+
+{'room': 'living room & kitchen', 'movement': 'C1', 'state': 'Search Object', 'description': 'A living room with a brown leather sofa, a window with white curtains, and a wooden door on the left. The kitchen area is not visible in the current view.', 'door_position': 'left'}
+{'room': 'living room & kitchen', 'movement': 'C1', 'state': 'Search Object', 'description': 'Living room with sofa and two windows; faucet not visible', 'door_position': 'not_visible'}
+{'room': 'living room & kitchen', 'movement': 'C1', 'state': 'Search Object', 'description': 'The room has a brown leather sofa, two windows with white curtains, and a TV on a stand. The kitchen area is not visible.', 'door_position': 'not_visible'}
+{'room': 'living room & kitchen', 'movement': 'B1', 'state': 'Search Object', 'description': 'The room has a couch on the left, a TV on the right, and a large window in the center. The kitchen is not visible. The door is not visible in the current view.', 'door_position': 'not_visible'}
+{'room': 'living room & kitchen', 'movement': 'C1', 'state': 'Search Object', 'description': 'The room has a brown sofa on the left, two large windows with white curtains, and a TV on the right. The kitchen area is not visible.', 'door_position': 'not_visible'}
+{'room': 'living room & kitchen', 'movement': 'B1', 'state': 'Search Object', 'description': 'The room has a couch on the left, a large window in the center, and a TV on the right. The kitchen area is not visible.', 'door_position': 'not_visible'}
+{'room': 'living room & kitchen', 'movement': 'C1', 'state': 'Search Object', 'description': 'The room has a red sofa on the left, two large windows with white curtains, and a TV on the right. The kitchen area is not visible.', 'door_position': 'not_visible'}
+{'room': 'living room & kitchen', 'movement': 'B1', 'state': 'Search Object', 'description': 'The room has a couch on the left, a TV on the right, and a window with curtains in the center. The kitchen area is not visible.', 'door_position': 'not_visible'}
+{'room': 'living room & kitchen', 'movement': 'B2', 'state': 'Search Object', 'description': 'The room has a dark red sofa on the left, two large windows with white curtains, and a TV on the right. The kitchen area is not visible.', 'door_position': 'not_visible'}
+{'room': 'living room & kitchen', 'movement': 'A1', 'state': 'Search Object', 'description': 'The robot is in a living room with a brown double door on the left, a large window with white curtains on the right, and a dark red leather sofa in the foreground. The faucet is not visible.', 'door_position': 'left'}
+{'room': 'living room & kitchen', 'movement': 'B1', 'state': 'Search Object', 'description': 'The current view shows a living room with a couch, a window with curtains, and a set of double doors. The faucet is not visible.', 'door_position': 'left'}
+{'room': 'living room & kitchen', 'movement': 'B1', 'state': 'Search Object', 'description': 'The room has a white refrigerator on the left, a wooden double door in the center, and a red couch on the right. The faucet is not visible.', 'door_position': 'center'}
+{'room': 'living room & kitchen', 'movement': 'B1', 'state': 'Search Object', 'description': 'The robot is in a kitchen with a stove, refrigerator, and a table on the left. A set of double doors is visible on the right. The faucet is not visible in the current view.', 'door_position': 'right'}
+{'room': 'living room & kitchen', 'movement': 'B1', 'state': 'Search Object', 'description': 'Kitchen with stove, refrigerator, and table; window with patterned tile on left; sink and faucet not visible; door on right.', 'door_position': 'right'}
+{'room': 'living room & kitchen', 'movement': 'B2', 'state': 'Search Object', 'description': 'Kitchen with dining table, stove, and refrigerator visible; sink and faucet not in view.', 'door_position': 'not_visible'}
+{'room': 'living room & kitchen', 'movement': 'A1', 'state': 'Search Object', 'description': 'The room has a table, chairs, a cabinet, and a window with patterned tiles. The faucet is not visible. The robot is moving forward to explore the kitchen area.', 'door_position': 'not_visible'}
+{'room': 'living room & kitchen', 'movement': 'C1', 'state': 'Search Object', 'description': 'The kitchen counter with a sink and faucet is visible in the background, partially obscured by a table and chair. The faucet is to the right of the center. A set of white double doors is on the left.', 'door_position': 'left'}
+{'room': 'living room & kitchen', 'movement': 'B1', 'state': 'Search Object', 'description': 'The robot is in a kitchen area with a counter, patterned tile backsplash, and a large window. The counter has a white surface and a gray cabinet section. No faucet is visible in the current view.', 'door_position': 'not_visible'}
+{'room': 'living room & kitchen', 'movement': 'C1', 'state': 'Reach Object', 'description': 'Kitchen counter with faucet visible, not centered. Two white doors on left.', 'door_position': 'left'}

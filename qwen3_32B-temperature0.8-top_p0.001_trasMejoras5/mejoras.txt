@@ -1,0 +1,2 @@
+cmabiar tmperature a 0.8
+

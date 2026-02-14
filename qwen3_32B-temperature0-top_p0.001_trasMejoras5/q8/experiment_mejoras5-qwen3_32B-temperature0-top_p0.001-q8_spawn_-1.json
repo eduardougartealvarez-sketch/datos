@@ -1,0 +1,95 @@
+{
+  "Experiment_Info": {
+    "experiment_name": "mejoras5-qwen3_32B-temperature0-top_p0.001-q8",
+    "query": "Find the sink in the bathroom",
+    "query_id": 8,
+    "topology": {
+      "living room & kitchen": [
+        "bedroom",
+        "bathroom"
+      ],
+      "bedroom": [
+        "living room & kitchen"
+      ],
+      "bathroom": [
+        "living room & kitchen"
+      ]
+    },
+    "spawn_id": -1
+  },
+  "Step_1": {
+    "step": "1",
+    "position": "[0.  1.5 0. ]",
+    "yaw": "0.0",
+    "collision_state": "1.0",
+    "command": "B3",
+    "state": "Search open Door",
+    "room": "living room & kitchen",
+    "pred_room": "living room & kitchen",
+    "actual_room": "living room & kitchen",
+    "description": "Living room with sofa, window, and a wooden door on the left. Room identified as 'living room & kitchen' (topology).",
+    "door_position": "left",
+    "goal_state": false,
+    "elapsed_time": 130.59831428527832
+  },
+  "Step_2": {
+    "step": "2",
+    "position": "[0.  1.5 0. ]",
+    "yaw": "270.00153",
+    "collision_state": "1.0",
+    "command": "B2",
+    "state": "Search open Door",
+    "room": "living room & kitchen",
+    "pred_room": "living room & kitchen",
+    "actual_room": "living room & kitchen",
+    "description": "kitchen with sink and dining table, no open door visible (Rule 3)",
+    "door_position": "not_visible",
+    "goal_state": false,
+    "elapsed_time": 41.80744481086731
+  },
+  "Step_3": {
+    "step": "3",
+    "position": "[0.  1.5 0. ]",
+    "yaw": "225.00246",
+    "collision_state": "1.0",
+    "command": "B2",
+    "state": "Search open Door",
+    "room": "living room & kitchen",
+    "pred_room": "living room & kitchen",
+    "actual_room": "living room & kitchen",
+    "description": "The current room has a visible open door to the bedroom on the left, but the goal is the bathroom. The bathroom door is not visible. Continue scanning with a door that is not the one we want, we continue scanning. (Rule 3)",
+    "door_position": "left",
+    "goal_state": false,
+    "elapsed_time": 263.3377287387848
+  },
+  "Step_4": {
+    "step": "4",
+    "position": "[0.  1.5 0. ]",
+    "yaw": "180.00336",
+    "collision_state": "1.0",
+    "command": "E",
+    "state": "Oriented Towards Door",
+    "room": "living room & kitchen",
+    "pred_room": "living room & kitchen",
+    "actual_room": "living room & kitchen",
+    "description": "Open door on the right leads to a room with checkered flooring (bathroom). The goal room (bathroom) is visible beyond the door. Rule 2: if it is the goal room, switch to Oriented Towards Door with E.",
+    "door_position": "right",
+    "goal_state": false,
+    "elapsed_time": 102.81792092323303
+  },
+  "Step_5": {
+    "step": "5",
+    "position": "[0.  1.5 0. ]",
+    "yaw": "180.00336",
+    "collision_state": "1.0",
+    "command": "C1",
+    "state": "Oriented Towards Door",
+    "room": "living room & kitchen",
+    "pred_room": "living room & kitchen",
+    "actual_room": "living room & kitchen",
+    "description": "Two doors: center (bedroom), right (bathroom). Target is bathroom. Ignoring bedroom door (center). (Rule 1B)",
+    "door_position": "right",
+    "goal_state": false,
+    "elapsed_time": 164.97277641296387
+  }
+}

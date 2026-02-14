@@ -1,0 +1,31 @@
+
+
+Cambia de habitacion solo haciendo rotaciones, hay que poner si que si no hace movimientos como a o d la habitacion tiene que ser la misma.
+En q4 mientras giraba paso a Reach object sin detectar el objeto
+En q6 y q7 cambio a oriented toward door porq se creia que estaba en el baño y tenia que ir baño-living-bedroom
+
+{'room': 'living room & kitchen', 'movement': 'B2', 'state': 'Search open Door', 'description': 'kitchen area with dining table, cabinets, and a large window; no open door visible. Applying Priority 3: Continue rotating in the same direction (left) to complete 360° scan.', 'door_position': 'not_visible'}
+{'room': 'bathroom', 'movement': 'E', 'state': 'Oriented Towards Door', 'description': 'Open door on left leads to living room & kitchen (which is directly connected to the goal room bedroom). Applying Priority 2: Direct connection to goal room.', 'door_position': 'left'}
+
+
+0 "Go to the bathroom",                                      ->  5 Timeouts (Pintaba Bien)
+1 "Go to the bedroom",                                       ->  Logrado
+2 "Go to the living room or kitchen",                        ->  Logrado
+3 "Find the TV in the living room",                          ->  Logrado
+4 "Find the refrigerator in the living room or kitchen",     ->  Logrado
+5 "Find the faucet in the living room or kitchen",           ->  Llegó pero cuando estaba cerca se creia que estaba en el baño
+6 "Find the mirror in the bedroom",                          ->  Parado porque cambió de hab y entro en oriented towadrs door
+7 "Find the cabinet in the bedroom",                         ->  Parado porque cambió de hab y entro en oriented towards door
+8 "Find the sink in the bathroom",                           ->  5 Timeouts (Pintaba Bien)
+9 "Find the toilet in the bathroom"                          ->  5 Timeouts (Pintaba Bien)
+
+
+MEJORAS:_______________________________
+
+Añadir esto para que no cambie de hab solo con rotaciones en system:
+
+- Identify the **room the robot is currently in**.
+- **CRITICAL PERSISTENCE RULE:** If the previous movement was a ROTATION (`B` or `C`) or a small lateral shift (`D`), the room **CANNOT change** from the previous state.
+- You must return the same room name as before, even if the current view is ambiguous (e.g., a blank wall), unless you have clearly crossed a door threshold.
+- Only return `"unknown"` if you have absolutely no context from previous steps.
+- You can only change the room if you are in state: Recognize room

@@ -1,0 +1,36 @@
+(tfg) edu@edu:~/Escritorio/tfg/drone-llm-main$ python prueba_bug.py 
+ Cargando imagen: fotos/fallo.jpg
+Enviando petición a http://127.0.0.1:5001/cmd_vel ... (Paciencia, timeout de 12 min)
+
+{
+    "room": "living room & kitchen",
+    "movement": "A1",
+    "state": "Oriented Towards Door",
+    "description": "In the living room, the bathroom door (checkered) is centered. Target is bathroom. Ignoring bedroom door (on left). Rule 2: A1.",
+    "door_position": "center"
+}
+(tfg) edu@edu:~/Escritorio/tfg/drone-llm-main$ 
+(tfg) edu@edu:~/Escritorio/tfg/drone-llm-main$ python prueba_bug.py 
+ Cargando imagen: fotos/fallo.jpg
+Enviando petición a http://127.0.0.1:5001/cmd_vel ... (Paciencia, timeout de 12 min)
+
+
+{
+    "room": "living room & kitchen",
+    "movement": "A1",
+    "state": "Oriented Towards Door",
+    "description": "The target door (bathroom) is centered. The left door (bedroom) is visible but ignored. Rule 2: Move forward to the target door.",
+    "door_position": "center"
+}
+(tfg) edu@edu:~/Escritorio/tfg/drone-llm-main$ python prueba_bug.py 
+ Cargando imagen: fotos/fallo.jpg
+Enviando petición a http://127.0.0.1:5001/cmd_vel ... (Paciencia, timeout de 12 min)
+
+{
+    "room": "living room & kitchen",
+    "movement": "A1",
+    "state": "Oriented Towards Door",
+    "description": "The target door (bathroom) is centered. The left door (bedroom) is visible but ignored. Rule 2: Move forward to the target door.",
+    "door_position": "center"
+}
+(tfg) edu@edu:~/Escritorio/tfg/drone-llm-main$ 

@@ -1,0 +1,42 @@
+python Simulator.py -a http://127.0.0.1:5001 -l -v -s 100 -q 1 -n mejoras4-qwen3_32B-temperature0-top_p0.001-q1
+
+[GIN] 2026/01/18 - 13:55:52 | 200 |          2m7s |       127.0.0.1 | POST     "/api/chat"
+[GIN] 2026/01/18 - 13:56:48 | 200 | 48.455192194s |       127.0.0.1 | POST     "/api/chat"
+[GIN] 2026/01/18 - 13:57:28 | 200 | 32.117261674s |       127.0.0.1 | POST     "/api/chat"
+[GIN] 2026/01/18 - 14:02:43 | 200 |          5m7s |       127.0.0.1 | POST     "/api/chat"
+[GIN] 2026/01/18 - 14:04:37 | 200 |         1m46s |       127.0.0.1 | POST     "/api/chat"
+[GIN] 2026/01/18 - 14:08:17 | 200 |         3m38s |       127.0.0.1 | POST     "/api/chat"
+[GIN] 2026/01/18 - 14:14:19 | 500 |          6m0s |       127.0.0.1 | POST     "/api/chat"
+[GIN] 2026/01/18 - 14:18:42 | 200 |         4m20s |       127.0.0.1 | POST     "/api/chat"
+[GIN] 2026/01/18 - 14:21:35 | 200 |         2m50s |       127.0.0.1 | POST     "/api/chat"
+[GIN] 2026/01/18 - 14:25:13 | 200 |         3m35s |       127.0.0.1 | POST     "/api/chat"
+[GIN] 2026/01/18 - 14:31:16 | 500 |          6m0s |       127.0.0.1 | POST     "/api/chat"
+[GIN] 2026/01/18 - 14:35:34 | 200 |         4m15s |       127.0.0.1 | POST     "/api/chat"
+[GIN] 2026/01/18 - 14:38:31 | 200 |         2m55s |       127.0.0.1 | POST     "/api/chat"
+[GIN] 2026/01/18 - 14:43:05 | 200 |         4m30s |       127.0.0.1 | POST     "/api/chat"
+[GIN] 2026/01/18 - 14:44:22 | 200 |         1m15s |       127.0.0.1 | POST     "/api/chat"
+[GIN] 2026/01/18 - 14:46:04 | 200 |         1m39s |       127.0.0.1 | POST     "/api/chat"
+[GIN] 2026/01/18 - 14:46:58 | 200 |  45.32209509s |       127.0.0.1 | POST     "/api/chat"
+[GIN] 2026/01/18 - 14:47:46 | 200 | 46.130441474s |       127.0.0.1 | POST     "/api/chat"
+
+{'room': 'living room & kitchen', 'movement': 'B2', 'state': 'Search open Door', 'description': "The room contains a sofa, a window, and a wooden door on the left. The room is identified as 'living room & kitchen'. Since the goal is to go to the bedroom and we are not in the bedroom, we transition to 'Search open Door'. Applying Policy Rule: 'Use small forward steps or in-place rotations to scan the environment' to get a better view of the door on the left.", 'door_position': 'left'}
+{'room': 'living room & kitchen', 'movement': 'B2', 'state': 'Search open Door', 'description': 'Applying Priority 3: Continue rotating left (B2) to complete 360° scan as no open door is visible and previous movement was a left rotation.', 'door_position': 'not_visible'}
+{'room': 'living room & kitchen', 'movement': 'B2', 'state': 'Search open Door', 'description': 'Dining table and kitchen cabinets visible, no open door in sight. Applying Priority 3: Continue rotating to complete 360° scan.', 'door_position': 'not_visible'}
+{'room': 'unknown', 'movement': 'B2', 'state': 'Search open Door', 'description': 'No open door visible; continuing exploration with 45° left rotation to scan for potential doorways. Applying Priority 3: Standard exploration using rotations to complete 360° scan before moving forward.', 'door_position': 'not_visible'}
+{'room': 'living room & kitchen', 'movement': 'E', 'state': 'Oriented Towards Door', 'description': 'Open door in center leads to bedroom (goal room). Applying Priority 2: Goal room identified, so transition to Oriented Towards Door.', 'door_position': 'center'}
+{'room': 'living room & kitchen', 'movement': 'A1', 'state': 'Oriented Towards Door', 'description': 'In living room & kitchen. Target door (bedroom) is centered. Ignoring bathroom door on right. Applying Priority 2: Approach Target.', 'door_position': 'center'}
+{'room': 'living room & kitchen', 'movement': 'B1', 'state': 'Oriented Towards Door', 'description': 'In living room & kitchen. Target door (bedroom) is on the left (not visible). Ignoring bathroom door (on right). Applying Priority 1: Alignment (CASE A) to rotate left.', 'door_position': 'right'}
+{'room': 'living room & kitchen', 'movement': 'C1', 'state': 'Oriented Towards Door', 'description': 'The robot is in the living room & kitchen. The target door (to the bedroom) is on the right. The bathroom door is closed and not considered. Applying Priority 1: Alignment because the target door is on the right.', 'door_position': 'right'}
+{'room': 'living room & kitchen', 'movement': 'B1', 'state': 'Oriented Towards Door', 'description': 'Target is bedroom. Ignoring bathroom door. Applying Priority 1: Alignment because the target door is on the left.', 'door_position': 'left'}
+{'room': 'living room & kitchen', 'movement': 'A1', 'state': 'Oriented Towards Door', 'description': 'In the living room & kitchen, the open passage to the bedroom (target) is centered. Target is bedroom. Ignoring bathroom door (on right). Applying Priority 2: Approach Target.', 'door_position': 'center'}
+{'room': 'living room & kitchen', 'movement': 'C1', 'state': 'Oriented Towards Door', 'description': 'In living room & kitchen. Target door (to bedroom) is on the right. Applying Priority 1: CASE B (target door on right).', 'door_position': 'right'}
+{'room': 'living room & kitchen', 'movement': 'A1', 'state': 'Go Through Door', 'description': 'The target door (to the bedroom) is centered. Applying Priority 2: Approach Target because the target door is centered and we are close enough to cross.', 'door_position': 'center'}
+{'room': 'living room & kitchen', 'movement': 'A1', 'state': 'Position in the center of room', 'description': 'View through a centered open door into the bedroom. The door is fully visible and dominant in the center. Applying Go Through Door policy rule: A1 is allowed because the door is clearly open, fully visible and centered.', 'door_position': 'center'}
+{'room': 'bedroom', 'movement': 'A3', 'state': 'Recognize Room', 'description': 'Bedroom with bed, chair, and window. Door on right. Moving forward to center. Applying goal: Move to the center of the room.', 'door_position': 'right'}
+{'room': 'bedroom', 'movement': 'E', 'state': 'Stay on Room', 'description': "A bedroom with a bed, nightstand, chair, and window. The room is clearly a bedroom. Applying the policy rule: 'If the room matches the user query and the task is to go to that room transition.'", 'door_position': 'not_visible'}
+{'room': 'bedroom', 'movement': 'E', 'state': 'Final', 'description': "The robot is in the bedroom with a bed, nightstand, and chair visible. Applying the policy rule: 'Only issue the stop command (E) to remain idle' (from the Stay on Room state).", 'door_position': 'not_visible'}
+Goal reached! Ending simulation.
+Logs saved to experiment_mejoras4-qwen3_32B-temperature0-top_p0.001-q1_spawn_-1.json
+Video saved to videos/experiment_mejoras4-qwen3_32B-temperature0-top_p0.001-q1_spawn_-1.mp4
+Video (back) saved to videos/experiment_mejoras4-qwen3_32B-temperature0-top_p0.001-q1_spawn_-1_back.mp4
+(tfg) edu@edu:~/Escritor

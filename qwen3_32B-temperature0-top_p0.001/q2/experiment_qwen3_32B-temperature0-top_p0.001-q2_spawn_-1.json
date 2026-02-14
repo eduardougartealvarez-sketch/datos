@@ -1,0 +1,53 @@
+{
+  "Experiment_Info": {
+    "experiment_name": "qwen3_32B-temperature0-top_p0.001-q2",
+    "query": "Go to the living room or kitchen",
+    "query_id": 2,
+    "topology": {
+      "living room & kitchen": [
+        "bedroom",
+        "bathroom"
+      ],
+      "bedroom": [
+        "living room & kitchen"
+      ],
+      "bathroom": [
+        "living room & kitchen"
+      ]
+    },
+    "spawn_id": -1
+  },
+  "Step_1": {
+    "step": "1",
+    "position": "[0.  1.5 0. ]",
+    "yaw": "0.0",
+    "collision_state": "1.0",
+    "command": "C1",
+    "state": "Stay on Room",
+    "room": "living room & kitchen",
+    "pred_room": "living room & kitchen",
+    "description": "A living room with a dark brown leather sofa, a large window with white curtains, and a wooden door on the left. The room has a wooden ceiling and floor.",
+    "door_position": "left",
+    "goal_state": false,
+    "elapsed_time": 130.7578558921814
+  },
+  "Step_2": {
+    "step": "2",
+    "position": "[0.  1.5 0. ]",
+    "yaw": "14.999727",
+    "collision_state": "1.0",
+    "command": "E",
+    "state": "Final",
+    "room": "living room & kitchen",
+    "pred_room": "living room & kitchen",
+    "description": "The room has a large brown sofa, two windows with white curtains, and a wooden ceiling. The robot is stationary in the center of the room.",
+    "door_position": "not_visible",
+    "goal_state": true,
+    "elapsed_time": 21.381053686141968
+  },
+  "End_Info": {
+    "total_steps": 2,
+    "total_time": 152.13890957832336,
+    "result": "goal_reached"
+  }
+}

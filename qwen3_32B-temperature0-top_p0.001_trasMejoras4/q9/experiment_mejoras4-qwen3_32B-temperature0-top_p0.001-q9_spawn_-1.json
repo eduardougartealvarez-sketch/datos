@@ -1,0 +1,104 @@
+{
+  "Experiment_Info": {
+    "experiment_name": "mejoras4-qwen3_32B-temperature0-top_p0.001-q9",
+    "query": "Find the toilet in the bathroom",
+    "query_id": 9,
+    "topology": {
+      "living room & kitchen": [
+        "bedroom",
+        "bathroom"
+      ],
+      "bedroom": [
+        "living room & kitchen"
+      ],
+      "bathroom": [
+        "living room & kitchen"
+      ]
+    },
+    "spawn_id": -1
+  },
+  "Step_1": {
+    "step": "1",
+    "position": "[0.  1.5 0. ]",
+    "yaw": "0.0",
+    "collision_state": "1.0",
+    "command": "B2",
+    "state": "Search open Door",
+    "room": "living room & kitchen",
+    "pred_room": "living room & kitchen",
+    "description": "A living room with a sofa, window, and a closed door on the left. Rotating left to scan for an open door (Applying Policy Rule: Try to maximize field of view coverage).",
+    "door_position": "left",
+    "goal_state": false,
+    "elapsed_time": 230.96305656433105
+  },
+  "Step_2": {
+    "step": "2",
+    "position": "[0.  1.5 0. ]",
+    "yaw": "315.0008",
+    "collision_state": "1.0",
+    "command": "B2",
+    "state": "Search open Door",
+    "room": "living room & kitchen",
+    "pred_room": "living room & kitchen",
+    "description": "In living room & kitchen, kitchen area visible with closed double doors on right (not open). Continuing left rotation to scan for open door (Applying Priority 3: continue rotating in the same direction for consistency).",
+    "door_position": "not_visible",
+    "goal_state": false,
+    "elapsed_time": 43.012030363082886
+  },
+  "Step_3": {
+    "step": "3",
+    "position": "[0.  1.5 0. ]",
+    "yaw": "270.00153",
+    "collision_state": "1.0",
+    "command": "B2",
+    "state": "Search open Door",
+    "room": "living room & kitchen",
+    "pred_room": "living room & kitchen",
+    "description": "Applying Priority 3: Continue rotating to complete 360\u00b0 scan (no door visible).",
+    "door_position": "not_visible",
+    "goal_state": false,
+    "elapsed_time": 41.38295865058899
+  },
+  "Step_4": {
+    "step": "4",
+    "position": "[0.  1.5 0. ]",
+    "yaw": "225.00246",
+    "collision_state": "1.0",
+    "command": "B2",
+    "state": "Search open Door",
+    "room": "living room & kitchen",
+    "pred_room": "unknown",
+    "description": "No open door visible; continuing exploration with 45\u00b0 left rotation to scan for potential doorways. Applying Priority 3: Standard exploration using rotations to complete 360\u00b0 scan before moving forward.",
+    "door_position": "not_visible",
+    "goal_state": false,
+    "elapsed_time": 289.7017936706543
+  },
+  "Step_5": {
+    "step": "5",
+    "position": "[0.  1.5 0. ]",
+    "yaw": "180.00336",
+    "collision_state": "1.0",
+    "command": "E",
+    "state": "Oriented Towards Door",
+    "room": "living room & kitchen",
+    "pred_room": "living room & kitchen",
+    "description": "Open door to the bathroom (goal room) visible on the right. Applying Priority 2: The door leads to the goal room (bathroom) so we switch to Oriented Towards Door.",
+    "door_position": "right",
+    "goal_state": false,
+    "elapsed_time": 100.85689735412598
+  },
+  "Step_6": {
+    "step": "6",
+    "position": "[0.  1.5 0. ]",
+    "yaw": "180.00336",
+    "collision_state": "1.0",
+    "command": "C1",
+    "state": "Oriented Towards Door",
+    "room": "living room & kitchen",
+    "pred_room": "living room & kitchen",
+    "description": "Target is bathroom. Ignoring bedroom door (centered). Applying Priority 1: Alignment because target door is on the right.",
+    "door_position": "center",
+    "goal_state": false,
+    "elapsed_time": 133.90587496757507
+  }
+}

@@ -1,0 +1,202 @@
+{
+  "Experiment_Info": {
+    "experiment_name": "mejoras1-qwen3_32B-temperature0-top_p0.001-q4-2.1",
+    "query": "Find the refrigerator in the living room or kitchen",
+    "query_id": 4,
+    "topology": {
+      "living room & kitchen": [
+        "bedroom",
+        "bathroom"
+      ],
+      "bedroom": [
+        "living room & kitchen"
+      ],
+      "bathroom": [
+        "living room & kitchen"
+      ]
+    },
+    "spawn_id": -1
+  },
+  "Step_1": {
+    "step": "1",
+    "position": "[0.  1.5 0. ]",
+    "yaw": "0.0",
+    "collision_state": "1.0",
+    "command": "C1",
+    "state": "Search Object",
+    "room": "living room & kitchen",
+    "pred_room": "living room & kitchen",
+    "description": "The room contains a dark red sofa, a large window with white curtains, and a wooden door on the left. The ceiling has wooden beams. The room is identified as the living room & kitchen. Rotating right to search for the kitchen area and refrigerator.",
+    "door_position": "left",
+    "goal_state": false,
+    "elapsed_time": 99.92533564567566
+  },
+  "Step_2": {
+    "step": "2",
+    "position": "[0.  1.5 0. ]",
+    "yaw": "14.999727",
+    "collision_state": "1.0",
+    "command": "C1",
+    "state": "Search Object",
+    "room": "living room & kitchen",
+    "pred_room": "living room & kitchen",
+    "description": "Living room with a dark red sofa, two windows with white curtains, and wooden ceiling. Refrigerator not visible. Continuing right rotation to explore the room as per consistency rule (previous movement was C1).",
+    "door_position": "not_visible",
+    "goal_state": false,
+    "elapsed_time": 22.170802116394043
+  },
+  "Step_3": {
+    "step": "3",
+    "position": "[0.  1.5 0. ]",
+    "yaw": "29.999462",
+    "collision_state": "1.0",
+    "command": "C1",
+    "state": "Search Object",
+    "room": "living room & kitchen",
+    "pred_room": "living room & kitchen",
+    "description": "Living room with sofa, windows, and TV. Refrigerator not visible. Continuing right rotation (C1) to maintain consistent scan direction.",
+    "door_position": "not_visible",
+    "goal_state": false,
+    "elapsed_time": 65.9620292186737
+  },
+  "Step_4": {
+    "step": "4",
+    "position": "[0.  1.5 0. ]",
+    "yaw": "44.999203",
+    "collision_state": "1.0",
+    "command": "C1",
+    "state": "Search Object",
+    "room": "living room & kitchen",
+    "pred_room": "living room & kitchen",
+    "description": "Living room with window, TV, and red sofa. Refrigerator not visible. Continuing right rotation scan (15\u00b0) to cover more area.",
+    "door_position": "not_visible",
+    "goal_state": false,
+    "elapsed_time": 38.39287996292114
+  },
+  "Step_5": {
+    "step": "5",
+    "position": "[0.  1.5 0. ]",
+    "yaw": "59.998962",
+    "collision_state": "1.0",
+    "command": "C1",
+    "state": "Search Object",
+    "room": "living room & kitchen",
+    "pred_room": "living room & kitchen",
+    "description": "The room has a large window with white curtains, a flat-screen TV on a wooden stand, and a concrete wall. The refrigerator is not visible. Continuing right rotation scan to cover more of the room.",
+    "door_position": "not_visible",
+    "goal_state": false,
+    "elapsed_time": 31.93684959411621
+  },
+  "Step_6": {
+    "step": "6",
+    "position": "[0.  1.5 0. ]",
+    "yaw": "74.998726",
+    "collision_state": "1.0",
+    "command": "C1",
+    "state": "Search Object",
+    "room": "living room & kitchen",
+    "pred_room": "living room & kitchen",
+    "description": "TV on a stand, window with white curtains, gray wall. Refrigerator not visible. Continuing right rotation to scan the room.",
+    "door_position": "not_visible",
+    "goal_state": false,
+    "elapsed_time": 46.717727184295654
+  },
+  "Step_7": {
+    "step": "7",
+    "position": "[0.  1.5 0. ]",
+    "yaw": "89.99847",
+    "collision_state": "1.0",
+    "command": "C1",
+    "state": "Search Object",
+    "room": "living room & kitchen",
+    "pred_room": "living room & kitchen",
+    "description": "Gray wall and TV stand visible; refrigerator not found. Continuing right rotation (C1) to explore the room per consistency rule.",
+    "door_position": "not_visible",
+    "goal_state": false,
+    "elapsed_time": 58.12612199783325
+  },
+  "Step_8": {
+    "step": "8",
+    "position": "[0.  1.5 0. ]",
+    "yaw": "104.99818",
+    "collision_state": "1.0",
+    "command": "C1",
+    "state": "Search Object",
+    "room": "living room & kitchen",
+    "pred_room": "living room & kitchen",
+    "description": "The robot sees a gray wall on the left and a brick wall on the right. The refrigerator is not visible. Continuing right rotation to scan the room as per the consistency rule (previous movement was a right rotation).",
+    "door_position": "not_visible",
+    "goal_state": false,
+    "elapsed_time": 63.481201171875
+  },
+  "Step_9": {
+    "step": "9",
+    "position": "[0.  1.5 0. ]",
+    "yaw": "119.99785",
+    "collision_state": "1.0",
+    "command": "C1",
+    "state": "Search Object",
+    "room": "living room & kitchen",
+    "pred_room": "living room & kitchen",
+    "description": "Corner of room with brick wall (right) and gray wall (left); refrigerator not visible; continuing right rotation scan to cover more area.",
+    "door_position": "not_visible",
+    "goal_state": false,
+    "elapsed_time": 47.43500328063965
+  },
+  "Step_10": {
+    "step": "10",
+    "position": "[0.  1.5 0. ]",
+    "yaw": "134.99754",
+    "collision_state": "1.0",
+    "command": "C1",
+    "state": "Search Object",
+    "room": "living room & kitchen",
+    "pred_room": "living room & kitchen",
+    "description": "The robot is facing a brick fireplace. The refrigerator is not visible. Continuing right rotation scan to cover more of the room.",
+    "door_position": "not_visible",
+    "goal_state": false,
+    "elapsed_time": 48.320186614990234
+  },
+  "Step_11": {
+    "step": "11",
+    "position": "[0.  1.5 0. ]",
+    "yaw": "149.99724",
+    "collision_state": "1.0",
+    "command": "C1",
+    "state": "Search Object",
+    "room": "living room & kitchen",
+    "pred_room": "living room & kitchen",
+    "description": "Brick fireplace on left, open view to a room with window and small table; refrigerator not visible. Continuing right rotation to scan the room.",
+    "door_position": "not_visible",
+    "goal_state": false,
+    "elapsed_time": 53.52886700630188
+  },
+  "Step_12": {
+    "step": "12",
+    "position": "[0.  1.5 0. ]",
+    "yaw": "164.99693",
+    "collision_state": "1.0",
+    "command": "C1",
+    "state": "Search Object",
+    "room": "living room & kitchen",
+    "pred_room": "living room & kitchen",
+    "description": "Brick wall and fireplace on left, gray wall in center, view into bedroom with chair and window, and an open door on the right. Refrigerator not visible. Continuing right rotation to scan the room as per consistency rule (10 previous right rotations).",
+    "door_position": "right",
+    "goal_state": false,
+    "elapsed_time": 51.30886721611023
+  },
+  "Step_13": {
+    "step": "13",
+    "position": "[0.  1.5 0. ]",
+    "yaw": "179.99664",
+    "collision_state": "1.0",
+    "command": "C1",
+    "state": "Search Object",
+    "room": "living room & kitchen",
+    "pred_room": "living room & kitchen",
+    "description": "The robot is in the living room & kitchen. The view shows a bedroom (with a window, chair, and table) in the center and a bathroom (with checkered floor) on the right. The refrigerator is not visible. Continuing right rotation to scan the room.",
+    "door_position": "center",
+    "goal_state": false,
+    "elapsed_time": 235.71986389160156
+  }
+}

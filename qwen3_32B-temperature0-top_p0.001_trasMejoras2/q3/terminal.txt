@@ -1,0 +1,21 @@
+python Simulator.py -a http://127.0.0.1:5001 -l -v -s 100 -q 3 -n mejoras1-qwen3_32B-temperature0-top_p0.001-q3-2
+
+
+[GIN] 2026/01/10 - 14:12:34 | 200 |          2m8s |       127.0.0.1 | POST     "/api/chat"
+[GIN] 2026/01/10 - 14:13:09 | 200 | 31.900581236s |       127.0.0.1 | POST     "/api/chat"
+time=2026-01-10T14:17:54.227+01:00 level=WARN source=runner.go:186 msg="truncating input prompt" limit=8192 prompt=8415 keep=4 new=8192
+[GIN] 2026/01/10 - 14:18:06 | 200 |         4m53s |       127.0.0.1 | POST     "/api/chat"
+[GIN] 2026/01/10 - 14:22:53 | 200 |         4m43s |       127.0.0.1 | POST     "/api/chat"
+[GIN] 2026/01/10 - 14:26:39 | 200 |         3m43s |       127.0.0.1 | POST     "/api/chat"
+[GIN] 2026/01/10 - 14:27:33 | 200 | 52.162292633s |       127.0.0.1 | POST     "/api/chat"
+[GIN] 2026/01/10 - 14:27:51 | 200 | 15.878641287s |       127.0.0.1 | POST     "/api/chat"
+
+
+{'room': 'living room & kitchen', 'movement': 'C1', 'state': 'Search Object', 'description': 'Living room with sofa, window, and left door. TV not visible. Rotating right to scan for TV.', 'door_position': 'left'}
+{'room': 'living room & kitchen', 'movement': 'C1', 'state': 'Search Object', 'description': 'A living room with a dark red sofa and two windows with white curtains. The TV is not visible. Continuing right rotation to scan the room.', 'door_position': 'not_visible'}
+{'room': 'living room & kitchen', 'movement': 'C1', 'state': 'Search Object', 'description': 'TV visible on the right. Room has couch, windows, and TV stand. Applying 1st priority: object visible but not centered -> use C1 (right rotation) for object on the right.', 'door_position': 'not_visible'}
+{'room': 'living room & kitchen', 'movement': 'C1', 'state': 'Search Object', 'description': 'TV is visible on the right side of the frame. The policy for a visible object on the right requires a right rotation (C1) to center it, and the previous movement was a right rotation, so we continue rotating right.', 'door_position': 'not_visible'}
+{'room': 'living room & kitchen', 'movement': 'A1', 'state': 'Reach Object', 'description': 'TV is centered in the frame. The room has a window with white curtains and a TV on a stand.', 'door_position': 'not_visible'}
+{'room': 'living room & kitchen', 'movement': 'E', 'state': 'Describe Object', 'description': 'TV is centered and fills a significant portion of the frame, meeting the criteria for being close enough to describe.', 'door_position': 'not_visible'}
+{'room': 'living room & kitchen', 'movement': 'E', 'state': 'Final', 'description': 'The TV is centered in the image, a large flat-screen on a wooden stand. It is positioned against a gray wall near a window with white curtains. The object is fully visible and in focus.', 'door_position': 'not_visible'}
+Goal reached! Ending simulation.

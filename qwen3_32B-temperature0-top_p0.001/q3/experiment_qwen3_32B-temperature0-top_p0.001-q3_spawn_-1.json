@@ -1,0 +1,146 @@
+{
+  "Experiment_Info": {
+    "experiment_name": "qwen3_32B-temperature0-top_p0.001-q3",
+    "query": "Find the TV in the living room",
+    "query_id": 3,
+    "topology": {
+      "living room & kitchen": [
+        "bedroom",
+        "bathroom"
+      ],
+      "bedroom": [
+        "living room & kitchen"
+      ],
+      "bathroom": [
+        "living room & kitchen"
+      ]
+    },
+    "spawn_id": -1
+  },
+  "Step_1": {
+    "step": "1",
+    "position": "[0.  1.5 0. ]",
+    "yaw": "0.0",
+    "collision_state": "1.0",
+    "command": "C1",
+    "state": "Search Object",
+    "room": "living room & kitchen",
+    "pred_room": "living room & kitchen",
+    "description": "A brown leather sofa in front, a window with white curtains behind the sofa, and a wooden door on the left. The TV is not visible.",
+    "door_position": "left",
+    "goal_state": false,
+    "elapsed_time": 113.49192643165588
+  },
+  "Step_2": {
+    "step": "2",
+    "position": "[0.  1.5 0. ]",
+    "yaw": "14.999727",
+    "collision_state": "1.0",
+    "command": "B2",
+    "state": "Search Object",
+    "room": "living room & kitchen",
+    "pred_room": "unknown",
+    "description": "The robot is in a room with a white wall and a door visible on the left side. The target object (red cup) is not visible in the current frame.",
+    "door_position": "left",
+    "goal_state": false,
+    "elapsed_time": 336.005863904953
+  },
+  "Step_3": {
+    "step": "3",
+    "position": "[0.  1.5 0. ]",
+    "yaw": "330.00058",
+    "collision_state": "1.0",
+    "command": "C2",
+    "state": "Search Object",
+    "room": "living room & kitchen",
+    "pred_room": "living room & kitchen",
+    "description": "Refrigerator on left, wooden double door in center, couch on right; TV not visible",
+    "door_position": "center",
+    "goal_state": false,
+    "elapsed_time": 91.44348478317261
+  },
+  "Step_4": {
+    "step": "4",
+    "position": "[0.  1.5 0. ]",
+    "yaw": "14.999699",
+    "collision_state": "1.0",
+    "command": "B1",
+    "state": "Search Object",
+    "room": "living room & kitchen",
+    "pred_room": "living room & kitchen",
+    "description": "A living room with a brown leather couch, two windows with white curtains, and a wooden ceiling. The TV is not visible.",
+    "door_position": "not_visible",
+    "goal_state": false,
+    "elapsed_time": 129.8125422000885
+  },
+  "Step_5": {
+    "step": "5",
+    "position": "[0.  1.5 0. ]",
+    "yaw": "-5.1093016e-06",
+    "collision_state": "1.0",
+    "command": "C1",
+    "state": "Search Object",
+    "room": "living room & kitchen",
+    "pred_room": "living room & kitchen",
+    "description": "A living room with a brown sofa, a window with white curtains, and a wooden door on the left. The TV is not visible.",
+    "door_position": "left",
+    "goal_state": false,
+    "elapsed_time": 109.5114541053772
+  },
+  "Step_6": {
+    "step": "6",
+    "position": "[0.  1.5 0. ]",
+    "yaw": "14.999721",
+    "collision_state": "1.0",
+    "command": "B1",
+    "state": "Search Object",
+    "room": "living room & kitchen",
+    "pred_room": "living room & kitchen",
+    "description": "Couch and two windows visible; TV not found. Rotating left to search.",
+    "door_position": "not_visible",
+    "goal_state": false,
+    "elapsed_time": 252.20669651031494
+  },
+  "Step_7": {
+    "step": "7",
+    "position": "[0.  1.5 0. ]",
+    "yaw": "1.8369474e-05",
+    "collision_state": "1.0",
+    "command": "B1",
+    "state": "Search Object",
+    "room": "living room & kitchen",
+    "pred_room": "living room & kitchen",
+    "description": "The room has a brown sofa, a window with white curtains, and a wooden door on the left. The TV is not visible.",
+    "door_position": "left",
+    "goal_state": false,
+    "elapsed_time": 70.8204288482666
+  },
+  "Step_8": {
+    "step": "8",
+    "position": "[0.  1.5 0. ]",
+    "yaw": "345.0003",
+    "collision_state": "1.0",
+    "command": "C1",
+    "state": "Search Object",
+    "room": "living room & kitchen",
+    "pred_room": "living room & kitchen",
+    "description": "Living room with brown double door on left, large window with white curtains on right, and dark red leather sofa in foreground. TV not visible.",
+    "door_position": "left",
+    "goal_state": false,
+    "elapsed_time": 68.87936353683472
+  },
+  "Step_9": {
+    "step": "9",
+    "position": "[0.  1.5 0. ]",
+    "yaw": "-3.4284349e-06",
+    "collision_state": "1.0",
+    "command": "B1",
+    "state": "Search Object",
+    "room": "living room & kitchen",
+    "pred_room": "living room & kitchen",
+    "description": "The robot is in a living room with a brown sofa, a window with white curtains, and a wooden door on the left. The TV is not visible.",
+    "door_position": "left",
+    "goal_state": false,
+    "elapsed_time": 114.91469717025757
+  }
+}

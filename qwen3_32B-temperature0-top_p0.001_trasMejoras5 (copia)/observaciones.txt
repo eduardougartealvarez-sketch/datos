@@ -1,0 +1,16 @@
+
+
+0 "Go to the bathroom",                                      ->  
+1 "Go to the bedroom",                                       ->  
+2 "Go to the living room or kitchen",                        ->  
+3 "Find the TV in the living room",                          ->  
+4 "Find the refrigerator in the living room or kitchen",     ->  
+5 "Find the faucet in the living room or kitchen",           ->  
+6 "Find the mirror in the bedroom",                          ->  
+7 "Find the cabinet in the bedroom",                         ->  
+8 "Find the sink in the bathroom",                           ->  
+9 "Find the toilet in the bathroom"                          ->  
+
+
+MEJORAS:_______________________________
+

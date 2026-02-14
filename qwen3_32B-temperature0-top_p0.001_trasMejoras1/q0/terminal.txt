@@ -1,0 +1,30 @@
+python Simulator.py -a http://127.0.0.1:5001 -l -v -s 100 -q 0 -n mejoras1-qwen3_32B-temperature0-top_p0.001-q0
+
+[GIN] 2026/01/10 - 11:36:00 | 200 |         1m13s |       127.0.0.1 | POST     "/api/chat"
+[GIN] 2026/01/10 - 11:36:48 | 200 | 46.047641912s |       127.0.0.1 | POST     "/api/chat"
+[GIN] 2026/01/10 - 11:38:06 | 200 |         1m14s |       127.0.0.1 | POST     "/api/chat"
+[GIN] 2026/01/10 - 11:38:53 | 200 | 43.678434687s |       127.0.0.1 | POST     "/api/chat"
+[GIN] 2026/01/10 - 11:39:27 | 200 | 31.628960276s |       127.0.0.1 | POST     "/api/chat"
+[GIN] 2026/01/10 - 11:39:53 | 200 | 23.496928039s |       127.0.0.1 | POST     "/api/chat"
+[GIN] 2026/01/10 - 11:40:59 | 200 |          1m3s |       127.0.0.1 | POST     "/api/chat"
+[GIN] 2026/01/10 - 11:41:58 | 200 | 55.724634436s |       127.0.0.1 | POST     "/api/chat"
+[GIN] 2026/01/10 - 11:42:46 | 200 | 45.085417163s |       127.0.0.1 | POST     "/api/chat"
+[GIN] 2026/01/10 - 11:43:29 | 200 | 39.680884172s |       127.0.0.1 | POST     "/api/chat"
+[GIN] 2026/01/10 - 11:44:23 | 200 | 50.603869774s |       127.0.0.1 | POST     "/api/chat"
+[GIN] 2026/01/10 - 11:46:17 | 200 |         1m51s |       127.0.0.1 | POST     "/api/chat"
+[GIN] 2026/01/10 - 11:59:54 | 500 |        13m33s |       127.0.0.1 | POST     "/api/chat"
+
+
+{'room': 'living room & kitchen', 'movement': 'C1', '
+state': 'Search open Door', 'description': 'A living room with a brown leather sofa, a window with white curtains, and a closed wooden door on the left.', 'door_position': 'left'}
+{'room': 'living room & kitchen', 'movement': 'C1', 'state': 'Search open Door', 'description': 'A living room with a brown leather sofa and two windows with white curtains. No door is visible.', 'door_position': 'not_visible'}
+{'room': 'living room & kitchen', 'movement': 'C1', 'state': 'Search open Door', 'description': 'A living room with a brown leather sofa, two large windows with white curtains, and a TV on a stand. No door is visible.', 'door_position': 'not_visible'}
+{'room': 'living room & kitchen', 'movement': 'C1', 'state': 'Search open Door', 'description': 'A room with a large window, a TV on a stand, and a red sofa. No door is visible in the current view.', 'door_position': 'not_visible'}
+{'room': 'living room & kitchen', 'movement': 'C1', 'state': 'Search open Door', 'description': 'A room with a window covered by white curtains, a flat-screen TV on a wooden stand, and a concrete wall. No door is visible.', 'door_position': 'not_visible'}
+{'room': 'living room & kitchen', 'movement': 'C1', 'state': 'Search open Door', 'description': 'A TV on a stand and a window with white curtains are visible. No door is in sight.', 'door_position': 'not_visible'}
+{'room': 'living room & kitchen', 'movement': 'C1', 'state': 'Search open Door', 'description': 'A gray wall with a TV on a wooden stand. No door is visible in the current view.', 'door_position': 'not_visible'}
+{'room': 'unknown', 'movement': 'C1', 'state': 'Search open Door', 'description': 'The robot is in a corner with a gray wall on the left and a brick wall on the right. No door is visible.', 'door_position': 'not_visible'}
+{'room': 'living room & kitchen', 'movement': 'C1', 'state': 'Search open Door', 'description': 'The robot sees a brick wall and a gray wall. No door is visible.', 'door_position': 'not_visible'}
+{'room': 'living room & kitchen', 'movement': 'C1', 'state': 'Search open Door', 'description': 'A brick fireplace is visible in the center of the frame, with plain walls on both sides. No door is visible in the current view.', 'door_position': 'not_visible'}
+{'room': 'living room & kitchen', 'movement': 'A1', 'state': 'Search open Door', 'description': 'A brick fireplace on the left, a gray wall in the center, and an open doorway to the right leading to a room with a window and a small table. The room beyond the doorway is not clearly identifiable as the bathroom.', 'door_position': 'right'}
+{'room': 'living room & kitchen', 'movement': 'C1', 'state': 'Search open Door', 'description': 'The robot is at a corner with a brick fireplace on the left and a gray wall in the center. To the right, an open passage leads to another room with a chair and window visible.', 'door_position': 'right'}

@@ -1,0 +1,25 @@
+python Simulator.py -a http://127.0.0.1:5001 -l -v -s 100 -q 8 -n mejoras4-qwen3_32B-temperature0-top_p0.001-q8
+
+[GIN] 2026/01/18 - 18:04:02 | 200 |         2m16s |       127.0.0.1 | POST     "/api/chat"
+[GIN] 2026/01/18 - 18:04:59 | 200 | 49.825692219s |       127.0.0.1 | POST     "/api/chat"
+[GIN] 2026/01/18 - 18:05:46 | 200 | 39.435670872s |       127.0.0.1 | POST     "/api/chat"
+[GIN] 2026/01/18 - 18:11:54 | 500 |          6m0s |       127.0.0.1 | POST     "/api/chat"
+[GIN] 2026/01/18 - 18:14:10 | 200 |         2m14s |       127.0.0.1 | POST     "/api/chat"
+[GIN] 2026/01/18 - 18:18:00 | 200 |         3m48s |       127.0.0.1 | POST     "/api/chat"
+[GIN] 2026/01/18 - 18:21:33 | 200 |         3m30s |       127.0.0.1 | POST     "/api/chat"
+[GIN] 2026/01/18 - 18:22:57 | 200 |         1m22s |       127.0.0.1 | POST     "/api/chat"
+[GIN] 2026/01/18 - 18:24:56 | 200 |         1m56s |       127.0.0.1 | POST     "/api/chat"
+[GIN] 2026/01/18 - 18:30:58 | 500 |          6m0s |       127.0.0.1 | POST     "/api/chat"
+[GIN] 2026/01/18 - 18:37:00 | 500 |          6m0s |       127.0.0.1 | POST     "/api/chat"
+[GIN] 2026/01/18 - 18:43:02 | 500 |          6m0s |       127.0.0.1 | POST     "/api/chat"
+
+
+{'room': 'living room & kitchen', 'movement': 'B2', 'state': 'Search open Door', 'description': "The room has a sofa and a window, identified as 'living room & kitchen'. The goal is to find the sink in the bathroom, so we must leave. Rotating left 45° to face the visible door on the left. Applying the rule: 'if the room is recognized but does not match the user query — you must find a way out'.", 'door_position': 'left'}
+{'room': 'living room & kitchen', 'movement': 'B2', 'state': 'Search open Door', 'description': 'In living room & kitchen; kitchen area visible with closed double doors (not open). Continuing 360° scan with left rotation (45°) as no open door visible. Applying Priority 3: standard exploration with rotations to save time.', 'door_position': 'not_visible'}
+{'room': 'living room & kitchen', 'movement': 'B2', 'state': 'Search open Door', 'description': 'Continuing left rotation to complete 360° scan for open doors (Applying Third Priority: no door visible, continue rotating in same direction).', 'door_position': 'not_visible'}
+{'room': 'living room & kitchen', 'movement': 'E', 'state': 'Oriented Towards Door', 'description': 'Open door to the bathroom (goal room) visible on the left. Applying Priority 2: The room beyond is the goal room (bathroom).', 'door_position': 'left'}
+{'room': 'living room & kitchen', 'movement': 'B1', 'state': 'Oriented Towards Door', 'description': 'In living room & kitchen, bathroom door visible on left. Applying Priority 1: Alignment because target door is on left (bathroom).', 'door_position': 'left'}
+{'room': 'living room & kitchen', 'movement': 'A1', 'state': 'Oriented Towards Door', 'description': 'Living room & kitchen: bathroom door (target) centered, left door (bedroom) visible. Target is bathroom. Ignoring bedroom door. Applying Priority 2: Approach Target.', 'door_position': 'center'}
+{'room': 'living room & kitchen', 'movement': 'B1', 'state': 'Oriented Towards Door', 'description': 'Target is bathroom. The bathroom door is on the left. Applying Priority 1: Alignment (CASE A) because the target door is on the left.', 'door_position': 'left'}
+{'room': 'living room & kitchen', 'movement': 'A1', 'state': 'Oriented Towards Door', 'description': 'In living room & kitchen, target bathroom door is centered. Applying Priority 2: Approach Target because the target door is centered.', 'door_position': 'center'}
+

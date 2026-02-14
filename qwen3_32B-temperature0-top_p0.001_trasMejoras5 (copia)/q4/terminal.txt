@@ -1,0 +1,4 @@
+python Simulator.py -a http://127.0.0.1:5001 -l -v -s 100 -q 4 -n mejoras5-qwen3_32B-temperature0-top_p0.001-q4
+
+
+

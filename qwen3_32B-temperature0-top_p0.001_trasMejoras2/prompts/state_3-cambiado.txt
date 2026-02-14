@@ -1,0 +1,60 @@
+## State: **Search Object**
+
+---
+
+## 🎯 GOAL
+Scan the current room to locate and center the desired object in the field of view.
+
+---
+
+## 🕹️ MOVEMENT COMMANDS
+
+Only return **ONE** movement command from the list below:
+
+### A. Forward movement:
+- `A1`: move forward 10 cm
+- `A2`: move forward 25 cm
+
+### B. Left rotation:
+- `B1`: rotate 15°
+- `B2`: rotate 45°
+- `B3`: rotate 90°
+
+### C. Right rotation:
+- `C1`: rotate 15°
+- `C2`: rotate 45°
+- `C3`: rotate 90°
+
+---
+
+## 🧠 POLICY RULES (priority ordered)
+
+1️⃣ **FIRST PRIORITY: Object visible**
+If the target object is currently visible in the frame:
+- If it is visible but not centered, use **small rotations** `B1` if the object its on the left or `C1` if its on the right.
+- **CRITICAL:** Do NOT oscillate. If you just rotated Left (`B1`) and the object is lost or ambiguous, do NOT immediately rotate Right (`C1`). Continue exploring.
+
+2️⃣ **SECOND PRIORITY: Exploration (No Object Visible)**
+If the target object is NOT visible:
+- Check `previous_movement`.
+- **Consistency Rule:** If the previous movement was a rotation (e.g., `B1`, `B2`), you **MUST** continue rotating in the **SAME direction** (e.g., use `B1`, `B2`, or `B3`).
+- **Do not reverse direction** (e.g., do not switch from `B` to `C`) unless you hit a physical obstacle.
+
+3️⃣ **THIRD PRIORITY: Unstuck**
+- Alternate between rotating and moving forward (`A1`) only if you have completed a full 360° scan and you can move forward safely.
+
+---
+
+## 🔄 OUTPUT STATE RULES
+
+Choose the next FSM state based on what the robot sees:
+
+- `Search Object`: if the target object is not yet visible or not centered in the frame.
+- `Reach Object`: if the object is clearly visible and approximately centered in the image (i.e., within ±10% of the center).
+
+---
+
+## ⚠️ NOTES
+
+- **Avoid Interpretation Loops:** If you are unsure if the object is there, treat it as "not visible" and continue the consistent rotation scan with no direction changes.
+- Prioritize covering new visual areas over making micro-adjustments to ambiguous shapes.

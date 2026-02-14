@@ -1,0 +1,132 @@
+{
+  "Experiment_Info": {
+    "experiment_name": "mejoras1-qwen3_32B-temperature0-top_p0.001-q1-2",
+    "query": "Go to the bedroom",
+    "query_id": 1,
+    "topology": {
+      "living room & kitchen": [
+        "bedroom",
+        "bathroom"
+      ],
+      "bedroom": [
+        "living room & kitchen"
+      ],
+      "bathroom": [
+        "living room & kitchen"
+      ]
+    },
+    "spawn_id": -1
+  },
+  "Step_1": {
+    "step": "1",
+    "position": "[0.  1.5 0. ]",
+    "yaw": "0.0",
+    "collision_state": "1.0",
+    "command": "C2",
+    "state": "Search open Door",
+    "room": "living room & kitchen",
+    "pred_room": "living room & kitchen",
+    "description": "The room has a sofa, a window, and a closed door on the left. The current room is identified as 'living room & kitchen'. Rotating right to check for other doors.",
+    "door_position": "left",
+    "goal_state": false,
+    "elapsed_time": 112.43413615226746
+  },
+  "Step_2": {
+    "step": "2",
+    "position": "[0.  1.5 0. ]",
+    "yaw": "44.999203",
+    "collision_state": "1.0",
+    "command": "C1",
+    "state": "Search open Door",
+    "room": "living room & kitchen",
+    "pred_room": "living room & kitchen",
+    "description": "The room has a large window with white curtains, a red sofa on the left, and a TV on a stand on the right. No open door is visible. The robot continues rotating to the right to explore the room for an open door, as the previous movement was a right rotation and no door was found.",
+    "door_position": "not_visible",
+    "goal_state": false,
+    "elapsed_time": 41.268083572387695
+  },
+  "Step_3": {
+    "step": "3",
+    "position": "[0.  1.5 0. ]",
+    "yaw": "59.998962",
+    "collision_state": "1.0",
+    "command": "C1",
+    "state": "Search open Door",
+    "room": "living room & kitchen",
+    "pred_room": "living room & kitchen",
+    "description": "Room with window and TV stand. No door visible. Rotating right to search for door.",
+    "door_position": "not_visible",
+    "goal_state": false,
+    "elapsed_time": 55.90266823768616
+  },
+  "Step_4": {
+    "step": "4",
+    "position": "[0.  1.5 0. ]",
+    "yaw": "74.998726",
+    "collision_state": "1.0",
+    "command": "C1",
+    "state": "Search open Door",
+    "room": "living room & kitchen",
+    "pred_room": "living room & kitchen",
+    "description": "TV on a stand and a window with curtains visible; no door in sight. Continuing right rotation to search for an open door.",
+    "door_position": "not_visible",
+    "goal_state": false,
+    "elapsed_time": 34.67716908454895
+  },
+  "Step_5": {
+    "step": "5",
+    "position": "[0.  1.5 0. ]",
+    "yaw": "89.99847",
+    "collision_state": "1.0",
+    "command": "C1",
+    "state": "Search open Door",
+    "room": "living room & kitchen",
+    "pred_room": "living room & kitchen",
+    "description": "Gray wall and TV; no door visible. Continuing right rotation (15\u00b0) to search for an open door.",
+    "door_position": "not_visible",
+    "goal_state": false,
+    "elapsed_time": 64.91639566421509
+  },
+  "Step_6": {
+    "step": "6",
+    "position": "[0.  1.5 0. ]",
+    "yaw": "104.99818",
+    "collision_state": "1.0",
+    "command": "C1",
+    "state": "Search open Door",
+    "room": "living room & kitchen",
+    "pred_room": "unknown",
+    "description": "The robot is at a corner with a gray wall on the left and a brick wall on the right. No open door is visible. The previous movement was a right rotation, so we continue rotating right to explore further.",
+    "door_position": "not_visible",
+    "goal_state": false,
+    "elapsed_time": 81.28380084037781
+  },
+  "Step_7": {
+    "step": "7",
+    "position": "[0.  1.5 0. ]",
+    "yaw": "119.99785",
+    "collision_state": "1.0",
+    "command": "C1",
+    "state": "Search open Door",
+    "room": "living room & kitchen",
+    "pred_room": "unknown",
+    "description": "The robot is in a room with a brick wall (possibly a fireplace) and a gray wall. No door is visible. Continuing to rotate right to search for an open door.",
+    "door_position": "not_visible",
+    "goal_state": false,
+    "elapsed_time": 44.56311273574829
+  },
+  "Step_8": {
+    "step": "8",
+    "position": "[0.  1.5 0. ]",
+    "yaw": "134.99754",
+    "collision_state": "1.0",
+    "command": "C1",
+    "state": "Search open Door",
+    "room": "living room & kitchen",
+    "pred_room": "living room & kitchen",
+    "description": "The robot is in a room with a brick fireplace and plain walls. No door is visible. The robot has been rotating to the right to search for a door. The current view is of the brick wall, so we continue rotating to the right to cover more of the room.",
+    "door_position": "not_visible",
+    "goal_state": false,
+    "elapsed_time": 98.99168968200684
+  }
+}

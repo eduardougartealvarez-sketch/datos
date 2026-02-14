@@ -1,0 +1,36 @@
+
+
+0 "Go to the bathroom",                                      ->  Iba bien (5timeouts)
+1 "Go to the bedroom",                                       ->  Iba bien (5timeouts)
+2 "Go to the living room or kitchen",                        ->  Conseguido
+3 "Find the TV in the living room",                          ->  Conseguido
+4 "Find the refrigerator in the living room or kitchen",     ->  Conseguido
+5 "Find the faucet in the living room or kitchen",           ->  Conseguido
+6 "Find the mirror in the bedroom",                          ->  Iba bien (5timeouts)
+7 "Find the cabinet in the bedroom",                         ->  Iba bien (5timeouts)
+8 "Find the sink in the bathroom",                           ->  Iba bien (5timeouts)
+9 "Find the toilet in the bathroom"                          ->  Iba bien (5timeouts)
+
+
+MEJORAS:_______________________________
+
+Quizas para evitar choques mientras va al baño p.e. cambiar el orde de prioridades primoro d y luego las de b y c
+Poner que si esta relativamente en el centro pero no ve el marco completo en vez de hacer c1 haga d
+
+
+
+
+
+A. La Anomalía de los Tokens de EntradaEl hallazgo más crítico es que, ante una entrada idéntica (misma imagen fotos/fallo.jpg y mismo prompt), el conteo de tokens de entrada varía significativamente.Evidencia: Has registrado variaciones de 4252 a 6805 tokens para la misma petición.
+
+B. Estabilidad de Memoria vs. Inestabilidad de RespuestaA pesar de los fallos, el uso de hardware parece correcto, pero el software colapsa.Hardware: La GPU NVIDIA A40 mantiene un uso de memoria estable de 23,316 MiB , lo cual está muy por debajo de su capacidad total de 46 GB. No es un problema de Out of Memory (OOM) de la GPU.
+
+C. Pruebas de Mitigación Realizadas Es importante que les digas que ya has intentado :
+
+Limitación de Contexto: Ajustaste num_ctx a 6000.
+Variación de Temperatura: Probaste con $T=0.5$ 
+para ver si la aleatoriedad afectaba al bloqueo, pero el timeout persistió.
+Aumento de Timeouts: Configuraste esperas de hasta 12 minutos en el cliente y 6 minutos en el backend.
+
+
+Consideráis que debería cambiar la resolucion de la imagen  (ej. 224x224) si falla para bajar el número de tokens visuales?

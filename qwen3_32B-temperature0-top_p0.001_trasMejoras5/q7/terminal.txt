@@ -1,0 +1,25 @@
+python Simulator.py -a http://127.0.0.1:5001 -l -v -s 100 -q 7 -n mejoras5-qwen3_32B-temperature0-top_p0.001-q7
+
+
+[GIN] 2026/01/25 - 18:34:17 | 200 |         1m34s |       127.0.0.1 | POST     "/api/chat"
+[GIN] 2026/01/25 - 18:35:18 | 200 | 46.496786422s |       127.0.0.1 | POST     "/api/chat"
+[GIN] 2026/01/25 - 18:36:07 | 200 | 34.705099529s |       127.0.0.1 | POST     "/api/chat"
+[GIN] 2026/01/25 - 18:39:40 | 200 |         3m18s |       127.0.0.1 | POST     "/api/chat"
+time=2026-01-25T18:44:10.107+01:00 level=WARN source=runner.go:186 msg="truncating input prompt" limit=8192 prompt=8415 keep=4 new=8192
+[GIN] 2026/01/25 - 18:44:23 | 200 |         4m37s |       127.0.0.1 | POST     "/api/chat"
+[GIN] 2026/01/25 - 18:48:22 | 200 |         3m53s |       127.0.0.1 | POST     "/api/chat"
+[GIN] 2026/01/25 - 18:50:55 | 200 |         2m28s |       127.0.0.1 | POST     "/api/chat"
+[GIN] 2026/01/25 - 18:53:39 | 200 |         2m37s |       127.0.0.1 | POST     "/api/chat"
+ [GIN] 2026/01/25 - 19:05:43 | 500 |         12m0s |       127.0.0.1 | POST     "/api/chat"
+[GIN] 2026/01/25 - 19:17:45 | 500 |         12m0s |       127.0.0.1 | POST     "/api/chat"
+
+
+{'room': 'living room & kitchen', 'movement': 'B2', 'state': 'Search open Door', 'description': "Living room with sofa, window, and a door on the left. Room identified as 'living room & kitchen' (not the bedroom).", 'door_position': 'left'}
+{'room': 'living room & kitchen', 'movement': 'B2', 'state': 'Search open Door', 'description': 'Kitchen area with refrigerator and table; closed double doors on the right; continuing 360° scan (rule 3)', 'door_position': 'not_visible'}
+{'room': 'living room & kitchen', 'movement': 'B2', 'state': 'Search open Door', 'description': 'kitchen area with table and chairs, no door visible; continuing 360° scan (rule 3)', 'door_position': 'not_visible'}
+{'room': 'living room & kitchen', 'movement': 'B1', 'state': 'Search open Door', 'description': 'Open door on left (checkered floor beyond) but room not confidently identified; rotating to center door (rule 1)', 'door_position': 'left'}
+{'room': 'living room & kitchen', 'movement': 'B1', 'state': 'Search open Door', 'description': 'The image shows an open door on the left leading to a room with a checkered floor and a white chair. The room beyond the door cannot be confidently identified as the bedroom. According to rule 1, we must rotate to center the door (which is on the left) by rotating 15° left (B1).', 'door_position': 'left'}
+{'room': 'living room & kitchen', 'movement': 'E', 'state': 'Oriented Towards Door', 'description': 'Open door to the left leads to the bedroom (goal room) - rule 2️⃣', 'door_position': 'left'}
+{'room': 'living room & kitchen', 'movement': 'B1', 'state': 'Oriented Towards Door', 'description': 'Target is bedroom. Ignoring bathroom door. Rotating left to center target (Rule 1A).', 'door_position': 'left'}
+{'room': 'living room & kitchen', 'movement': 'A1', 'state': 'Go Through Door', 'description': 'Target is bedroom. Ignoring bathroom door. Moving forward (A1) per rule 2.', 'door_position': 'center'}
+  El simulador se cansó de esperar al servidor.

@@ -1,0 +1,10 @@
+He puesto mas tamaño a los movimientos previos para que pueda saber si hace 360
+
+Se ha hecho que explore con  c2 o b2 para que vaya mas rápido
+
+
+
+el dron cree que ha girado 360° porque su contexto (mov_history) es demasiado corto esta en 10 y si hace movimientos de 15 grados solo puede tener contexto de 150 grados, por lo que se lo voy a aumentar a 30.
+Luego que si no esta viendo el objeto ni nada parecido que escanee usando movientos de b2 o c2 para que vaya mas rápido.
+
+Y en el state 6 que no vaya A1 cuando vea ya un pixel de puerta, sino que primero centre la puerta y si cuando esta centrada todavia no sabe que habitacion es que ya vaya hacia alante.

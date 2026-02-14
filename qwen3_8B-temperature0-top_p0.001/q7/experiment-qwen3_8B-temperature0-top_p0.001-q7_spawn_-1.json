@@ -1,0 +1,125 @@
+{
+  "Experiment_Info": {
+    "experiment_name": "mejoras5-qwen3_32B-temperature0-top_p0.001-q7",
+    "query": "Find the cabinet in the bedroom",
+    "query_id": 7,
+    "topology": {
+      "living room & kitchen": [
+        "bedroom",
+        "bathroom"
+      ],
+      "bedroom": [
+        "living room & kitchen"
+      ],
+      "bathroom": [
+        "living room & kitchen"
+      ]
+    },
+    "spawn_id": -1
+  },
+  "Step_1": {
+    "step": "1",
+    "position": "[0.  1.5 0. ]",
+    "yaw": "0.0",
+    "collision_state": "1.0",
+    "command": "B1",
+    "state": "Search open Door",
+    "room": "living room & kitchen",
+    "pred_room": "living room & kitchen",
+    "actual_room": "living room & kitchen",
+    "description": "Living room with sofa, window, and closed door on left. Rule: Use small forward steps or in-place rotations to scan the environment.",
+    "door_position": "left",
+    "goal_state": false,
+    "elapsed_time": 117.58975219726562
+  },
+  "Step_2": {
+    "step": "2",
+    "position": "[0.  1.5 0. ]",
+    "yaw": "345.00027",
+    "collision_state": "1.0",
+    "command": "B1",
+    "state": "Search open Door",
+    "room": "living room & kitchen",
+    "pred_room": "living room & kitchen",
+    "actual_room": "living room & kitchen",
+    "description": "Closed door visible on left, no open door detected. Continuing left rotation (B1) to complete 360\u00b0 scan. Rule 3: no door visible -> continue rotating in same direction.",
+    "door_position": "not_visible",
+    "goal_state": false,
+    "elapsed_time": 75.40149426460266
+  },
+  "Step_3": {
+    "step": "3",
+    "position": "[0.  1.5 0. ]",
+    "yaw": "330.00055",
+    "collision_state": "1.0",
+    "command": "B2",
+    "state": "Search open Door",
+    "room": "living room & kitchen",
+    "pred_room": "living room & kitchen",
+    "actual_room": "living room & kitchen",
+    "description": "Closed wooden door in center, refrigerator left, window right. Rule 3: Continue exploration as no open door is visible.",
+    "door_position": "center",
+    "goal_state": false,
+    "elapsed_time": 145.34626173973083
+  },
+  "Step_4": {
+    "step": "4",
+    "position": "[0.  1.5 0. ]",
+    "yaw": "285.00128",
+    "collision_state": "1.0",
+    "command": "B2",
+    "state": "Search open Door",
+    "room": "living room & kitchen",
+    "pred_room": "living room & kitchen",
+    "actual_room": "living room & kitchen",
+    "description": "Kitchen/dining area with table, chairs, refrigerator, and cabinets. No door visible. Rule 3: Continue rotating left for scanning.",
+    "door_position": "not_visible",
+    "goal_state": false,
+    "elapsed_time": 72.72059917449951
+  },
+  "Step_5": {
+    "step": "5",
+    "position": "[0.  1.5 0. ]",
+    "yaw": "240.00215",
+    "collision_state": "1.0",
+    "command": "B2",
+    "state": "Search open Door",
+    "room": "living room & kitchen",
+    "pred_room": "living room & kitchen",
+    "actual_room": "living room & kitchen",
+    "description": "Kitchen area with closed white double doors on left; no open door visible. Continuing left rotation (B2) to complete 360\u00b0 scan per rule 3.",
+    "door_position": "not_visible",
+    "goal_state": false,
+    "elapsed_time": 63.08970093727112
+  },
+  "Step_6": {
+    "step": "6",
+    "position": "[0.  1.5 0. ]",
+    "yaw": "195.00307",
+    "collision_state": "1.0",
+    "command": "E",
+    "state": "Oriented Towards Door",
+    "room": "living room & kitchen",
+    "pred_room": "living room & kitchen",
+    "actual_room": "living room & kitchen",
+    "description": "Left door visible leading to bedroom (goal room). Rule 2: confident identification of goal room beyond left door.",
+    "door_position": "left",
+    "goal_state": false,
+    "elapsed_time": 123.44657921791077
+  },
+  "Step_7": {
+    "step": "7",
+    "position": "[0.  1.5 0. ]",
+    "yaw": "195.00307",
+    "collision_state": "1.0",
+    "command": "B1",
+    "state": "Oriented Towards Door",
+    "room": "living room & kitchen",
+    "pred_room": "living room & kitchen",
+    "actual_room": "living room & kitchen",
+    "description": "Visible: left door leads to bedroom (target), right door leads to bathroom (distractor). Target is bedroom. Ignoring bathroom door. (Rule 1 CASE A)",
+    "door_position": "left",
+    "goal_state": false,
+    "elapsed_time": 126.94761490821838
+  }
+}

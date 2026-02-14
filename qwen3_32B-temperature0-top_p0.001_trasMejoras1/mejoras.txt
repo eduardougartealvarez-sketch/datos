@@ -1,0 +1,1 @@
+Se ha cambiado los prompts de system el 3 6 y 7 para que no caiga en bucles c1b1 y que no confunda armarios con puertas principalmente

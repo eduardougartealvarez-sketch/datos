@@ -1,0 +1,29 @@
+python Simulator.py -a http://127.0.0.1:5001 -l -v -s 100 -q 5 -n mejoras1-qwen3_32B-temperature0-top_p0.001-q5-2
+
+
+[GIN] 2026/01/16 - 21:51:51 | 200 |         1m33s |       127.0.0.1 | POST     "/api/chat"
+[GIN] 2026/01/16 - 21:52:32 | 200 | 38.278184184s |       127.0.0.1 | POST     "/api/chat"
+[GIN] 2026/01/16 - 21:53:09 | 200 | 34.070503091s |       127.0.0.1 | POST     "/api/chat"
+[GIN] 2026/01/16 - 21:53:53 | 200 | 40.483325123s |       127.0.0.1 | POST     "/api/chat"
+[GIN] 2026/01/16 - 21:54:36 | 200 | 40.516867606s |       127.0.0.1 | POST     "/api/chat"
+[GIN] 2026/01/16 - 21:55:29 | 200 | 49.915805931s |       127.0.0.1 | POST     "/api/chat"
+[GIN] 2026/01/16 - 21:56:46 | 200 |         1m13s |       127.0.0.1 | POST     "/api/chat"
+[GIN] 2026/01/16 - 21:57:27 | 200 | 37.966676096s |       127.0.0.1 | POST     "/api/chat"
+[GIN] 2026/01/16 - 21:59:20 | 200 |         1m49s |       127.0.0.1 | POST     "/api/chat"
+[GIN] 2026/01/16 - 22:00:50 | 200 |         1m27s |       127.0.0.1 | POST     "/api/chat"
+[GIN] 2026/01/16 - 22:02:00 | 200 |          1m6s |       127.0.0.1 | POST     "/api/chat"
+[GIN] 2026/01/16 - 22:03:25 | 200 |         1m21s |       127.0.0.1 | POST     "/api/chat"
+
+
+{'room': 'living room & kitchen', 'movement': 'C1', 'state': 'Search Object', 'description': "The room has a dark red sofa, a large window with white curtains, and a wooden door on the left. The ceiling is wooden. The room is identified as 'living room & kitchen' from the map. We rotate right to scan for the kitchen area and the faucet.", 'door_position': 'left'}
+{'room': 'living room & kitchen', 'movement': 'C1', 'state': 'Search Object', 'description': 'A living room with a brown leather sofa, two windows with white curtains, and a wooden ceiling. The faucet is not visible. Continuing right rotation to scan the room.', 'door_position': 'not_visible'}
+{'room': 'living room & kitchen', 'movement': 'C1', 'state': 'Search Object', 'description': 'The room has a sofa, two windows, and a TV. The faucet is not visible. Continuing right rotation to explore more of the room.', 'door_position': 'not_visible'}
+{'room': 'living room & kitchen', 'movement': 'C1', 'state': 'Search Object', 'description': 'Living room with sofa, TV, and window. No faucet visible. Continuing right rotation to scan the room.', 'door_position': 'not_visible'}
+{'room': 'living room & kitchen', 'movement': 'C1', 'state': 'Search Object', 'description': 'Living room area with window and TV. No faucet visible. Continuing right rotation to explore.', 'door_position': 'not_visible'}
+{'room': 'living room & kitchen', 'movement': 'C1', 'state': 'Search Object', 'description': 'TV on stand, window with curtains, gray wall; faucet not visible; continuing right rotation to search', 'door_position': 'not_visible'}
+{'room': 'living room & kitchen', 'movement': 'C1', 'state': 'Search Object', 'description': 'The image shows a gray wall and a TV on a stand. The faucet is not visible. Continuing right rotation to search for the faucet as per the consistency rule (previous movement was a right rotation).', 'door_position': 'not_visible'}
+{'room': 'living room & kitchen', 'movement': 'C1', 'state': 'Search Object', 'description': 'Gray wall on left, brick wall on right; no faucet visible. Continuing right rotation scan to cover more of the room.', 'door_position': 'not_visible'}
+{'room': 'living room & kitchen', 'movement': 'C1', 'state': 'Search Object', 'description': 'Brick wall on the right, plain wall on the left. No faucet visible.', 'door_position': 'not_visible'}
+{'room': 'living room & kitchen', 'movement': 'C1', 'state': 'Search Object', 'description': 'Brick fireplace visible; faucet not found. Continuing right rotation (15°) to maintain consistent exploration.', 'door_position': 'not_visible'}
+{'room': 'living room & kitchen', 'movement': 'C1', 'state': 'Search Object', 'description': 'The robot is in the living room & kitchen, facing a brick fireplace on the left and a gray wall. To the right, there is an open doorway leading to another room with a window and a small table. The faucet is not visible. Continuing right rotation to cover more area as per the exploration rule (same direction as previous movement).', 'door_position': 'right'}
+{'room': 'living room & kitchen', 'movement': 'C1', 'state': 'Search Object', 'description': 'The robot is in the living room & kitchen. The current view shows a brick fireplace on the left and an open doorway to the bedroom on the right. The faucet is not visible. The robot has been rotating to the right for 10 steps (150°) and continues to rotate right to cover more area.', 'door_position': 'right'}

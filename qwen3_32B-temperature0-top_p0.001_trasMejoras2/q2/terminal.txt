@@ -1,0 +1,9 @@
+python Simulator.py -a http://127.0.0.1:5001 -l -v -s 100 -q 2 -n mejoras1-qwen3_32B-temperature0-top_p0.001-q2-2
+
+[GIN] 2026/01/13 - 18:52:01 | 200 |         2m41s |       127.0.0.1 | POST     "/api/chat"
+[GIN] 2026/01/13 - 18:52:32 | 200 | 27.731163562s |       127.0.0.1 | POST     "/api/chat"
+
+
+{'room': 'living room & kitchen', 'movement': 'C1', 'state': 'Stay on Room', 'description': 'The room has a large window with white curtains, a dark red leather sofa, and a wooden door on the left. The ceiling is wooden. The room is identified as the living room & kitchen.', 'door_position': 'left'}
+{'room': 'living room & kitchen', 'movement': 'E', 'state': 'Final', 'description': 'The robot is in the living room with a sofa and two windows. The goal to reach the living room or kitchen is achieved, so the robot stops.', 'door_position': 'not_visible'}
+Goal reached! Ending simulation.

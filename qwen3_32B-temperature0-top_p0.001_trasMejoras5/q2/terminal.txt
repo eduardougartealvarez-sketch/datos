@@ -1,0 +1,15 @@
+python Simulator.py -a http://127.0.0.1:5001 -l -v -s 100 -q 2 -n mejoras5-qwen3_32B-temperature0-top_p0.001-q2
+
+[GIN] 2026/01/25 - 16:58:59 | 200 |         3m21s |       127.0.0.1 | POST     "/api/chat"
+[GIN] 2026/01/25 - 16:59:29 | 200 |  26.91530588s |       127.0.0.1 | POST     "/api/chat"
+
+{'room': 'living room & kitchen', 'movement': 'E', 'state': 'Stay on Room', 'description': 'The room has a large sofa, wooden ceiling, and a window with curtains. The door is on the left. (Rule: Room matches the user query and the task is to go to that room, so transition to Stay on Room.)', 'door_position': 'left'}
+{'room': 'living room & kitchen', 'movement': 'E', 'state': 'Final', 'description': 'The robot is in the living room with a brown sofa, large window, and a wooden door on the left. Rule: Stay on Room requires remaining stationary.', 'door_position': 'left'}
+Goal reached! Ending simulation.
+Logs saved to experiment_mejoras5-qwen3_32B-temperature0-top_p0.001-q2_spawn_-1.json
+Video saved to videos/experiment_mejoras5-qwen3_32B-temperature0-top_p0.001-q2_spawn_-1.mp4
+Video (back) saved to videos/experiment_mejoras5-qwen3_32B-temperature0-top_p0.001-q2_spawn_-1_back.mp4
+(tfg) edu@edu:~/Escritorio/tfg/drone-llm-main$ 
+
+
+

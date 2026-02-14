@@ -1,0 +1,20 @@
+python Simulator.py -a http://127.0.0.1:5001 -l -v -s 100 -q 7 -n mejoras3-qwen3_32B-temperature0-top_p0.001-q7
+
+
+[GIN] 2026/01/18 - 11:58:24 | 200 |         2m29s |       127.0.0.1 | POST     "/api/chat"
+[GIN] 2026/01/18 - 11:59:24 | 200 | 57.894588088s |       127.0.0.1 | POST     "/api/chat"
+[GIN] 2026/01/18 - 12:00:08 | 200 | 38.174862046s |       127.0.0.1 | POST     "/api/chat"
+[GIN] 2026/01/18 - 12:01:13 | 200 | 58.288517786s |       127.0.0.1 | POST     "/api/chat"
+[GIN] 2026/01/18 - 12:04:37 | 200 |         3m16s |       127.0.0.1 | POST     "/api/chat"
+[GIN] 2026/01/18 - 12:10:39 | 500 |          6m0s |       127.0.0.1 | POST     "/api/chat"
+[GIN] 2026/01/18 - 12:15:43 | 200 |          5m1s |       127.0.0.1 | POST     "/api/chat"
+[GIN] 2026/01/18 - 12:16:49 | 200 |          1m0s |       127.0.0.1 | POST     "/api/chat"
+[GIN] 2026/01/18 - 12:17:11 | 500 | 14.690210427s |       127.0.0.1 | POST     "/api/chat"
+
+{'room': 'living room & kitchen', 'movement': 'C1', 'state': 'Search open Door', 'description': 'The room has a sofa, a window with curtains, and a closed door on the left. The ceiling is wooden. The robot is in the living room & kitchen.', 'door_position': 'left'}
+{'room': 'living room & kitchen', 'movement': 'C2', 'state': 'Search open Door', 'description': 'A living room with a brown leather sofa and two windows; no door visible. Continuing right rotation to scan for an open door.', 'door_position': 'not_visible'}
+{'room': 'living room & kitchen', 'movement': 'C2', 'state': 'Search open Door', 'description': 'View of a window with curtains and a TV on a cabinet. No open door visible. Continuing right rotation to search for a door to the bedroom.', 'door_position': 'not_visible'}
+{'room': 'unknown', 'movement': 'C2', 'state': 'Search open Door', 'description': 'A gray wall on the left and a brick wall on the right. No door is visible. The robot is continuing a 360° scan by rotating right.', 'door_position': 'not_visible'}
+{'room': 'living room & kitchen', 'movement': 'C1', 'state': 'Search open Door', 'description': 'The robot is in the living room & kitchen. A brick fireplace is on the left and an open doorway to the bedroom is visible on the right. The door is not centered, so we rotate right 15° to center it (applying rule 1).', 'door_position': 'right'}
+{'room': 'unknown', 'movement': 'B2', 'state': 'Search open Door', 'description': 'The robot is in an unknown room with no visible open door. The current view shows a hallway with a closed door on the left and a wall on the right. Since no open door is visible, the robot should continue scanning the environment by rotating 45 degrees to the left to check for potential open doors in other directions.', 'door_position': 'not_visible'}
+{'room': 'unknown', 'movement': 'B2', 'state': 'Search open Door', 'description': 'Corner of a room with brick wall and plain wall; no door visible. Continuing 360° scan by rotating left to find an open door.', 'door_position': 'not_visible'}

@@ -1,0 +1,67 @@
+{
+  "Experiment_Info": {
+    "experiment_name": "mejoras3-qwen3_32B-temperature0-top_p0.001-q2",
+    "query": "Go to the living room or kitchen",
+    "query_id": 2,
+    "topology": {
+      "living room & kitchen": [
+        "bedroom",
+        "bathroom"
+      ],
+      "bedroom": [
+        "living room & kitchen"
+      ],
+      "bathroom": [
+        "living room & kitchen"
+      ]
+    },
+    "spawn_id": -1
+  },
+  "Step_1": {
+    "step": "1",
+    "position": "[0.  1.5 0. ]",
+    "yaw": "0.0",
+    "collision_state": "1.0",
+    "command": "wait",
+    "state": "Recognize Room",
+    "room": "living room & kitchen",
+    "pred_room": "",
+    "description": "",
+    "door_position": "",
+    "goal_state": false,
+    "elapsed_time": 269.81696009635925
+  },
+  "Step_2": {
+    "step": "2",
+    "position": "[0.  1.5 0. ]",
+    "yaw": "0.0",
+    "collision_state": "1.0",
+    "command": "C1",
+    "state": "Stay on Room",
+    "room": "living room & kitchen",
+    "pred_room": "living room & kitchen",
+    "description": "The room has a dark red sofa, a large window with white curtains, and a wooden door on the left. The ceiling is wooden. The robot is in the living room part of the combined living room and kitchen. The goal is to go to the living room or kitchen, which has been achieved. A small rotation to the right is performed to scan for the kitchen area.",
+    "door_position": "left",
+    "goal_state": false,
+    "elapsed_time": 138.9148292541504
+  },
+  "Step_3": {
+    "step": "3",
+    "position": "[0.  1.5 0. ]",
+    "yaw": "14.999727",
+    "collision_state": "1.0",
+    "command": "E",
+    "state": "Final",
+    "room": "living room & kitchen",
+    "pred_room": "living room & kitchen",
+    "description": "Living room with sofa and windows. Goal achieved, remaining stationary.",
+    "door_position": "not_visible",
+    "goal_state": true,
+    "elapsed_time": 28.88757610321045
+  },
+  "End_Info": {
+    "total_steps": 3,
+    "total_time": 437.6193654537201,
+    "result": "goal_reached"
+  }
+}

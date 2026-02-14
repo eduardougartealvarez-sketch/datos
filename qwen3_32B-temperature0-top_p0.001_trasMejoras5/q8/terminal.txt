@@ -1,0 +1,15 @@
+python Simulator.py -a http://127.0.0.1:5001 -l -v -s 100 -q 8 -n mejoras5-qwen3_32B-temperature0-top_p0.001-q8
+
+[GIN] 2026/01/25 - 19:23:21 | 200 |         2m10s |       127.0.0.1 | POST     "/api/chat"
+[GIN] 2026/01/25 - 19:24:35 | 200 | 41.556993394s |       127.0.0.1 | POST     "/api/chat"
+[GIN] 2026/01/25 - 19:29:15 | 200 |         4m23s |       127.0.0.1 | POST     "/api/chat"
+[GIN] 2026/01/25 - 19:31:15 | 200 |         1m42s |       127.0.0.1 | POST     "/api/chat"
+[GIN] 2026/01/25 - 19:34:04 | 200 |         2m44s |       127.0.0.1 | POST     "/api/chat"
+[GIN] 2026/01/25 - 19:46:10 | 500 |         12m0s |       127.0.0.1 | POST     "/api/chat"
+
+{'room': 'living room & kitchen', 'movement': 'B3', 'state': 'Search open Door', 'description': "Living room with sofa, window, and a wooden door on the left. Room identified as 'living room & kitchen' (topology).", 'door_position': 'left'}
+{'room': 'living room & kitchen', 'movement': 'B2', 'state': 'Search open Door', 'description': 'kitchen with sink and dining table, no open door visible (Rule 3)', 'door_position': 'not_visible'}
+{'room': 'living room & kitchen', 'movement': 'B2', 'state': 'Search open Door', 'description': 'The current room has a visible open door to the bedroom on the left, but the goal is the bathroom. The bathroom door is not visible. Continue scanning with a door that is not the one we want, we continue scanning. (Rule 3)', 'door_position': 'left'}
+{'room': 'living room & kitchen', 'movement': 'E', 'state': 'Oriented Towards Door', 'description': 'Open door on the right leads to a room with checkered flooring (bathroom). The goal room (bathroom) is visible beyond the door. Rule 2: if it is the goal room, switch to Oriented Towards Door with E.', 'door_position': 'right'}
+{'room': 'living room & kitchen', 'movement': 'C1', 'state': 'Oriented Towards Door', 'description': 'Two doors: center (bedroom), right (bathroom). Target is bathroom. Ignoring bedroom door (center). (Rule 1B)', 'door_position': 'right'}
+

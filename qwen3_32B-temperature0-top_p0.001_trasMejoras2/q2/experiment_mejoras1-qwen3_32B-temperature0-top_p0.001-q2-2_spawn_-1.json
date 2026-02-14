@@ -1,0 +1,53 @@
+{
+  "Experiment_Info": {
+    "experiment_name": "mejoras1-qwen3_32B-temperature0-top_p0.001-q2-2",
+    "query": "Go to the living room or kitchen",
+    "query_id": 2,
+    "topology": {
+      "living room & kitchen": [
+        "bedroom",
+        "bathroom"
+      ],
+      "bedroom": [
+        "living room & kitchen"
+      ],
+      "bathroom": [
+        "living room & kitchen"
+      ]
+    },
+    "spawn_id": -1
+  },
+  "Step_1": {
+    "step": "1",
+    "position": "[0.  1.5 0. ]",
+    "yaw": "0.0",
+    "collision_state": "1.0",
+    "command": "C1",
+    "state": "Stay on Room",
+    "room": "living room & kitchen",
+    "pred_room": "living room & kitchen",
+    "description": "The room has a large window with white curtains, a dark red leather sofa, and a wooden door on the left. The ceiling is wooden. The room is identified as the living room & kitchen.",
+    "door_position": "left",
+    "goal_state": false,
+    "elapsed_time": 162.69635272026062
+  },
+  "Step_2": {
+    "step": "2",
+    "position": "[0.  1.5 0. ]",
+    "yaw": "14.999727",
+    "collision_state": "1.0",
+    "command": "E",
+    "state": "Final",
+    "room": "living room & kitchen",
+    "pred_room": "living room & kitchen",
+    "description": "The robot is in the living room with a sofa and two windows. The goal to reach the living room or kitchen is achieved, so the robot stops.",
+    "door_position": "not_visible",
+    "goal_state": true,
+    "elapsed_time": 28.262176036834717
+  },
+  "End_Info": {
+    "total_steps": 2,
+    "total_time": 190.95852875709534,
+    "result": "goal_reached"
+  }
+}

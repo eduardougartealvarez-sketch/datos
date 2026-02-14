@@ -1,0 +1,165 @@
+{
+  "Experiment_Info": {
+    "experiment_name": "mejoras4-qwen3_32B-temperature0-top_p0.001-q3",
+    "query": "Find the TV in the living room",
+    "query_id": 3,
+    "topology": {
+      "living room & kitchen": [
+        "bedroom",
+        "bathroom"
+      ],
+      "bedroom": [
+        "living room & kitchen"
+      ],
+      "bathroom": [
+        "living room & kitchen"
+      ]
+    },
+    "spawn_id": -1
+  },
+  "Step_1": {
+    "step": "1",
+    "position": "[0.  1.5 0. ]",
+    "yaw": "0.0",
+    "collision_state": "1.0",
+    "command": "B2",
+    "state": "Search Object",
+    "room": "living room & kitchen",
+    "pred_room": "living room & kitchen",
+    "description": "Living room with sofa, window, and door on left. Room recognized as 'living room & kitchen'. Rotating left 45\u00b0 to scan for TV. Applying policy: 'maximize field of view coverage'.",
+    "door_position": "left",
+    "goal_state": false,
+    "elapsed_time": 141.06681942939758
+  },
+  "Step_2": {
+    "step": "2",
+    "position": "[0.  1.5 0. ]",
+    "yaw": "315.0008",
+    "collision_state": "1.0",
+    "command": "B2",
+    "state": "Search Object",
+    "room": "living room & kitchen",
+    "pred_room": "living room & kitchen",
+    "description": "TV not visible. Continuing left rotation (B2) as per 2nd Priority: Exploration (No Object Visible) - Consistency Rule (previous movement was B2).",
+    "door_position": "right",
+    "goal_state": false,
+    "elapsed_time": 54.58781933784485
+  },
+  "Step_3": {
+    "step": "3",
+    "position": "[0.  1.5 0. ]",
+    "yaw": "270.00153",
+    "collision_state": "1.0",
+    "command": "B2",
+    "state": "Search Object",
+    "room": "living room & kitchen",
+    "pred_room": "living room & kitchen",
+    "description": "Applying Priority 2: Exploration (No Object Visible) - continuing left rotation (B2) as per the consistency rule for same direction rotation. TV not visible in kitchen area.",
+    "door_position": "not_visible",
+    "goal_state": false,
+    "elapsed_time": 50.029831409454346
+  },
+  "Step_4": {
+    "step": "4",
+    "position": "[0.  1.5 0. ]",
+    "yaw": "225.00246",
+    "collision_state": "1.0",
+    "command": "B2",
+    "state": "Search Object",
+    "room": "living room & kitchen",
+    "pred_room": "living room & kitchen",
+    "description": "The TV is not visible. Continuing left rotation (45\u00b0) to cover the room. Applying Priority 2: Exploration (No Object Visible) - Consistency Rule: continue rotating in the same direction (left) as previous movement was B2.",
+    "door_position": "left",
+    "goal_state": false,
+    "elapsed_time": 75.14706873893738
+  },
+  "Step_5": {
+    "step": "5",
+    "position": "[0.  1.5 0. ]",
+    "yaw": "180.00336",
+    "collision_state": "1.0",
+    "command": "B2",
+    "state": "Search Object",
+    "room": "living room & kitchen",
+    "pred_room": "living room & kitchen",
+    "description": "TV not visible. Continuing left rotation (B2) to cover more area. Applying Rule 2: Exploration (Consistency Rule).",
+    "door_position": "not_visible",
+    "goal_state": false,
+    "elapsed_time": 136.88187336921692
+  },
+  "Step_6": {
+    "step": "6",
+    "position": "[0.  1.5 0. ]",
+    "yaw": "135.00415",
+    "collision_state": "1.0",
+    "command": "B2",
+    "state": "Search Object",
+    "room": "living room & kitchen",
+    "pred_room": "living room & kitchen",
+    "description": "A brick wall (fireplace) and gray walls. No TV visible. Applying Priority 2: Exploration (No Object Visible) and Consistency Rule (must continue same direction) and Priority 3 (360\u00b0 scan not complete).",
+    "door_position": "not_visible",
+    "goal_state": false,
+    "elapsed_time": 64.06563448905945
+  },
+  "Step_7": {
+    "step": "7",
+    "position": "[0.  1.5 0. ]",
+    "yaw": "90.004906",
+    "collision_state": "1.0",
+    "command": "B1",
+    "state": "Search Object",
+    "room": "living room & kitchen",
+    "pred_room": "living room & kitchen",
+    "description": "TV visible on left side of frame. Applying Priority 1: Object visible but not centered (TV on left) -> rotate left (B1) to center.",
+    "door_position": "not_visible",
+    "goal_state": false,
+    "elapsed_time": 225.511492729187
+  },
+  "Step_8": {
+    "step": "8",
+    "position": "[0.  1.5 0. ]",
+    "yaw": "75.00519",
+    "collision_state": "1.0",
+    "command": "A1",
+    "state": "Reach Object",
+    "room": "living room & kitchen",
+    "pred_room": "living room & kitchen",
+    "description": "TV is centered in the frame. Applying Priority 1: move forward (A1) as the object is visible and there are no obstacles in front.",
+    "door_position": "not_visible",
+    "goal_state": true,
+    "elapsed_time": 206.13117790222168
+  },
+  "Step_9": {
+    "step": "9",
+    "position": "[0.48297486 1.5        0.12936583]",
+    "yaw": "75.00519",
+    "collision_state": "1.0",
+    "command": "E",
+    "state": "Describe Object",
+    "room": "living room & kitchen",
+    "pred_room": "living room & kitchen",
+    "description": "TV is centered and large in the frame, meeting the condition for Describe Object (as per output state rules).",
+    "door_position": "not_visible",
+    "goal_state": true,
+    "elapsed_time": 155.93239188194275
+  },
+  "Step_10": {
+    "step": "10",
+    "position": "[0.48297486 1.5        0.12936583]",
+    "yaw": "75.00519",
+    "collision_state": "1.0",
+    "command": "E",
+    "state": "Final",
+    "room": "living room & kitchen",
+    "pred_room": "living room & kitchen",
+    "description": "TV is centered on a wooden stand, large in size, and fully visible. Applying Policy Rule: Do not move the robot. Only assess and describe the visible object in the image.",
+    "door_position": "not_visible",
+    "goal_state": true,
+    "elapsed_time": 20.813705682754517
+  },
+  "End_Info": {
+    "total_steps": 10,
+    "total_time": 1130.1678149700165,
+    "result": "goal_reached"
+  }
+}

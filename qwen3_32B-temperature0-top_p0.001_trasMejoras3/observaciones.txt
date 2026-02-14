@@ -1,0 +1,25 @@
+
+Cuando hay dos puertas dice que la puerta del goal en q0 esta a la derecha y decide girar a la izquierda
+
+Bucle c1b1c1b1c1 en reachobject
+
+En q6 cuado estab en search Object giro a la izquierda cuando el objeto estaba a la derecha
+
+En q7 sabia que era bedrrom  y no cambio de estado
+
+0 "Go to the bathroom",                                      ->  Parado porque no se alinea correctamente
+1 "Go to the bedroom",                                       ->  Logrado pero no pasa de recognize room a stay room y lo he tenido que parar
+2 "Go to the living room or kitchen",                        ->  Logrado
+3 "Find the TV in the living room",                          ->  Logrado
+4 "Find the refrigerator in the living room or kitchen",     ->  Cancelado por c1b1c1b1 en reach object (Pintaba bien)
+5 "Find the faucet in the living room or kitchen",           ->  Parado por timeout 5 veces seguidas
+6 "Find the mirror in the bedroom",                          ->  Teletransporte cuando estaba apunto
+7 "Find the cabinet in the bedroom",                         ->  Parado por cambio de direccion erroneo
+8 "Find the sink in the bathroom",                           ->  
+9 "Find the toilet in the bathroom"                          ->  
+
+
+Parado por tiempo llamada ecesivo
+Parado por b1c1b1c1
+Logrado
+

@@ -1,0 +1,74 @@
+## State: **Reach Object**
+
+---
+
+## 🎯 GOAL
+Move precisely toward the desired object until you are close enough to stop and describe it.
+
+---
+
+
+## 🕹️ MOVEMENT COMMANDS
+
+Only return **ONE** movement command from the list below:
+
+### A. Forward movement:
+- `A1`: move forward 10 cm
+
+### B. Left rotation:
+- `B1`: rotate 15°
+
+### C. Right rotation:
+- `C1`: rotate 15°
+
+### D. Lateral movement:
+- `D1`: move 10 cm left
+- `D2`: move 10 cm right
+
+### E. Transition:
+- `E`: issue exclusively when transitioning to `Search Object` after the object is missing for 2+ steps or when transitioning to `Describe Object`
+
+---
+
+## 🧠 POLICY RULES (priority ordered)
+
+1️⃣ **FIRST PRIORITY: FAR APPROACH (Distance > 1m)**
+If the object is not close AND is visible within the central 60% of the frame:
+- **Action:** Move Forward (`A1`).
+- **Restriction:** Do NOT rotate to perfectly center it yet. As long as it is not close to the edges of the image, ADVANCE.
+- *Reasoning:* At a distance, forward movement is more efficient than micro-adjusting angles.
+
+2️⃣ **SECOND PRIORITY: KEEP IN FRAME (Edge Correction)**
+If the object is visible but is **close to the edge** of the image (risk of losing it):
+- **CASE A:** Object close to **Left** edge -> Return `B1` (Rotate Left).
+- **CASE B:** Object close to **Right** edge -> Return `C1` (Rotate Right).
+- Do not move forward (`A1`) in this step to avoid passing it.
+
+3️⃣ **THIRD PRIORITY: CLOSE RANGE PRECISION**
+If the object is close ( distance < 1 meter) and is not centered:
+-  Move forward (`A1`) if it is relatively centered, doesnt need to be perfectly centered.
+- **Mapping Rule:**
+  - If the object center is to the **LEFT** of the image center -> You MUST return `B1` (Rotate Left).
+  - If the object center is to the **RIGHT** of the image center -> You MUST return `C1` (Rotate Right).
+
+4️⃣ **FOURTH PRIORITY: LOST OBJECT**
+- If the object disappears from view for **2 or more consecutive steps**, you MUST transition to `Search Object` with movement `E`.
+
+---
+## 🔄 OUTPUT STATE RULES
+
+Choose the next FSM state:
+
+- `Reach Object`: if the object is still visible but not yet reached or aligned.
+- `Describe Object`: if the object is centered, and visually close ( Distance < 1m).
+- `Search Object`: if the object has disappeared from view for 2 or more consecutive steps, no recognizable object is in frame, or visual tracking is lost.
+
+---
+
+## ⚠️ NOTES
+
+- Avoid overshooting: stop once the object appears large and approximately centered.
+- Do not rotate if the object is already aligned.
+- If the object disappears from view for 2+ steps, stop and transition back to `Search Object` with movement `E`.
+- If the output state is `Describe Object`, always move with `E`.
+- Prioritize lateral adjustments over forward movement if the object is strongly off to one side.

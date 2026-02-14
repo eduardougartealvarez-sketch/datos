@@ -1,0 +1,81 @@
+python Simulator.py -a http://127.0.0.1:5001 -l -v -s 100 -q 4 -n mejoras1-qwen3_32B-temperature0-top_p0.001-q4-2
+
+[GIN] 2026/01/16 - 19:51:54 | 200 |         2m10s |       127.0.0.1 | POST     "/api/chat"
+[GIN] 2026/01/16 - 19:52:19 | 200 | 21.908673178s |       127.0.0.1 | POST     "/api/chat"
+[GIN] 2026/01/16 - 19:53:28 | 200 |          1m5s |       127.0.0.1 | POST     "/api/chat"
+[GIN] 2026/01/16 - 19:54:10 | 200 | 38.115914788s |       127.0.0.1 | POST     "/api/chat"
+[GIN] 2026/01/16 - 19:54:52 | 200 |  38.90216066s |       127.0.0.1 | POST     "/api/chat"
+[GIN] 2026/01/16 - 19:55:41 | 200 | 46.190761854s |       127.0.0.1 | POST     "/api/chat"
+[GIN] 2026/01/16 - 19:56:43 | 200 | 58.523557426s |       127.0.0.1 | POST     "/api/chat"
+[GIN] 2026/01/16 - 19:57:49 | 200 |          1m3s |       127.0.0.1 | POST     "/api/chat"
+[GIN] 2026/01/16 - 19:58:39 | 200 | 47.236506663s |       127.0.0.1 | POST     "/api/chat"
+[GIN] 2026/01/16 - 19:59:30 | 200 | 47.902679838s |       127.0.0.1 | POST     "/api/chat"
+[GIN] 2026/01/16 - 20:00:27 | 200 | 53.072621036s |       127.0.0.1 | POST     "/api/chat"
+[GIN] 2026/01/16 - 20:01:21 | 200 | 50.799500436s |       127.0.0.1 | POST     "/api/chat"
+[GIN] 2026/01/16 - 20:05:20 | 200 |         3m55s |       127.0.0.1 | POST     "/api/chat"
+^C[GIN] 2026/01/16 - 20:20:54 | 500 |        15m31s |       127.0.0.1 | POST     "/api/chat"
+
+
+{'room': 'living room & kitchen', 'movement': 'C1', 'state': 'Search Object', 'description': 'The room contains a dark red sofa, a large window with white curtains, and a wooden door on the left. The ceiling has wooden beams. The room is identified as the living room & kitchen. Rotating right to search for the kitchen area and refrigerator.', 'door_position': 'left'}
+{'room': 'living room & kitchen', 'movement': 'C1', 'state': 'Search Object', 'description': 'Living room with a dark red sofa, two windows with white curtains, and wooden ceiling. Refrigerator not visible. Continuing right rotation to explore the room as per consistency rule (previous movement was C1).', 'door_position': 'not_visible'}
+{'room': 'living room & kitchen', 'movement': 'C1', 'state': 'Search Object', 'description': 'Living room with sofa, windows, and TV. Refrigerator not visible. Continuing right rotation (C1) to maintain consistent scan direction.', 'door_position': 'not_visible'}
+{'room': 'living room & kitchen', 'movement': 'C1', 'state': 'Search Object', 'description': 'Living room with window, TV, and red sofa. Refrigerator not visible. Continuing right rotation scan (15°) to cover more area.', 'door_position': '
+not_visible'}
+{'room': 'living room & kitchen', 'movement': 'C1', 'state': 'Search Object', 'description': 'The robot is in a living room with a large window, a TV on a stand, and a wooden ceiling beam. The refrigerator is not visible. The robot is continuing to rotate right to scan the room.', 'door_position': 'not_visible'}
+{'room': 'living room & kitchen', 'movement': 'C1', 'state': 'Search Object', 'description': 'TV on a stand, window with white curtains, gray wall. Refrigerator not visible. Continuing right rotation to scan the room.', 'door_position': 'not_visible'}
+{'room': 'living room & kitchen', 'movement': 'C1', 'state': 'Search Object', 'description': 'Gray wall and TV stand visible; refrigerator not found. Continuing right rotation (C1) to explore the room per consistency rule.', 'door_position': 'not_visible'}
+{'room': 'living room & kitchen', 'movement': 'C1', 'state': 'Search Object', 'description': 'The robot sees a gray wall on the left and a brick wall on the right. The refrigerator is not visible. Continuing right rotation to scan the room as per the consistency rule (previous movement was a right rotation).', 'door_position': 'not_visible'}
+{'room': 'living room & kitchen', 'movement': 'C1', 'state': 'Search Object', 'description': 'Corner of room with brick wall (right) and gray wall (left); refrigerator not visible; continuing right rotation scan to cover more area.', 'door_position': 'not_visible'}
+{'room': 'living room & kitchen', 'movement': 'C1', 'state': 'Search Object', 'description': 'The robot is facing a brick fireplace. The refrigerator is not visible. Continuing right rotation scan to cover more of the room.', 'door_position': 'not_visible'}
+{'room': 'living room & kitchen', 'movement': 'C1', 'state': 'Search Object', 'description': 'Brick fireplace on left, open view to a room with window and small table; refrigerator not visible. Continuing right rotation to scan the room.', 'door_position': 'not_visible'}
+{'room': 'living room & kitchen', 'movement': 'C1', 'state': 'Search Object', 'description': 'Brick wall and fireplace on left, gray wall in center, view into bedroom with chair and window, and an open door on the right. Refrigerator not visible. Continuing right rotation to scan the room as per consistency rule (10 previous right rotations).', 'door_position': 'right'}
+{'room': 'living room & kitchen', 'movement': 'C1', 'state': 'Search Object', 'description': 'The robot is in the living room & kitchen. The view shows a bedroom (with a window, chair, and table) in the center and a bathroom (with checkered floor) on the right. The refrigerator is not visible. Continuing right rotation to scan the room.', 'door_position': 'center'}
+
+
+
+
+
+
+
+
+----------------------------------------------------------------------------
+llamada distinta pasa exactamente lo mismo con tiempos parecidos
+------------------------------------------------------------------
+
+[GIN] 2026/01/16 - 20:22:57 | 200 |         1m39s |       127.0.0.1 | POST     "/api/chat"
+[GIN] 2026/01/16 - 20:23:22 | 200 | 21.960026387s |       127.0.0.1 | POST     "/api/chat"
+[GIN] 2026/01/16 - 20:24:30 | 200 |          1m5s |       127.0.0.1 | POST     "/api/chat"
+[GIN] 2026/01/16 - 20:25:12 | 200 | 38.201922962s |       127.0.0.1 | POST     "/api/chat"
+[GIN] 2026/01/16 - 20:25:46 | 200 | 31.695158739s |       127.0.0.1 | POST     "/api/chat"
+[GIN] 2026/01/16 - 20:26:35 | 200 |  46.56024721s |       127.0.0.1 | POST     "/api/chat"
+[GIN] 2026/01/16 - 20:27:36 | 200 | 57.930244021s |       127.0.0.1 | POST     "/api/chat"
+[GIN] 2026/01/16 - 20:28:42 | 200 |          1m3s |       127.0.0.1 | POST     "/api/chat"
+[GIN] 2026/01/16 - 20:29:33 | 200 | 47.217928727s |       127.0.0.1 | POST     "/api/chat"
+[GIN] 2026/01/16 - 20:30:24 | 200 | 48.032401623s |       127.0.0.1 | POST     "/api/chat"
+[GIN] 2026/01/16 - 20:31:21 | 200 | 53.260090886s |       127.0.0.1 | POST     "/api/chat"
+[GIN] 2026/01/16 - 20:32:15 | 200 | 51.028933669s |       127.0.0.1 | POST     "/api/chat"
+[GIN] 2026/01/16 - 20:36:14 | 200 |         3m55s |       127.0.0.1 | POST     "/api/chat"
+^C[GIN] 2026/01/16 - 20:49:00 | 500 |        12m42s |       127.0.0.1 | POST     "/api/chat"
+
+
+
+
+{'room': 'living room & kitchen', 'movement': 'C1', 'state': 'Search Object', 'description': 'The room contains a dark red sofa, a large window with white curtains, and a wooden door on the left. The ceiling has wooden beams. The room is identified as the living room & kitchen. Rotating right to search for the kitchen area and refrigerator.', 'door_position': 'left'}
+{'room': 'living room & kitchen', 'movement': 'C1', 'state': 'Search Object', 'description': 'Living room with a dark red sofa, two windows with white curtains, and wooden ceiling. Refrigerator not visible. Continuing right rotation to explore the room as per consistency rule (previous movement was C1).', 'door_position': 'not_visible'}
+{'room': 'living room & kitchen', 'movement': 'C1', 'state': 'Search Object', 'description': 'Living room with sofa, windows, and TV. Refrigerator not visible. Continuing right rotation (C1) to maintain consistent scan direction.', 'door_position': 'not_visible'}
+{'room': 'living room & kitchen', 'movement': 'C1', 'state': 'Search Object', 'description': 'Living room with window, TV, and red sofa. Refrigerator not visible. Continuing right rotation scan (15°) to cover more area.', 'door_position': 'not_visible'}
+{'room': 'living room & kitchen', 'movement': 'C1', 'state': 'Search Object', 'description': 'The room has a large window with white curtains, a flat-screen TV on a wooden stand, and a concrete wall. The refrigerator is not visible. Continuing right rotation scan to cover more of the room.', 'door_position': 'not_visible'}
+{'room': 'living room & kitchen', 'movement': 'C1', 'state': 'Search Object', 'description': 'TV on a stand, window with white curtains, gray wall. Refrigerator not visible. Continuing right rotation to scan the room.', 'door_position': 'not_visible'}
+{'room': 'living room & kitchen', 'movement': 'C1', 'state': 'Search Object', 'description': 'Gray wall and TV stand visible; refrigerator not found. Continuing right rotation (C1) to explore the room per consistency rule.', 'door_position': 'not_visible'}
+{'room': 'living room & kitchen', 'movement': 'C1', 'state': 'Search Object', 'description': 'The robot sees a gray wall on the left and a brick wall on the right. The refrigerator is not visible. Continuing right rotation to scan the room as per the consistency rule (previous movement was a right rotation).', 'door_position': 'not_visible'}
+{'room': 'living room & kitchen', 'movement': 'C1', 'state': 'Search Object', 'description': 'Corner of room with brick wall (right) and gray wall (left); refrigerator not visible; continuing right rotation scan to cover more area.', 'door_position': 'not_visible'}
+{'room': 'living room & kitchen', 'movement': 'C1', 'state': 'Search Object', 'description': 'The robot is facing a brick fireplace. The refrigerator is not visible. Continuing right rotation scan to cover more of the room.', 'door_position': 'not_visible'}
+{'room': 'living room & kitchen', 'movement': 'C1', 'state': 'Search Object', 'description': 'Brick fireplace on left, open view to a room with window and small table; refrigerator not visible. Continuing right rotation to scan the room.', 'door_position': 'not_visible'}
+{'room': 'living room & kitchen', 'movement': 'C1', 'state': 'Search Object', 'description': 'Brick wall and fireplace on left, gray wall in center, view into bedroom with chair and window, and an open door on the right. Refrigerator not visible. Continuing right rotation to scan the room as per consistency rule (10 previous right rotations).', 'door_position': 'right'}
+{'room': 'living room & kitchen', 'movement': 'C1', 'state': 'Search Object', 'description': 'The robot is in the living room & kitchen. The view shows a bedroom (with a window, chair, and table) in the center and a bathroom (with checkered floor) on the right. The refrigerator is not visible. Continuing right rotation to scan the room.', 'door_position': 'center'}
+
+
+
+
+
+

@@ -1,0 +1,160 @@
+{
+  "Experiment_Info": {
+    "experiment_name": "qwen3_32B-temperature0-top_p0.001-q6",
+    "query": "Find the mirror in the bedroom",
+    "query_id": 6,
+    "topology": {
+      "living room & kitchen": [
+        "bedroom",
+        "bathroom"
+      ],
+      "bedroom": [
+        "living room & kitchen"
+      ],
+      "bathroom": [
+        "living room & kitchen"
+      ]
+    },
+    "spawn_id": -1
+  },
+  "Step_1": {
+    "step": "1",
+    "position": "[0.  1.5 0. ]",
+    "yaw": "0.0",
+    "collision_state": "1.0",
+    "command": "B2",
+    "state": "Search open Door",
+    "room": "living room & kitchen",
+    "pred_room": "living room & kitchen",
+    "description": "A living room with a brown leather sofa, a window with white curtains, and a wooden door on the left.",
+    "door_position": "left",
+    "goal_state": false,
+    "elapsed_time": 104.98028063774109
+  },
+  "Step_2": {
+    "step": "2",
+    "position": "[0.  1.5 0. ]",
+    "yaw": "315.0008",
+    "collision_state": "1.0",
+    "command": "B1",
+    "state": "Search open Door",
+    "room": "living room & kitchen",
+    "pred_room": "living room & kitchen",
+    "description": "Kitchen area with refrigerator and table; closed double doors on the right; mirror on left wall (in current room).",
+    "door_position": "not_visible",
+    "goal_state": false,
+    "elapsed_time": 104.29254817962646
+  },
+  "Step_3": {
+    "step": "3",
+    "position": "[0.  1.5 0. ]",
+    "yaw": "300.00104",
+    "collision_state": "1.0",
+    "command": "B1",
+    "state": "Search open Door",
+    "room": "living room & kitchen",
+    "pred_room": "living room & kitchen",
+    "description": "Kitchen area with table, chairs, refrigerator, and window; no door visible",
+    "door_position": "not_visible",
+    "goal_state": false,
+    "elapsed_time": 30.98804521560669
+  },
+  "Step_4": {
+    "step": "4",
+    "position": "[0.  1.5 0. ]",
+    "yaw": "285.00128",
+    "collision_state": "1.0",
+    "command": "B1",
+    "state": "Search open Door",
+    "room": "living room & kitchen",
+    "pred_room": "living room & kitchen",
+    "description": "Kitchen with table, chairs, and refrigerator; no door visible",
+    "door_position": "not_visible",
+    "goal_state": false,
+    "elapsed_time": 26.74710965156555
+  },
+  "Step_5": {
+    "step": "5",
+    "position": "[0.  1.5 0. ]",
+    "yaw": "270.00153",
+    "collision_state": "1.0",
+    "command": "B1",
+    "state": "Search open Door",
+    "room": "living room & kitchen",
+    "pred_room": "living room & kitchen",
+    "description": "The robot is in a kitchen with a dining table, cabinets, and a large window. No door is visible in the current view.",
+    "door_position": "not_visible",
+    "goal_state": false,
+    "elapsed_time": 64.27664566040039
+  },
+  "Step_6": {
+    "step": "6",
+    "position": "[0.  1.5 0. ]",
+    "yaw": "255.00183",
+    "collision_state": "1.0",
+    "command": "B1",
+    "state": "Search open Door",
+    "room": "living room & kitchen",
+    "pred_room": "living room & kitchen",
+    "description": "A kitchen area with a counter, sink, and a closed door on the left. The room is the living room and kitchen.",
+    "door_position": "left",
+    "goal_state": false,
+    "elapsed_time": 66.31562495231628
+  },
+  "Step_7": {
+    "step": "7",
+    "position": "[0.  1.5 0. ]",
+    "yaw": "240.00215",
+    "collision_state": "1.0",
+    "command": "B1",
+    "state": "Search open Door",
+    "room": "living room & kitchen",
+    "pred_room": "living room & kitchen",
+    "description": "The robot is in a kitchen area with a sink, countertop, and a set of closed white double doors on the left. No open door is visible.",
+    "door_position": "not_visible",
+    "goal_state": false,
+    "elapsed_time": 44.74779915809631
+  },
+  "Step_8": {
+    "step": "8",
+    "position": "[0.  1.5 0. ]",
+    "yaw": "225.00246",
+    "collision_state": "1.0",
+    "command": "E",
+    "state": "Oriented Towards Door",
+    "room": "living room & kitchen",
+    "pred_room": "bathroom",
+    "description": "Bathroom with mirror and sink on the right. An open door on the left leads to a room (living room & kitchen) that is directly connected to the goal room (bedroom).",
+    "door_position": "left",
+    "goal_state": false,
+    "elapsed_time": 91.91284322738647
+  },
+  "Step_9": {
+    "step": "9",
+    "position": "[0.  1.5 0. ]",
+    "yaw": "225.00246",
+    "collision_state": "1.0",
+    "command": "A1",
+    "state": "Oriented Towards Door",
+    "room": "living room & kitchen",
+    "pred_room": "living room & kitchen",
+    "description": "The robot is in the living room & kitchen, facing a closed door (to the bedroom) in the center. An open doorway to the bathroom is on the left. The mirror above the kitchen counter is visible on the right.",
+    "door_position": "left",
+    "goal_state": false,
+    "elapsed_time": 261.6734299659729
+  },
+  "Step_10": {
+    "step": "10",
+    "position": "[-0.35356876  1.5        -0.35353848]",
+    "yaw": "225.00246",
+    "collision_state": "1.0",
+    "command": "A1",
+    "state": "Oriented Towards Door",
+    "room": "living room & kitchen",
+    "pred_room": "living room & kitchen",
+    "description": "The robot is in the living room & kitchen, facing a door to the bathroom on the left and a closed double door in the center. The mirror in the current room is not the target (which is in the bedroom).",
+    "door_position": "left",
+    "goal_state": false,
+    "elapsed_time": 257.1310589313507
+  }
+}

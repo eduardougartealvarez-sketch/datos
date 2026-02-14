@@ -1,0 +1,26 @@
+python Simulator.py -a http://127.0.0.1:5001 -l -v -s 100 -q 1 -n qwen3_32B-temperature0-top_p0.001-q1
+
+
+
+[GIN] 2025/12/27 - 12:17:37 | 200 |         1m30s |       127.0.0.1 | POST     "/api/chat"
+[GIN] 2025/12/27 - 12:18:36 | 200 | 50.554445732s |       127.0.0.1 | POST     "/api/chat"
+[GIN] 2025/12/27 - 12:19:08 | 200 | 28.621456892s |       127.0.0.1 | POST     "/api/chat"
+[GIN] 2025/12/27 - 12:19:58 | 200 | 46.864771599s |       127.0.0.1 | POST     "/api/chat"
+[GIN] 2025/12/27 - 12:20:20 | 200 | 19.683245945s |       127.0.0.1 | POST     "/api/chat"
+[GIN] 2025/12/27 - 12:22:19 | 200 |         1m56s |       127.0.0.1 | POST     "/api/chat"
+[GIN] 2025/12/27 - 12:23:10 | 200 | 47.689788133s |       127.0.0.1 | POST     "/api/chat"
+[GIN] 2025/12/27 - 12:49:41 | 500 |        26m27s |       127.0.0.1 | POST     "/api/chat"
+
+
+
+
+{'room': 'living room & kitchen', 'movement': 'B2', 'state': 'Search open Door', 'description': 'A living room with a brown leather sofa, a large window with white curtains, and a wooden door on the left.', 'door_position': 'left'}
+{'room': 'living room & kitchen', 'movement': 'B1', 'state': 'Search open Door', 'description': 'The scene shows a kitchen with a refrigerator, a table with chairs, and a closed double door on the right. The robot is in the living room & kitchen area.', 'door_position': 'not_visible'}
+{'room': 'living room & kitchen', 'movement': 'B1', 'state': 'Search open Door', 'description': 'Kitchen area with dining table, chairs, refrigerator, and patterned tile backsplash. No door visible.', 'door_position': 'not_visible'}
+{'room': 'living room & kitchen', 'movement': 'B1', 'state': 'Search open Door', 'description': 'The robot is in a kitchen area with a table, chairs, and a refrigerator. No open door is visible in the current view.', 'door_position': 'not_visible'}
+{'room': 'living room & kitchen', 'movement': 'B1', 'state': 'Search open Door', 'description': 'The robot is in a kitchen with a dining table, cabinets, and a window. No door is visible in the current view.', 'door_position': 'not_visible'}
+{'room': 'living room & kitchen', 'movement': 'B1', 'state': 'Search open Door', 'description': 'A kitchen with a dining table, a closed door on the left, and a tiled backsplash. The robot is rotating left to search for an open door.', 'door_position': 'left'}
+{'room': 'living room & kitchen', 'movement': 'B1', 'state': 'Search open Door', 'description': 'The robot is in a kitchen area with a sink, countertop, and cabinets. Two closed white doors are visible on the left. No open door is visible in the current view.', 'door_position': 'not_visible'}
+
+
+Pare la ejecucion porque se quedo 30 colgado mins y no dio respuesta

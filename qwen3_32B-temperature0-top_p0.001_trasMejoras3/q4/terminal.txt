@@ -1,0 +1,37 @@
+python Simulator.py -a http://127.0.0.1:5001 -l -v -s 100 -q 4 -n mejoras3-qwen3_32B-temperature0-top_p0.001-q4
+
+
+
+
+
+[GIN] 2026/01/17 - 21:26:47 | 200 |         1m43s |       127.0.0.1 | POST     "/api/chat"
+[GIN] 2026/01/17 - 21:27:29 | 200 | 39.816846525s |       127.0.0.1 | POST     "/api/chat"
+[GIN] 2026/01/17 - 21:28:15 | 200 | 38.948407692s |       127.0.0.1 | POST     "/api/chat"
+[GIN] 2026/01/17 - 21:29:15 | 200 | 52.870116228s |       127.0.0.1 | POST     "/api/chat"
+[GIN] 2026/01/17 - 21:30:16 | 200 |  54.29826056s |       127.0.0.1 | POST     "/api/chat"
+[GIN] 2026/01/17 - 21:33:05 | 200 |         2m41s |       127.0.0.1 | POST     "/api/chat"
+[GIN] 2026/01/17 - 21:34:34 | 200 |         1m21s |       127.0.0.1 | POST     "/api/chat"
+[GIN] 2026/01/17 - 21:38:46 | 200 |          4m4s |       127.0.0.1 | POST     "/api/chat"
+time=2026-01-17T21:43:33.274+01:00 level=WARN source=runner.go:186 msg="truncating input prompt" limit=8192 prompt=8437 keep=4 new=8192
+[GIN] 2026/01/17 - 21:43:45 | 200 |         4m57s |       127.0.0.1 | POST     "/api/chat"
+[GIN] 2026/01/17 - 21:46:19 | 200 |         2m31s |       127.0.0.1 | POST     "/api/chat"
+[GIN] 2026/01/17 - 21:52:22 | 500 |          6m0s |       127.0.0.1 | POST     "/api/chat"
+[GIN] 2026/01/17 - 21:54:54 | 200 |         2m30s |       127.0.0.1 | POST     "/api/chat"
+[GIN] 2026/01/17 - 21:57:13 | 200 |         2m16s |       127.0.0.1 | POST     "/api/chat"
+[GIN] 2026/01/17 - 21:59:25 | 500 |          2m9s |       127.0.0.1 | POST     "/api/chat"
+
+
+
+
+{'room': 'living room & kitchen', 'movement': 'C1', 'state': 'Search Object', 'description': 'The room contains a dark red sofa, a large window with white curtains, and a wooden door on the left. The ceiling has wooden beams. The room is identified as the living room & kitchen. Rotating right to search for the kitchen area and refrigerator.', 'door_position': 'left'}
+{'room': 'living room & kitchen', 'movement': 'C2', 'state': 'Search Object', 'description': 'Living room with a dark red sofa, two windows with white curtains, and wooden ceiling. Refrigerator not visible. Continuing right rotation to cover more area.', 'door_position': 'not_visible'}
+{'room': 'living room & kitchen', 'movement': 'C2', 'state': 'Search Object', 'description': 'The scene shows a living room with a window, TV, and cabinet. The refrigerator is not visible. Continuing right rotation (C2) to explore the room as per the policy for consistent rotation in the same direction.', 'door_position': 'not_visible'}
+{'room': 'living room & kitchen', 'movement': 'C2', 'state': 'Search Object', 'description': 'A corner of a room with a brick wall on the right and a plain wall on the left. A partial view of a TV and a wooden frame is visible on the left. No refrigerator is visible. Continuing right rotation to explore the room.', 'door_position': 'not_visible'}
+{'room': 'living room & kitchen', 'movement': 'C2', 'state': 'Search Object', 'description': 'Brick fireplace on left, gray wall in center, open passage to right showing another room with window and table. Refrigerator not visible. Continuing right rotation to cover more area as per consistency rule (previous movement was C2).', 'door_position': 'right'}
+{'room': 'living room & kitchen', 'movement': 'C2', 'state': 'Search Object', 'description': 'Living room & kitchen: two open doorways (left to bedroom, center to bathroom). Refrigerator not visible. Continuing right rotation (C2) to scan the room.', 'door_position': 'center'}
+{'room': 'living room & kitchen', 'movement': 'C2', 'state': 'Search Object', 'description': 'In the kitchen area, two closed doors on the left, counter with sink and patterned tile on the right. Refrigerator not visible. Continuing right rotation to scan the room.', 'door_position': 'not_visible'}
+{'room': 'living room & kitchen', 'movement': 'C1', 'state': 'Reach Object', 'description': 'Refrigerator visible on the right. Using C1 (15° right rotation) to center it. Next state: Reach Object.', 'door_position': 'not_visible'}
+{'room': 'living room & kitchen', 'movement': 'C1', 'state': 'Reach Object', 'description': 'The refrigerator is visible on the right side of the image. The robot is in the kitchen. The refrigerator is not centered, so a right rotation (C1) is performed to bring it to the center as per the policy.', 'door_position': 'not_visible'}
+{'room': 'living room & kitchen', 'movement': 'B1', 'state': 'Reach Object', 'description': 'Refrigerator on the left, table and chairs in the foreground, double doors on the right.', 'door_position': 'right'}
+{'room': 'living room & kitchen', 'movement': 'C1', 'state': 'Reach Object', 'description': 'The refrigerator is visible in the background to the right. It is not centered, so a right rotation is needed to align it for closer approach.', 'door_position': 'not_visible'}
+{'room': 'living room & kitchen', 'movement': 'B1', 'state': 'Reach Object', 'description': 'Refrigerator visible in background, slightly left of center. Rotating left (B1) to center the object.', 'door_position': 'right'}

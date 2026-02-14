@@ -1,0 +1,11 @@
+Dejarle claro en el state 3 que gire derecha si el objeto esta en la derecha y viceversa.
+Tambien se ha cambiado el output para que ponga tambn exactamanete en que politica se ha basado para hacer e l movimiento.
+
+Se ha cambiado reach object para evitar el bucle b1 c1 b1 c1 del q4 cuando esta lejos.
+
+
+En search open door que cambie a oriented si sabe que es la goal room.
+
+En el state 7 que tenga cuidado si hay dos puertas en el frma solo se fije en la del goal.
+
+state 0 para que transidcion si esta en la habitacion

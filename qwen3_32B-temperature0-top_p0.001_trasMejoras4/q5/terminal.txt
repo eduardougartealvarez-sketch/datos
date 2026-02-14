@@ -1,0 +1,45 @@
+python Simulator.py -a http://127.0.0.1:5001 -l -v -s 100 -q 5 -n mejoras4-qwen3_32B-temperature0-top_p0.001-q5
+
+
+time=2026-01-18T16:54:25.016+01:00 level=INFO source=server.go:1339 msg="llama runner started in 8.87 seconds"
+[GIN] 2026/01/18 - 16:56:18 | 200 |          2m2s |       127.0.0.1 | POST     "/api/chat"
+[GIN] 2026/01/18 - 16:57:47 | 200 |         1m23s |       127.0.0.1 | POST     "/api/chat"
+[GIN] 2026/01/18 - 16:58:36 | 200 | 41.314583926s |       127.0.0.1 | POST     "/api/chat"
+[GIN] 2026/01/18 - 16:59:48 | 200 |          1m4s |       127.0.0.1 | POST     "/api/chat"
+[GIN] 2026/01/18 - 17:02:38 | 200 |         2m42s |       127.0.0.1 | POST     "/api/chat"
+[GIN] 2026/01/18 - 17:04:15 | 200 |         1m29s |       127.0.0.1 | POST     "/api/chat"
+[GIN] 2026/01/18 - 17:04:47 | 200 | 24.954754371s |       127.0.0.1 | POST     "/api/chat"
+[GIN] 2026/01/18 - 17:05:19 | 200 | 29.451127422s |       127.0.0.1 | POST     "/api/chat"
+[GIN] 2026/01/18 - 17:06:01 | 200 | 40.962484905s |       127.0.0.1 | POST     "/api/chat"
+[GIN] 2026/01/18 - 17:06:52 | 200 | 48.787969902s |       127.0.0.1 | POST     "/api/chat"
+[GIN] 2026/01/18 - 17:07:44 | 200 |  50.40183933s |       127.0.0.1 | POST     "/api/chat"
+[GIN] 2026/01/18 - 17:09:58 | 200 |         2m11s |       127.0.0.1 | POST     "/api/chat"
+[GIN] 2026/01/18 - 17:10:46 | 200 | 46.237328474s |       127.0.0.1 | POST     "/api/chat"
+[GIN] 2026/01/18 - 17:11:29 | 200 | 40.456798966s |       127.0.0.1 | POST     "/api/chat"
+[GIN] 2026/01/18 - 17:12:06 | 200 | 35.113865575s |       127.0.0.1 | POST     "/api/chat"
+[GIN] 2026/01/18 - 17:15:17 | 200 |          3m8s |       127.0.0.1 | POST     "/api/chat"
+[GIN] 2026/01/18 - 17:21:19 | 500 |          6m0s |       127.0.0.1 | POST     "/api/chat"
+[GIN] 2026/01/18 - 17:23:37 | 200 |         2m15s |       127.0.0.1 | POST     "/api/chat"
+[GIN] 2026/01/18 - 17:26:57 | 200 |         3m18s |       127.0.0.1 | POST     "/api/chat"
+[GIN] 2026/01/18 - 17:28:25 | 200 |         1m21s |       127.0.0.1 | POST     "/api/chat"
+[GIN] 2026/01/18 - 17:29:22 | 500 | 48.829954216s |       127.0.0.1 | POST     "/api/chat"
+
+{'room': 'living room & kitchen', 'movement': 'C2', 'state': 'Search Object', 'description': "The room is identified as 'living room & kitchen' from the topological map. The current view shows a living room with a sofa and a window. To search for the kitchen area (where the faucet might be), we rotate 45° to the right to maximize field of view coverage. Applying Policy Rule: 'Use small forward steps or in-place rotations to scan the environment' and 'Try to maximize field of view coverage to gather more visual clues'.", 'door_position': 'left'}
+{'room': 'living room & kitchen', 'movement': 'C2', 'state': 'Search Object', 'description': 'The faucet is not visible. Continuing right rotation (45°) to explore the room. Applying Priority 2: Exploration (No Object Visible) - must continue rotating in the same direction (right) as previous movement was C2.', 'door_position': 'not_visible'}
+{'room': 'living room & kitchen', 'movement': 'C2', 'state': 'Search Object', 'description': 'TV visible in living room, faucet not visible. Applying Priority 2: Exploration (No Object Visible) - must continue rotating in the same direction (right) to cover area faster.', 'door_position': 'not_visible'}
+{'room': 'living room & kitchen', 'movement': 'C2', 'state': 'Search Object', 'description': 'No faucet visible. Continuing right rotation to cover more area. Applying Priority 2: Exploration (No Object Visible) - consistency rule for same direction rotation.', 'door_position': 'not_visible'}
+{'room': 'living room & kitchen', 'movement': 'C2', 'state': 'Search Object', 'description': 'The faucet is not visible. Continuing consistent right rotation (45°) to cover new areas. Applying Priority 2: Exploration (No Object Visible) - must continue rotating in the same direction (right) as previous movement was C2.', 'door_position': 'center'}
+{'room': 'living room & kitchen', 'movement': 'C2', 'state': 'Search Object', 'description': 'In living room & kitchen; sink visible but faucet not in frame. Continuing right rotation (5th step of 45°) to complete 360° scan. Applying Priority 2: Exploration (No Object Visible) and Consistency Rule (must continue same direction).', 'door_position': 'left'}
+{'room': 'living room & kitchen', 'movement': 'A1', 'state': 'Reach Object', 'description': 'Faucet is visible and centered in the frame. Applying Priority 1: CASE A (Roughly Centered).', 'door_position': 'not_visible'}
+{'room': 'living room & kitchen', 'movement': 'A1', 'state': 'Reach Object', 'description': 'Faucet visible in the center of the frame, distance > 1m. Applying Priority 1: FAR APPROACH to move forward.', 'door_position': 'not_visible'}
+{'room': 'living room & kitchen', 'movement': 'A1', 'state': 'Reach Object', 'description': 'Faucet visible in the center of the frame at a distance > 1m. Applying Priority 1: FAR APPROACH to move forward.', 'door_position': 'not_visible'}
+{'room': 'living room & kitchen', 'movement': 'A1', 'state': 'Reach Object', 'description': 'The faucet is visible in the center of the frame. Applying Priority 1: FAR APPROACH because the object is visible in the central 60% and not close (distance > 1m).', 'door_position': 'not_visible'}
+{'room': 'living room & kitchen', 'movement': 'A1', 'state': 'Reach Object', 'description': 'Faucet visible in central 60% of frame, not touching edges. Applying Priority 1: FAR APPROACH.', 'door_position': 'not_visible'}
+{'room': 'living room & kitchen', 'movement': 'A1', 'state': 'Reach Object', 'description': 'The faucet is visible in the central 60% of the frame and the robot is not close (distance > 1m). Applying Priority 1: Far Approach.', 'door_position': 'not_visible'}
+{'room': 'living room & kitchen', 'movement': 'B1', 'state': 'Reach Object', 'description': 'Faucet visible but close to left edge. Applying Priority 2: Edge Correction (Case A) to keep object in frame.', 'door_position': 'not_visible'}
+{'room': 'living room & kitchen', 'movement': 'A1', 'state': 'Reach Object', 'description': 'Faucet visible in the center of the frame. Applying Priority 1: FAR APPROACH (Distance > 1m) because the object is visible and not close to the edges, so move forward.', 'door_position': 'not_visible'}
+{'room': 'living room & kitchen', 'movement': 'A1', 'state': 'Reach Object', 'description': 'Faucet visible in center of frame, not close. Applying Priority 1: FAR APPROACH (Distance > 1m) to move forward.', 'door_position': 'not_visible'}
+{'room': 'unknown', 'movement': 'B1', 'state': 'Reach Object', 'description': 'Faucet visible but close to left edge; applying Priority 2 (KEEP IN FRAME) to prevent losing it by rotating left.', 'door_position': 'not_visible'}
+{'room': 'bathroom', 'movement': 'E', 'state': 'Search Object', 'description': 'The target faucet (in living room or kitchen) is not visible; current image shows a bathroom faucet. Applying Priority 4: LOST OBJECT (2+ consecutive steps without target).', 'door_position': 'not_visible'}
+{'room': 'bathroom', 'movement': 'B2', 'state': 'Search Object', 'description': 'Target object (faucet in living room/kitchen) not visible. Current room: bathroom. Applying Priority 2: Exploration (No Object Visible) with 45° rotation (B2) to cover area faster. Consistent with last rotation direction (left) to avoid reversing.', 'door_position': 'not_visible'}
+{'room': 'living room & kitchen', 'movement': 'B2', 'state': 'Search Object', 'description': 'Current scene: A kitchen-like area with a countertop, backsplash, and a large cabinet. The faucet is not visible. Applying Priority 2: Consistency Rule (2nd priority) because the target object is not visible and the previous movement was a left rotation (B2), so we continue rotating left to cover new areas.', 'door_position': 'not_visible'}

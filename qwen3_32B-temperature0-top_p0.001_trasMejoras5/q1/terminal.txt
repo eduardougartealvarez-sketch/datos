@@ -1,0 +1,24 @@
+python Simulator.py -a http://127.0.0.1:5001 -l -v -s 100 -q 1 -n mejoras5-qwen3_32B-temperature0-top_p0.001-q1
+
+
+
+
+{'room': 'living room & kitchen', 'movement': 'C1', 'state': 'Search open Door', 'description': 'The room has a sofa, a window, and a closed wooden door on the left. The room is identified as living room & kitchen. (Rule: Room Identification in Recognize Room state)', 'door_position': 'left'}
+{'room': 'living room & kitchen', 'movement': 'C2', 'state': 'Search open Door', 'description': 'The room has a sofa and two windows. No door visible. Following rule 3: continue rotating to scan the room (3rd priority).', 'door_position': 'not_visible'}
+{'room': 'living room & kitchen', 'movement': 'C2', 'state': 'Search open Door', 'description': 'View of window and TV in living room & kitchen. No door visible. Continuing 360° scan by rotating right (45°) to search for an open door (Rule 3).', 'door_position': 'not_visible'}
+{'room': 'living room & kitchen', 'movement': 'C2', 'state': 'Search open Door', 'description': 'Gray wall and brick wall visible, no open door. Continuing 360° scan (rule 3).', 'door_position': 'not_visible'}
+{'room': 'living room & kitchen', 'movement': 'C1', 'state': 'Search open Door', 'description': 'Brick fireplace on left, open door on right leading to a room with window and table. Door not centered. Rule 1: rotate to center door.', 'door_position': 'right'}
+{'room': 'living room & kitchen', 'movement': 'E', 'state': 'Oriented Towards Door', 'description': 'Open door on the right leads to a room with a window and chair (bedroom), which is the goal room. Rule 2: switch to Oriented Towards Door with E.', 'door_position': 'right'}
+
+[GIN] 2026/01/24 - 11:44:27 | 200 |         3m56s |       127.0.0.1 | POST     "/api/chat"
+[GIN] 2026/01/24 - 11:47:25 | 200 |         2m52s |       127.0.0.1 | POST     "/api/chat"
+[GIN] 2026/01/24 - 11:49:06 | 200 |         1m27s |       127.0.0.1 | POST     "/api/chat"
+[GIN] 2026/01/24 - 11:50:44 | 200 |         1m22s |       127.0.0.1 | POST     "/api/chat"
+[GIN] 2026/01/24 - 11:58:57 | 200 |         7m56s |       127.0.0.1 | POST     "/api/chat"
+[GIN] 2026/01/24 - 12:11:03 | 500 |         12m0s |       127.0.0.1 | POST     "/api/chat"
+[GIN] 2026/01/24 - 12:12:35 | 200 |         1m29s |       127.0.0.1 | POST     "/api/chat"
+  [GIN] 2026/01/24 - 12:24:38 | 500 |         12m0s |       127.0.0.1 | POST     "/api/chat"
+[GIN] 2026/01/24 - 12:36:40 | 500 |         12m0s |       127.0.0.1 | POST     "/api/chat"
+time=2026-01-24T12:39:27.742+01:00 level=INFO source=server.go:1504 msg="aborting completion request due to client closing the connection"
+[GIN] 2026/01/24 - 12:39:27 | 500 |  5.811099335s |       127.0.0.1 | POST     "/api/chat"
+[GIN] 2026/01/24 - 12:39:27 | 500 |         2m44s |       127.0.0.1 | POST     "/api/chat"

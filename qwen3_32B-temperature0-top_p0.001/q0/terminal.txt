@@ -1,0 +1,38 @@
+python Simulator.py -a http://127.0.0.1:5001 -l -v -s 100 -q 0 -n qwen3_32B-temperature0-top_p0.001-q0
+
+
+[GIN] 2025/12/27 - 17:30:41 | 200 |         1m43s |       127.0.0.1 | POST     "/api/chat"
+[GIN] 2025/12/27 - 17:31:53 | 200 |          1m8s |       127.0.0.1 | POST     "/api/chat"
+[GIN] 2025/12/27 - 17:33:19 | 200 |         1m22s |       127.0.0.1 | POST     "/api/chat"
+[GIN] 2025/12/27 - 17:34:27 | 200 |          1m4s |       127.0.0.1 | POST     "/api/chat"
+[GIN] 2025/12/27 - 17:34:52 | 200 | 22.021179891s |       127.0.0.1 | POST     "/api/chat"
+[GIN] 2025/12/27 - 17:35:27 | 200 | 31.586350047s |       127.0.0.1 | POST     "/api/chat"
+[GIN] 2025/12/27 - 17:35:52 | 200 | 22.131891263s |       127.0.0.1 | POST     "/api/chat"
+[GIN] 2025/12/27 - 17:36:53 | 200 | 57.989845141s |       127.0.0.1 | POST     "/api/chat"
+[GIN] 2025/12/27 - 17:37:39 | 200 | 43.152470782s |       127.0.0.1 | POST     "/api/chat"
+[GIN] 2025/12/27 - 17:40:03 | 200 |         2m21s |       127.0.0.1 | POST     "/api/chat"
+[GIN] 2025/12/27 - 17:42:08 | 200 |          2m2s |       127.0.0.1 | POST     "/api/chat"
+[GIN] 2025/12/27 - 17:43:54 | 200 |         1m43s |       127.0.0.1 | POST     "/api/chat"
+[GIN] 2025/12/27 - 17:45:45 | 200 |         1m48s |       127.0.0.1 | POST     "/api/chat"
+time=2025-12-27T17:50:26.456+01:00 level=WARN source=runner.go:186 msg="truncating input prompt" limit=8192 prompt=8342 keep=4 new=8192
+[GIN] 2025/12/27 - 17:50:38 | 200 |         4m50s |       127.0.0.1 | POST     "/api/chat"
+[GIN] 2025/12/27 - 17:53:10 | 200 |         2m29s |       127.0.0.1 | POST     "/api/chat"
+[GIN] 2025/12/27 - 18:10:18 | 500 |         17m6s |       127.0.0.1 | POST     "/api/chat"
+
+
+
+{'room': 'living room & kitchen', 'movement': 'B1', 'state': 'Search open Door', 'description': 'The room has a large window with white curtains, a brown leather sofa, and a wooden door on the left. The ceiling is wooden and the floor is wooden.', 'door_position': 'left'}
+{'room': 'living room & kitchen', 'movement': 'B1', 'state': 'Search open Door', 'description': 'A living room with a red leather sofa, a large window with white curtains, and a closed wooden door on the left.', 'door_position': 'left'}
+{'room': 'living room & kitchen', 'movement': 'B1', 'state': 'Search open Door', 'description': 'The room contains a refrigerator, a couch, and a closed wooden door in the center. No open door is visible.', 'door_position': 'center'}
+{'room': 'living room & kitchen', 'movement': 'B1', 'state': 'Search open Door', 'description': 'kitchen area with table, chairs, refrigerator, and closed double doors on the right', 'door_position': 'right'}
+{'room': 'living room & kitchen', 'movement': 'B1', 'state': 'Search open Door', 'description': 'The robot is in a kitchen with a dining table, chairs, refrigerator, and patterned tile backsplash. No door is visible in the current view.', 'door_position': 'not_visible'}
+{'room': 'living room & kitchen', 'movement': 'B1', 'state': 'Search open Door', 'description': 'The robot is in a kitchen with a table, chairs, and a refrigerator. No open door is visible in the current view.', 'door_position': 'not_visible'}
+{'room': 'living room & kitchen', 'movement': 'B1', 'state': 'Search open Door', 'description': 'A kitchen with a dining table, cabinets, and a window. No door is visible in the current view.', 'door_position': 'not_visible'}
+{'room': 'living room & kitchen', 'movement': 'B1', 'state': 'Search open Door', 'description': 'The robot is in a kitchen with a dining table. A closed white door is visible on the left. The robot is scanning for an open door to the bathroom.', 'door_position': 'not_visible'}
+{'room': 'living room & kitchen', 'movement': 'B1', 'state': 'Search open Door', 'description': 'The room has a kitchen counter with a sink and a dishwasher, a table, and two closed white doors on the left. No open door is visible.', 'door_position': 'not_visible'}
+{'room': 'living room & kitchen', 'movement': 'E', 'state': 'Oriented Towards Door', 'description': 'The robot is in the living room & kitchen, with an open door on the left leading to the bathroom (goal room). The room has a sink and mirror on the right and a white cabinet in the center.', 'door_position': 'left'}
+{'room': 'unknown', 'movement': 'A1', 'state': 'Oriented Towards Door', 'description': 'The robot is in a room with a wooden ceiling, gray walls, and a sink with a mirror on the right. A door is visible on the left leading to a room with a checkered floor.', 'door_position': 'left'}
+{'room': 'living room & kitchen', 'movement': 'A1', 'state': 'Oriented Towards Door', 'description': 'The robot is in the living room & kitchen. The bathroom door is visible on the left, but the robot is not yet aligned with it. The door is not close (small in the frame).', 'door_position': 'left'}
+{'room': 'living room & kitchen', 'movement': 'A1', 'state': 'Oriented Towards Door', 'description': 'The robot is in the living room & kitchen. The bathroom door is visible on the left side of the image and is not close. The robot is moving forward to approach the bathroom door.', 'door_position': 'left'}
+{'room': 'living room & kitchen', 'movement': 'A1', 'state': 'Oriented Towards Door', 'description': 'The robot is facing a closed double door in the center of the room. The open doorway to the bathroom is on the left.', 'door_position': 'center'}
+{'room': 'living room & kitchen', 'movement': 'A1', 'state': 'Oriented Towards Door', 'description': 'A closed double door is centered in the frame, with gray walls and wooden floor. The door is not close (not cropped at top/bottom).', 'door_position': 'center'}

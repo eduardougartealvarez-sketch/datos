@@ -1,0 +1,115 @@
+{
+  "Experiment_Info": {
+    "experiment_name": "mejoras5-qwen3_32B-temperature0-top_p0.001-q3",
+    "query": "Find the TV in the living room",
+    "query_id": 3,
+    "topology": {
+      "living room & kitchen": [
+        "bedroom",
+        "bathroom"
+      ],
+      "bedroom": [
+        "living room & kitchen"
+      ],
+      "bathroom": [
+        "living room & kitchen"
+      ]
+    },
+    "spawn_id": -1
+  },
+  "Step_1": {
+    "step": "1",
+    "position": "[0.  1.5 0. ]",
+    "yaw": "0.0",
+    "collision_state": "1.0",
+    "command": "C2",
+    "state": "Search Object",
+    "room": "living room & kitchen",
+    "pred_room": "living room & kitchen",
+    "actual_room": "living room & kitchen",
+    "description": "Sofa, window, and left door visible. TV not seen. (Rule: room matches user query and goal is to find object inside).",
+    "door_position": "left",
+    "goal_state": false,
+    "elapsed_time": 401.0448749065399
+  },
+  "Step_2": {
+    "step": "2",
+    "position": "[0.  1.5 0. ]",
+    "yaw": "44.999203",
+    "collision_state": "1.0",
+    "command": "C1",
+    "state": "Search Object",
+    "room": "living room & kitchen",
+    "pred_room": "living room & kitchen",
+    "actual_room": "living room & kitchen",
+    "description": "TV visible on the right side of the frame. Applying rule 1 (CASE C) for object on the right: rotate right 15\u00b0 (C1).",
+    "door_position": "not_visible",
+    "goal_state": true,
+    "elapsed_time": 312.3938822746277
+  },
+  "Step_3": {
+    "step": "3",
+    "position": "[0.  1.5 0. ]",
+    "yaw": "59.998962",
+    "collision_state": "1.0",
+    "command": "A1",
+    "state": "Reach Object",
+    "room": "living room & kitchen",
+    "pred_room": "living room & kitchen",
+    "actual_room": "living room & kitchen",
+    "description": "TV is centered in the frame, no obstacles in front. Rule 1\ufe0f\u20e3 CASE A: move forward (A1).",
+    "door_position": "not_visible",
+    "goal_state": true,
+    "elapsed_time": 85.59938144683838
+  },
+  "Step_4": {
+    "step": "4",
+    "position": "[0.43300834 1.5        0.2500079 ]",
+    "yaw": "59.998962",
+    "collision_state": "1.0",
+    "command": "C1",
+    "state": "Reach Object",
+    "room": "living room & kitchen",
+    "pred_room": "living room & kitchen",
+    "actual_room": "living room & kitchen",
+    "description": "TV is visible on the right side of the frame, not centered. Applying rule 3 (close range precision) for object to the right: rotate right.",
+    "door_position": "not_visible",
+    "goal_state": true,
+    "elapsed_time": 380.6036124229431
+  },
+  "Step_5": {
+    "step": "5",
+    "position": "[0.43300834 1.5        0.2500079 ]",
+    "yaw": "74.998726",
+    "collision_state": "1.0",
+    "command": "E",
+    "state": "Describe Object",
+    "room": "living room & kitchen",
+    "pred_room": "living room & kitchen",
+    "actual_room": "living room & kitchen",
+    "description": "TV centered and close. Transitioning to Describe Object (as per rule: object centered and visually close).",
+    "door_position": "not_visible",
+    "goal_state": true,
+    "elapsed_time": 136.84112811088562
+  },
+  "Step_6": {
+    "step": "6",
+    "position": "[0.43300834 1.5        0.2500079 ]",
+    "yaw": "74.998726",
+    "collision_state": "1.0",
+    "command": "E",
+    "state": "Final",
+    "room": "living room & kitchen",
+    "pred_room": "living room & kitchen",
+    "actual_room": "living room & kitchen",
+    "description": "The TV is centered on a wooden stand, large in size, and positioned against a gray wall. The window with white curtains is visible to the left. (Rule: Describe Object - no movement, focus on object characteristics)",
+    "door_position": "not_visible",
+    "goal_state": true,
+    "elapsed_time": 31.51519799232483
+  },
+  "End_Info": {
+    "total_steps": 6,
+    "total_time": 1347.9980771541595,
+    "result": "goal_reached"
+  }
+}

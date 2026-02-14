@@ -1,0 +1,24 @@
+python Simulator.py -a http://127.0.0.1:5001 -l -v -s 100 -q 3 -n mejoras3-qwen3_32B-temperature0-top_p0.001-q3
+
+
+[GIN] 2026/01/17 - 19:45:33 | 200 |          2m6s |       127.0.0.1 | POST     "/api/chat"
+[GIN] 2026/01/17 - 19:46:05 | 200 | 29.276112308s |       127.0.0.1 | POST     "/api/chat"
+[GIN] 2026/01/17 - 19:52:12 | 500 |          6m0s |       127.0.0.1 | POST     "/api/chat"
+[GIN] 2026/01/17 - 19:55:42 | 200 |         3m28s |       127.0.0.1 | POST     "/api/chat"
+[GIN] 2026/01/17 - 19:56:26 | 200 | 41.975334428s |       127.0.0.1 | POST     "/api/chat"
+[GIN] 2026/01/17 - 19:56:43 | 200 | 15.637409081s |       127.0.0.1 | POST     "/api/chat"
+
+
+
+{'room': 'living room & kitchen', 'movement': 'C1', 'state': 'Search Object', 'description': 'Living room with sofa, window, and left door. TV not visible. Rotating right to scan for TV.', 'door_position': 'left'}
+{'room': 'living room & kitchen', 'movement': 'C2', 'state': 'Search Object', 'description': 'Living room with a dark red sofa, two windows with white curtains, and wooden ceiling. TV not visible. Continuing right rotation to cover more area as per exploration policy (45° rotation to maintain consistent direction).', 'door_position': 'not_visible'}
+{'room': 'living room & kitchen', 'movement': 'A1', 'state': 'Reach Object', 'description': 'The TV is clearly visible and centered in the frame. The room has a window with white curtains and a TV on a stand. Since the object is found and centered, we move forward to get closer and transition to the next state.', 'door_position': 'not_visible'}
+{'room': 'living room & kitchen', 'movement': 'E', 'state': 'Describe Object', 'description': 'TV is centered and large in the frame, meeting the criteria for being close enough. Transitioning to describe.', 'door_position': 'not_visible'}
+{'room': 'living room & kitchen', 'movement': 'E', 'state': 'Final', 'description': 'The TV is centered in the image, a large flat-screen on a wooden stand. It is positioned against a gray wall near a window with white curtains. The object is fully visible and in focus.', 'door_position': 'not_visible'}
+Goal reached! Ending simulation.
+Logs saved to experiment_mejoras3-qwen3_32B-temperature0-top_p0.001-q3_spawn_-1.json
+Video saved to videos/experiment_mejoras3-qwen3_32B-temperature0-top_p0.001-q3_spawn_-1.mp4
+Video (back) saved to videos/experiment_mejoras3-qwen3_32B-temperature0-top_p0.001-q3_spawn_-1_back.mp4
+
+
+

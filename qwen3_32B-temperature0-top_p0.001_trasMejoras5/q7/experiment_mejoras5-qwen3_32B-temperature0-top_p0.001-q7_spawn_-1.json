@@ -1,0 +1,155 @@
+{
+  "Experiment_Info": {
+    "experiment_name": "mejoras5-qwen3_32B-temperature0-top_p0.001-q7",
+    "query": "Find the cabinet in the bedroom",
+    "query_id": 7,
+    "topology": {
+      "living room & kitchen": [
+        "bedroom",
+        "bathroom"
+      ],
+      "bedroom": [
+        "living room & kitchen"
+      ],
+      "bathroom": [
+        "living room & kitchen"
+      ]
+    },
+    "spawn_id": -1
+  },
+  "Step_1": {
+    "step": "1",
+    "position": "[0.  1.5 0. ]",
+    "yaw": "0.0",
+    "collision_state": "1.0",
+    "command": "B2",
+    "state": "Search open Door",
+    "room": "living room & kitchen",
+    "pred_room": "living room & kitchen",
+    "actual_room": "living room & kitchen",
+    "description": "Living room with sofa, window, and a door on the left. Room identified as 'living room & kitchen' (not the bedroom).",
+    "door_position": "left",
+    "goal_state": false,
+    "elapsed_time": 184.12223362922668
+  },
+  "Step_2": {
+    "step": "2",
+    "position": "[0.  1.5 0. ]",
+    "yaw": "315.0008",
+    "collision_state": "1.0",
+    "command": "B2",
+    "state": "Search open Door",
+    "room": "living room & kitchen",
+    "pred_room": "living room & kitchen",
+    "actual_room": "living room & kitchen",
+    "description": "Kitchen area with refrigerator and table; closed double doors on the right; continuing 360\u00b0 scan (rule 3)",
+    "door_position": "not_visible",
+    "goal_state": false,
+    "elapsed_time": 94.31236433982849
+  },
+  "Step_3": {
+    "step": "3",
+    "position": "[0.  1.5 0. ]",
+    "yaw": "270.00153",
+    "collision_state": "1.0",
+    "command": "B2",
+    "state": "Search open Door",
+    "room": "living room & kitchen",
+    "pred_room": "living room & kitchen",
+    "actual_room": "living room & kitchen",
+    "description": "kitchen area with table and chairs, no door visible; continuing 360\u00b0 scan (rule 3)",
+    "door_position": "not_visible",
+    "goal_state": false,
+    "elapsed_time": 53.197657108306885
+  },
+  "Step_4": {
+    "step": "4",
+    "position": "[0.  1.5 0. ]",
+    "yaw": "225.00246",
+    "collision_state": "1.0",
+    "command": "B1",
+    "state": "Search open Door",
+    "room": "living room & kitchen",
+    "pred_room": "living room & kitchen",
+    "actual_room": "living room & kitchen",
+    "description": "Open door on left (checkered floor beyond) but room not confidently identified; rotating to center door (rule 1)",
+    "door_position": "left",
+    "goal_state": false,
+    "elapsed_time": 406.9283766746521
+  },
+  "Step_5": {
+    "step": "5",
+    "position": "[0.  1.5 0. ]",
+    "yaw": "210.00276",
+    "collision_state": "1.0",
+    "command": "B1",
+    "state": "Search open Door",
+    "room": "living room & kitchen",
+    "pred_room": "living room & kitchen",
+    "actual_room": "living room & kitchen",
+    "description": "The image shows an open door on the left leading to a room with a checkered floor and a white chair. The room beyond the door cannot be confidently identified as the bedroom. According to rule 1, we must rotate to center the door (which is on the left) by rotating 15\u00b0 left (B1).",
+    "door_position": "left",
+    "goal_state": false,
+    "elapsed_time": 550.6140398979187
+  },
+  "Step_6": {
+    "step": "6",
+    "position": "[0.  1.5 0. ]",
+    "yaw": "195.00307",
+    "collision_state": "1.0",
+    "command": "E",
+    "state": "Oriented Towards Door",
+    "room": "living room & kitchen",
+    "pred_room": "living room & kitchen",
+    "actual_room": "living room & kitchen",
+    "description": "Open door to the left leads to the bedroom (goal room) - rule 2\ufe0f\u20e3",
+    "door_position": "left",
+    "goal_state": false,
+    "elapsed_time": 470.10980010032654
+  },
+  "Step_7": {
+    "step": "7",
+    "position": "[0.  1.5 0. ]",
+    "yaw": "195.00307",
+    "collision_state": "1.0",
+    "command": "B1",
+    "state": "Oriented Towards Door",
+    "room": "living room & kitchen",
+    "pred_room": "living room & kitchen",
+    "actual_room": "living room & kitchen",
+    "description": "Target is bedroom. Ignoring bathroom door. Rotating left to center target (Rule 1A).",
+    "door_position": "left",
+    "goal_state": false,
+    "elapsed_time": 285.2454934120178
+  },
+  "Step_8": {
+    "step": "8",
+    "position": "[0.  1.5 0. ]",
+    "yaw": "180.00336",
+    "collision_state": "1.0",
+    "command": "A1",
+    "state": "Go Through Door",
+    "room": "living room & kitchen",
+    "pred_room": "living room & kitchen",
+    "actual_room": "living room & kitchen",
+    "description": "Target is bedroom. Ignoring bathroom door. Moving forward (A1) per rule 2.",
+    "door_position": "center",
+    "goal_state": false,
+    "elapsed_time": 317.287624835968
+  },
+  "Step_9": {
+    "step": "9",
+    "position": "[-2.9265744e-05  1.5000000e+00 -4.9999979e-01]",
+    "yaw": "180.00336",
+    "collision_state": "1.0",
+    "command": "",
+    "state": "Go Through Door",
+    "room": "living room & kitchen",
+    "pred_room": "",
+    "actual_room": "",
+    "description": "",
+    "door_position": "",
+    "goal_state": false,
+    "elapsed_time": 1600.1040070056915
+  }
+}

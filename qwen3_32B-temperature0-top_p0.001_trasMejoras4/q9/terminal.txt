@@ -1,0 +1,21 @@
+python Simulator.py -a http://127.0.0.1:5001 -l -v -s 100 -q 9 -n mejoras4-qwen3_32B-temperature0-top_p0.001-q9
+
+
+
+
+[GIN] 2026/01/18 - 18:48:08 | 200 |         3m50s |       127.0.0.1 | POST     "/api/chat"
+[GIN] 2026/01/18 - 18:48:58 | 200 | 42.820724879s |       127.0.0.1 | POST     "/api/chat"
+[GIN] 2026/01/18 - 18:49:46 | 200 | 41.059844153s |       127.0.0.1 | POST     "/api/chat"
+[GIN] 2026/01/18 - 18:54:42 | 200 |         4m49s |       127.0.0.1 | POST     "/api/chat"
+[GIN] 2026/01/18 - 18:56:29 | 200 |         1m40s |       127.0.0.1 | POST     "/api/chat"
+[GIN] 2026/01/18 - 18:58:45 | 200 |         2m13s |       127.0.0.1 | POST     "/api/chat"
+[GIN] 2026/01/18 - 19:04:48 | 500 |          6m0s |       127.0.0.1 | POST     "/api/chat"
+
+
+{'room': 'living room & kitchen', 'movement': 'B2', 'state': 'Search open Door', 'description': 'A living room with a sofa, window, and a closed door on the left. Rotating left to scan for an open door (Applying Policy Rule: Try to maximize field of view coverage).', 'door_position': 'left'}
+{'room': 'living room & kitchen', 'movement': 'B2', 'state': 'Search open Door', 'description': 'In living room & kitchen, kitchen area visible with closed double doors on right (not open). Continuing left rotation to scan for open door (Applying Priority 3: continue rotating in the same direction for consistency).', 'door_position': 'not_visible'}
+{'room': 'living room & kitchen', 'movement': 'B2', 'state': 'Search open Door', 'description': 'Applying Priority 3: Continue rotating to complete 360° scan (no door visible).', 'door_position': 'not_visible'}
+{'room': 'unknown', 'movement': 'B2', 'state': 'Search open Door', 'description': 'No open door visible; continuing exploration with 45° left rotation to scan for potential doorways. Applying Priority 3: Standard exploration using rotations to complete 360° scan before moving forward.', 'door_position': 'not_visible'}
+{'room': 'living room & kitchen', 'movement': 'E', 'state': 'Oriented Towards Door', 'description': 'Open door to the bathroom (goal room) visible on the right. Applying Priority 2: The door leads to the goal room (bathroom) so we switch to Oriented Towards Door.', 'door_position': 'right'}
+{'room': 'living room & kitchen', 'movement': 'C1', 'state': 'Oriented Towards Door', 'description': 'Target is bathroom. Ignoring bedroom door (centered). Applying Priority 1: Alignment because target door is on the right.', 'door_position': 'center'}
+

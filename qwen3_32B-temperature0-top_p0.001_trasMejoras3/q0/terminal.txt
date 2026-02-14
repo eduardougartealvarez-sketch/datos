@@ -1,0 +1,30 @@
+python Simulator.py -a http://127.0.0.1:5001 -l -v -s 100 -q 0 -n mejoras3-qwen3_32B-temperature0-top_p0.001-q0
+
+
+IN] 2026/01/17 - 19:45:33 | 200 |          2m6s |       127.0.0.1 | POST     "/api/chat"
+[GIN] 2026/01/17 - 19:46:05 | 200 | 29.276112308s |       127.0.0.1 | POST     "/api/chat"
+[GIN] 2026/01/17 - 19:52:12 | 500 |          6m0s |       127.0.0.1 | POST     "/api/chat"
+[GIN] 2026/01/17 - 19:55:42 | 200 |         3m28s |       127.0.0.1 | POST     "/api/chat"
+[GIN] 2026/01/17 - 19:56:26 | 200 | 41.975334428s |       127.0.0.1 | POST     "/api/chat"
+[GIN] 2026/01/17 - 19:56:43 | 200 | 15.637409081s |       127.0.0.1 | POST     "/api/chat"
+[GIN] 2026/01/17 - 20:04:06 | 500 |          6m0s |       127.0.0.1 | POST     "/api/chat"
+[GIN] 2026/01/17 - 20:05:30 | 200 |         1m22s |       127.0.0.1 | POST     "/api/chat"
+[GIN] 2026/01/17 - 20:06:33 | 200 | 55.147591255s |       127.0.0.1 | POST     "/api/chat"
+[GIN] 2026/01/17 - 20:07:17 | 200 |  37.28151854s |       127.0.0.1 | POST     "/api/chat"
+[GIN] 2026/01/17 - 20:08:19 | 200 | 53.402910509s |       127.0.0.1 | POST     "/api/chat"
+[GIN] 2026/01/17 - 20:10:29 | 200 |          2m2s |       127.0.0.1 | POST     "/api/chat"
+[GIN] 2026/01/17 - 20:16:33 | 500 |          6m0s |       127.0.0.1 | POST     "/api/chat"
+[GIN] 2026/01/17 - 20:18:44 | 200 |          2m8s |       127.0.0.1 | POST     "/api/chat"
+[GIN] 2026/01/17 - 20:23:26 | 200 |         4m40s |       127.0.0.1 | POST     "/api/chat"
+[GIN] 2026/01/17 - 20:28:46 | 200 |         5m15s |       127.0.0.1 | POST     "/api/chat"
+[GIN] 2026/01/17 - 20:31:32 | 500 |         2m44s |       127.0.0.1 | POST     "/api/chat"
+
+{'room': 'living room & kitchen', 'movement': 'C2', 'state': 'Search open Door', 'description': 'The room has a sofa, a window with curtains, and a closed wooden door on the left. The robot is in the living room and needs to find an open door to the bathroom. Rotating right to scan for other doors.', 'door_position': 'left'}
+{'room': 'living room & kitchen', 'movement': 'C2', 'state': 'Search open Door', 'description': 'The room has a sofa, TV, and a large window. No door is visible. Continuing to rotate right to search for an open door.', 'door_position': 'not_visible'}
+{'room': 'living room & kitchen', 'movement': 'C2', 'state': 'Search open Door', 'description': 'Gray wall and TV on stand visible; no door in sight. Continuing right rotation to complete 360° scan (3rd priority rule).', 'door_position': 'not_visible'}
+{'room': 'living room & kitchen', 'movement': 'C2', 'state': 'Search open Door', 'description': 'Brick fireplace and plain walls visible; no door in sight. Continuing right rotation to scan the room.', 'door_position': 'not_visible'}
+{'room': 'living room & kitchen', 'movement': 'B1', 'state': 'Search open Door', 'description': 'Two open doors visible: left (bedroom) and right (bathroom). The bathroom door (goal) is on the right and not centered. Rotating left 15° to center the bathroom door.', 'door_position': 'right'}
+{'room': 'living room & kitchen', 'movement': 'E', 'state': 'Oriented Towards Door', 'description': 'The robot is in the living room & kitchen. A white door on the right is open and leads to the bathroom (the goal room). The room beyond the door is not visible but the map and context confirm it is the bathroom. Therefore, the robot should transition to the next state to approach the door.', 'door_position': 'right'}
+{'room': 'living room & kitchen', 'movement': 'A1', 'state': 'Oriented Towards Door', 'description': "The robot is facing an open doorway to the bedroom (centered). The bathroom door is visible on the right. The robot is in the living room & kitchen. The door is centered but not close enough to cross, so the next state remains 'Oriented Towards Door'.", 'door_position': 'center'}
+{'room': 'unknown', 'movement': 'B1', 'state': 'Oriented Towards Door', 'description': 'The robot is facing a wall with a door on the left side of the frame. The door is visible but not centered, so the robot must rotate left to align with it. The policy prioritizes alignment over forward movement when the door is off-center.', 'door_position': 'left'}
+^CTraceback (most recent call last):

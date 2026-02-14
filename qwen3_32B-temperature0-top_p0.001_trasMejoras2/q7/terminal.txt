@@ -1,0 +1,29 @@
+python Simulator.py -a http://127.0.0.1:5001 -l -v -s 100 -q 7 -n mejoras1-qwen3_32B-temperature0-top_p0.001-q7-2
+
+
+[GIN] 2026/01/17 - 11:53:18 | 200 |         2m35s |       127.0.0.1 | POST     "/api/chat"
+[GIN] 2026/01/17 - 11:54:05 | 200 | 43.881927205s |       127.0.0.1 | POST     "/api/chat"
+[GIN] 2026/01/17 - 11:54:47 | 200 | 39.252551016s |       127.0.0.1 | POST     "/api/chat"
+[GIN] 2026/01/17 - 11:57:01 | 200 |         2m11s |       127.0.0.1 | POST     "/api/chat"
+[GIN] 2026/01/17 - 11:59:12 | 200 |          2m8s |       127.0.0.1 | POST     "/api/chat"
+[GIN] 2026/01/17 - 12:00:32 | 200 |         1m16s |       127.0.0.1 | POST     "/api/chat"
+[GIN] 2026/01/17 - 12:02:24 | 200 |         1m48s |       127.0.0.1 | POST     "/api/chat"
+[GIN] 2026/01/17 - 12:03:54 | 200 |         1m26s |       127.0.0.1 | POST     "/api/chat"
+[GIN] 2026/01/17 - 12:05:05 | 200 |          1m7s |       127.0.0.1 | POST     "/api/chat"
+[GIN] 2026/01/17 - 12:06:23 | 200 |         1m14s |       127.0.0.1 | POST     "/api/chat"
+[GIN] 2026/01/17 - 12:07:39 | 200 |         1m12s |       127.0.0.1 | POST     "/api/chat"
+[GIN] 2026/01/17 - 12:08:51 | 200 |         1m10s |       127.0.0.1 | POST     "/api/chat"
+
+
+{'room': 'living room & kitchen', 'movement': 'C1', 'state': 'Search open Door', 'description': 'The room has a sofa, a window with curtains, and a closed door on the left. The ceiling is wooden. The robot is in the living room & kitchen.', 'door_position': 'left'}
+{'room': 'living room & kitchen', 'movement': 'C1', 'state': 'Search open Door', 'description': 'The room has a brown leather sofa and two windows with white curtains. No door is visible. Continuing to rotate right to search for an open door.', 'door_position': 'not_visible'}
+{'room': 'living room & kitchen', 'movement': 'C1', 'state': 'Search open Door', 'description': 'A living room with a brown sofa, two windows with white curtains, and a TV stand. No door is visible. Continuing right rotation to search for an open door.', 'door_position': 'not_visible'}
+{'room': 'living room & kitchen', 'movement': 'C1', 'state': 'Search open Door', 'description': 'The room has a large window with white curtains, a TV on a cabinet, and a red sofa. No door is visible. The robot continues rotating to the right to search for a door.', 'door_position': 'not_visible'}
+{'room': 'living room & kitchen', 'movement': 'C1', 'state': 'Search open Door', 'description': 'The robot is in the living room & kitchen, facing a wall with a TV and a window. No door is visible. The robot continues rotating to the right to search for an open door to the bedroom.', 'door_position': 'not_visible'}
+{'room': 'living room & kitchen', 'movement': 'C1', 'state': 'Search open Door', 'description': 'The robot is in the living room & kitchen, facing a TV on a cabinet and a window. No open door is visible. The robot has been rotating to the right multiple times without finding a door.', 'door_position': 'not_visible'}
+{'room': 'living room & kitchen', 'movement': 'C1', 'state': 'Search open Door', 'description': 'The robot is in a room with a gray wall and a television on a wooden stand. No door is visible. The robot has been rotating to the right multiple times and is now facing a wall. The next step is to continue rotating to the right to search for an open door.', 'door_position': 'not_visible'}
+{'room': 'unknown', 'movement': 'C1', 'state': 'Search open Door', 'description': 'The robot is in a corner with a gray wall on the left and a brick wall on the right. No door is visible. The robot has been rotating to the right multiple times without finding a door, so it continues rotating to the right for consistency.', 'door_position': 'not_visible'}
+{'room': 'unknown', 'movement': 'C1', 'state': 'Search open Door', 'description': 'The robot is at a corner with a brick wall on the right and a plain wall on the left. No door is visible. The robot has been rotating to the right multiple times and continues to do so to explore the environment.', 'door_position': 'not_visible'}
+{'room': 'living room & kitchen', 'movement': 'C1', 'state': 'Search open Door', 'description': 'A brick wall (fireplace) and two plain walls are visible. No door is present in the current view. Continuing to rotate right to search for a door.', 'door_position': 'not_visible'}
+{'room': 'living room & kitchen', 'movement': 'E', 'state': 'Oriented Towards Door', 'description': 'Open door on right leads to bedroom (goal room). Rule 2: switch to Oriented Towards Door with E.', 'door_position': 'right'}
+{'room': 'living room & kitchen', 'movement': 'C1', 'state': 'Oriented Towards Door', 'description': 'The robot sees a brick fireplace on the left, a white wall in the center, and an open door to the right leading to a bedroom. The door is on the right side of the frame, so the robot must rotate right to center it. Policy: align the door by rotating right (C1).', 'door_position': 'right'}

@@ -1,0 +1,24 @@
+python Simulator.py -a http://127.0.0.1:5001 -l -v -s 100 -q 3 -n qwen3_32B-temperature0-top_p0.001-q3
+
+
+[GIN] 2025/12/27 - 12:53:01 | 200 |         1m53s |       127.0.0.1 | POST     "/api/chat"
+[GIN] 2025/12/27 - 12:58:39 | 200 |         5m35s |       127.0.0.1 | POST     "/api/chat"
+[GIN] 2025/12/27 - 13:00:19 | 200 |         1m30s |       127.0.0.1 | POST     "/api/chat"
+[GIN] 2025/12/27 - 13:02:37 | 200 |          2m9s |       127.0.0.1 | POST     "/api/chat"
+[GIN] 2025/12/27 - 13:04:29 | 200 |         1m48s |       127.0.0.1 | POST     "/api/chat"
+[GIN] 2025/12/27 - 13:08:44 | 200 |         4m12s |       127.0.0.1 | POST     "/api/chat"
+[GIN] 2025/12/27 - 13:09:58 | 200 |         1m10s |       127.0.0.1 | POST     "/api/chat"
+[GIN] 2025/12/27 - 13:11:09 | 200 |          1m8s |       127.0.0.1 | POST     "/api/chat"
+[GIN] 2025/12/27 - 13:13:07 | 200 |         1m54s |       127.0.0.1 | POST     "/api/chat"
+[GIN] 2025/12/27 - 13:43:35 | 500 |        30m24s |       127.0.0.1 | POST     "/api/chat"
+
+
+{'room': 'living room & kitchen', 'movement': 'C1', 'state': 'Search Object', 'description': 'A brown leather sofa in front, a window with white curtains behind the sofa, and a wooden door on the left. The TV is not visible.', 'door_position': 'left'}
+{'room': 'unknown', 'movement': 'B2', 'state': 'Search Object', 'description': 'The robot is in a room with a white wall and a door visible on the left side. The target object (red cup) is not visible in the current frame.', 'door_position': 'left'}
+{'room': 'living room & kitchen', 'movement': 'C2', 'state': 'Search Object', 'description': 'Refrigerator on left, wooden double door in center, couch on right; TV not visible', 'door_position': 'center'}
+{'room': 'living room & kitchen', 'movement': 'B1', 'state': 'Search Object', 'description': 'A living room with a brown leather couch, two windows with white curtains, and a wooden ceiling. The TV is not visible.', 'door_position': 'not_visible'}
+{'room': 'living room & kitchen', 'movement': 'C1', 'state': 'Search Object', 'description': 'A living room with a brown sofa, a window with white curtains, and a wooden door on the left. The TV is not visible.', 'door_position': 'left'}
+{'room': 'living room & kitchen', 'movement': 'B1', 'state': 'Search Object', 'description': 'Couch and two windows visible; TV not found. Rotating left to search.', 'door_position': 'not_visible'}
+{'room': 'living room & kitchen', 'movement': 'B1', 'state': 'Search Object', 'description': 'The room has a brown sofa, a window with white curtains, and a wooden door on the left. The TV is not visible.', 'door_position': 'left'}
+{'room': 'living room & kitchen', 'movement': 'C1', 'state': 'Search Object', 'description': 'Living room with brown double door on left, large window with white curtains on right, and dark red leather sofa in foreground. TV not visible.', 'door_position': 'left'}
+{'room': 'living room & kitchen', 'movement': 'B1', 'state': 'Search Object', 'description': 'The robot is in a living room with a brown sofa, a window with white curtains, and a wooden door on the left. The TV is not visible.', 'door_position': 'left'}

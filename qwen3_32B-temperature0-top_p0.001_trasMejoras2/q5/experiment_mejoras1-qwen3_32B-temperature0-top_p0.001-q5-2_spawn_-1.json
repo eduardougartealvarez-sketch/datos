@@ -1,0 +1,188 @@
+{
+  "Experiment_Info": {
+    "experiment_name": "mejoras1-qwen3_32B-temperature0-top_p0.001-q5-2",
+    "query": "Find the faucet in the living room or kitchen",
+    "query_id": 5,
+    "topology": {
+      "living room & kitchen": [
+        "bedroom",
+        "bathroom"
+      ],
+      "bedroom": [
+        "living room & kitchen"
+      ],
+      "bathroom": [
+        "living room & kitchen"
+      ]
+    },
+    "spawn_id": -1
+  },
+  "Step_1": {
+    "step": "1",
+    "position": "[0.  1.5 0. ]",
+    "yaw": "0.0",
+    "collision_state": "1.0",
+    "command": "C1",
+    "state": "Search Object",
+    "room": "living room & kitchen",
+    "pred_room": "living room & kitchen",
+    "description": "The room has a dark red sofa, a large window with white curtains, and a wooden door on the left. The ceiling is wooden. The room is identified as 'living room & kitchen' from the map. We rotate right to scan for the kitchen area and the faucet.",
+    "door_position": "left",
+    "goal_state": false,
+    "elapsed_time": 94.12449955940247
+  },
+  "Step_2": {
+    "step": "2",
+    "position": "[0.  1.5 0. ]",
+    "yaw": "14.999727",
+    "collision_state": "1.0",
+    "command": "C1",
+    "state": "Search Object",
+    "room": "living room & kitchen",
+    "pred_room": "living room & kitchen",
+    "description": "A living room with a brown leather sofa, two windows with white curtains, and a wooden ceiling. The faucet is not visible. Continuing right rotation to scan the room.",
+    "door_position": "not_visible",
+    "goal_state": false,
+    "elapsed_time": 38.53270936012268
+  },
+  "Step_3": {
+    "step": "3",
+    "position": "[0.  1.5 0. ]",
+    "yaw": "29.999462",
+    "collision_state": "1.0",
+    "command": "C1",
+    "state": "Search Object",
+    "room": "living room & kitchen",
+    "pred_room": "living room & kitchen",
+    "description": "The room has a sofa, two windows, and a TV. The faucet is not visible. Continuing right rotation to explore more of the room.",
+    "door_position": "not_visible",
+    "goal_state": false,
+    "elapsed_time": 34.3427517414093
+  },
+  "Step_4": {
+    "step": "4",
+    "position": "[0.  1.5 0. ]",
+    "yaw": "44.999203",
+    "collision_state": "1.0",
+    "command": "C1",
+    "state": "Search Object",
+    "room": "living room & kitchen",
+    "pred_room": "living room & kitchen",
+    "description": "Living room with sofa, TV, and window. No faucet visible. Continuing right rotation to scan the room.",
+    "door_position": "not_visible",
+    "goal_state": false,
+    "elapsed_time": 40.91361379623413
+  },
+  "Step_5": {
+    "step": "5",
+    "position": "[0.  1.5 0. ]",
+    "yaw": "59.998962",
+    "collision_state": "1.0",
+    "command": "C1",
+    "state": "Search Object",
+    "room": "living room & kitchen",
+    "pred_room": "living room & kitchen",
+    "description": "Living room area with window and TV. No faucet visible. Continuing right rotation to explore.",
+    "door_position": "not_visible",
+    "goal_state": false,
+    "elapsed_time": 40.730602502822876
+  },
+  "Step_6": {
+    "step": "6",
+    "position": "[0.  1.5 0. ]",
+    "yaw": "74.998726",
+    "collision_state": "1.0",
+    "command": "C1",
+    "state": "Search Object",
+    "room": "living room & kitchen",
+    "pred_room": "living room & kitchen",
+    "description": "TV on stand, window with curtains, gray wall; faucet not visible; continuing right rotation to search",
+    "door_position": "not_visible",
+    "goal_state": false,
+    "elapsed_time": 50.151504039764404
+  },
+  "Step_7": {
+    "step": "7",
+    "position": "[0.  1.5 0. ]",
+    "yaw": "89.99847",
+    "collision_state": "1.0",
+    "command": "C1",
+    "state": "Search Object",
+    "room": "living room & kitchen",
+    "pred_room": "living room & kitchen",
+    "description": "The image shows a gray wall and a TV on a stand. The faucet is not visible. Continuing right rotation to search for the faucet as per the consistency rule (previous movement was a right rotation).",
+    "door_position": "not_visible",
+    "goal_state": false,
+    "elapsed_time": 73.87683510780334
+  },
+  "Step_8": {
+    "step": "8",
+    "position": "[0.  1.5 0. ]",
+    "yaw": "104.99818",
+    "collision_state": "1.0",
+    "command": "C1",
+    "state": "Search Object",
+    "room": "living room & kitchen",
+    "pred_room": "living room & kitchen",
+    "description": "Gray wall on left, brick wall on right; no faucet visible. Continuing right rotation scan to cover more of the room.",
+    "door_position": "not_visible",
+    "goal_state": false,
+    "elapsed_time": 38.16070795059204
+  },
+  "Step_9": {
+    "step": "9",
+    "position": "[0.  1.5 0. ]",
+    "yaw": "119.99785",
+    "collision_state": "1.0",
+    "command": "C1",
+    "state": "Search Object",
+    "room": "living room & kitchen",
+    "pred_room": "living room & kitchen",
+    "description": "Brick wall on the right, plain wall on the left. No faucet visible.",
+    "door_position": "not_visible",
+    "goal_state": false,
+    "elapsed_time": 109.68894481658936
+  },
+  "Step_10": {
+    "step": "10",
+    "position": "[0.  1.5 0. ]",
+    "yaw": "134.99754",
+    "collision_state": "1.0",
+    "command": "C1",
+    "state": "Search Object",
+    "room": "living room & kitchen",
+    "pred_room": "living room & kitchen",
+    "description": "Brick fireplace visible; faucet not found. Continuing right rotation (15\u00b0) to maintain consistent exploration.",
+    "door_position": "not_visible",
+    "goal_state": false,
+    "elapsed_time": 87.7833502292633
+  },
+  "Step_11": {
+    "step": "11",
+    "position": "[0.  1.5 0. ]",
+    "yaw": "149.99724",
+    "collision_state": "1.0",
+    "command": "C1",
+    "state": "Search Object",
+    "room": "living room & kitchen",
+    "pred_room": "living room & kitchen",
+    "description": "The robot is in the living room & kitchen, facing a brick fireplace on the left and a gray wall. To the right, there is an open doorway leading to another room with a window and a small table. The faucet is not visible. Continuing right rotation to cover more area as per the exploration rule (same direction as previous movement).",
+    "door_position": "right",
+    "goal_state": false,
+    "elapsed_time": 66.67627906799316
+  },
+  "Step_12": {
+    "step": "12",
+    "position": "[0.  1.5 0. ]",
+    "yaw": "164.99693",
+    "collision_state": "1.0",
+    "command": "C1",
+    "state": "Search Object",
+    "room": "living room & kitchen",
+    "pred_room": "living room & kitchen",
+    "description": "The robot is in the living room & kitchen. The current view shows a brick fireplace on the left and an open doorway to the bedroom on the right. The faucet is not visible. The robot has been rotating to the right for 10 steps (150\u00b0) and continues to rotate right to cover more area.",
+    "door_position": "right",
+    "goal_state": false,
+    "elapsed_time": 81.33422422409058
+  }
+}

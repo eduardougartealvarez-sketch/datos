@@ -1,0 +1,125 @@
+{
+  "Experiment_Info": {
+    "experiment_name": "mejoras5-qwen3_32B-temperature0-top_p0.001-q1",
+    "query": "Go to the bedroom",
+    "query_id": 1,
+    "topology": {
+      "living room & kitchen": [
+        "bedroom",
+        "bathroom"
+      ],
+      "bedroom": [
+        "living room & kitchen"
+      ],
+      "bathroom": [
+        "living room & kitchen"
+      ]
+    },
+    "spawn_id": -1
+  },
+  "Step_1": {
+    "step": "1",
+    "position": "[0.  1.5 0. ]",
+    "yaw": "0.0",
+    "collision_state": "1.0",
+    "command": "C1",
+    "state": "Search open Door",
+    "room": "living room & kitchen",
+    "pred_room": "living room & kitchen",
+    "actual_room": "living room & kitchen",
+    "description": "The room has a sofa, a window, and a closed wooden door on the left. The room is identified as living room & kitchen. (Rule: Room Identification in Recognize Room state)",
+    "door_position": "left",
+    "goal_state": false,
+    "elapsed_time": 237.03944993019104
+  },
+  "Step_2": {
+    "step": "2",
+    "position": "[0.  1.5 0. ]",
+    "yaw": "14.999727",
+    "collision_state": "1.0",
+    "command": "C2",
+    "state": "Search open Door",
+    "room": "living room & kitchen",
+    "pred_room": "living room & kitchen",
+    "actual_room": "living room & kitchen",
+    "description": "The room has a sofa and two windows. No door visible. Following rule 3: continue rotating to scan the room (3rd priority).",
+    "door_position": "not_visible",
+    "goal_state": false,
+    "elapsed_time": 173.1766381263733
+  },
+  "Step_3": {
+    "step": "3",
+    "position": "[0.  1.5 0. ]",
+    "yaw": "59.998962",
+    "collision_state": "1.0",
+    "command": "C2",
+    "state": "Search open Door",
+    "room": "living room & kitchen",
+    "pred_room": "living room & kitchen",
+    "actual_room": "living room & kitchen",
+    "description": "View of window and TV in living room & kitchen. No door visible. Continuing 360\u00b0 scan by rotating right (45\u00b0) to search for an open door (Rule 3).",
+    "door_position": "not_visible",
+    "goal_state": false,
+    "elapsed_time": 87.61312127113342
+  },
+  "Step_4": {
+    "step": "4",
+    "position": "[0.  1.5 0. ]",
+    "yaw": "104.99818",
+    "collision_state": "1.0",
+    "command": "C2",
+    "state": "Search open Door",
+    "room": "living room & kitchen",
+    "pred_room": "living room & kitchen",
+    "actual_room": "living room & kitchen",
+    "description": "Gray wall and brick wall visible, no open door. Continuing 360\u00b0 scan (rule 3).",
+    "door_position": "not_visible",
+    "goal_state": false,
+    "elapsed_time": 83.11857843399048
+  },
+  "Step_5": {
+    "step": "5",
+    "position": "[0.  1.5 0. ]",
+    "yaw": "149.99724",
+    "collision_state": "1.0",
+    "command": "C1",
+    "state": "Search open Door",
+    "room": "living room & kitchen",
+    "pred_room": "living room & kitchen",
+    "actual_room": "living room & kitchen",
+    "description": "Brick fireplace on left, open door on right leading to a room with window and table. Door not centered. Rule 1: rotate to center door.",
+    "door_position": "right",
+    "goal_state": false,
+    "elapsed_time": 476.92210030555725
+  },
+  "Step_6": {
+    "step": "6",
+    "position": "[0.  1.5 0. ]",
+    "yaw": "164.99693",
+    "collision_state": "1.0",
+    "command": "E",
+    "state": "Oriented Towards Door",
+    "room": "living room & kitchen",
+    "pred_room": "living room & kitchen",
+    "actual_room": "living room & kitchen",
+    "description": "Open door on the right leads to a room with a window and chair (bedroom), which is the goal room. Rule 2: switch to Oriented Towards Door with E.",
+    "door_position": "right",
+    "goal_state": false,
+    "elapsed_time": 811.5753815174103
+  },
+  "Step_7": {
+    "step": "7",
+    "position": "[0.  1.5 0. ]",
+    "yaw": "164.99693",
+    "collision_state": "1.0",
+    "command": "",
+    "state": "Oriented Towards Door",
+    "room": "living room & kitchen",
+    "pred_room": "",
+    "actual_room": "",
+    "description": "",
+    "door_position": "",
+    "goal_state": false,
+    "elapsed_time": 1600.1040003299713
+  }
+}

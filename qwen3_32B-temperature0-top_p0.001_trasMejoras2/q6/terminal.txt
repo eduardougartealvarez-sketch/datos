@@ -1,0 +1,29 @@
+python Simulator.py -a http://127.0.0.1:5001 -l -v -s 100 -q 6 -n mejoras1-qwen3_32B-temperature0-top_p0.001-q6-2
+
+
+[GIN] 2026/01/16 - 22:16:06 | 200 |         1m53s |       127.0.0.1 | POST     "/api/chat"
+[GIN] 2026/01/16 - 22:16:52 | 200 | 42.346207442s |       127.0.0.1 | POST     "/api/chat"
+[GIN] 2026/01/16 - 22:17:35 | 200 | 40.545007294s |       127.0.0.1 | POST     "/api/chat"
+[GIN] 2026/01/16 - 22:18:23 | 200 | 44.460650977s |       127.0.0.1 | POST     "/api/chat"
+[GIN] 2026/01/16 - 22:19:01 | 200 |  35.81151809s |       127.0.0.1 | POST     "/api/chat"
+[GIN] 2026/01/16 - 22:19:52 | 200 | 47.638603012s |       127.0.0.1 | POST     "/api/chat"
+[GIN] 2026/01/16 - 22:21:26 | 200 |         1m30s |       127.0.0.1 | POST     "/api/chat"
+[GIN] 2026/01/16 - 22:23:09 | 200 |         1m39s |       127.0.0.1 | POST     "/api/chat"
+[GIN] 2026/01/16 - 22:24:14 | 200 |          1m1s |       127.0.0.1 | POST     "/api/chat"
+[GIN] 2026/01/16 - 22:25:05 | 200 | 48.001491452s |       127.0.0.1 | POST     "/api/chat"
+[GIN] 2026/01/16 - 22:27:14 | 200 |          2m5s |       127.0.0.1 | POST     "/api/chat"
+^C[GIN] 2026/01/16 - 22:38:04 | 500 |        10m47s |       127.0.0.1 | POST     "/api/chat"
+
+
+{'room': 'living room & kitchen', 'movement': 'C1', 'state': 'Search open Door', 'description': 'The room has a sofa, a large window with curtains, and a closed wooden door on the left. The ceiling is wooden. The robot is in the living room and needs to find an open door to the bedroom.', 'door_position': 'left'}
+{'room': 'living room & kitchen', 'movement': 'C1', 'state': 'Search open Door', 'description': 'The current room has a brown sofa and two windows with white curtains. No door is visible. Since the previous movement was a right rotation (15°), we continue rotating right to explore the room systematically.', 'door_position': 'not_visible'}
+{'room': 'living room & kitchen', 'movement': 'C1', 'state': 'Search open Door', 'description': 'A living room with a sofa, two windows, and a TV. No door is visible. Continuing right rotation to explore the room.', 'door_position': 'not_visible'}
+{'room': 'living room & kitchen', 'movement': 'C1', 'state': 'Search open Door', 'description': 'In a living room with a sofa, TV, and window. No door visible. Continuing right rotation to search for an open door.', 'door_position': 'not_visible'}
+{'room': 'living room & kitchen', 'movement': 'C1', 'state': 'Search open Door', 'description': 'TV on stand, window with curtains, gray wall; no door visible; continuing right rotation to explore', 'door_position': 'not_visible'}
+{'room': 'living room & kitchen', 'movement': 'C1', 'state': 'Search open Door', 'description': 'TV on a stand, window with curtains, and plain wall. No door visible. Continuing right rotation to search for an open door.', 'door_position': 'not_visible'}
+{'room': 'living room & kitchen', 'movement': 'C1', 'state': 'Search open Door', 'description': 'The robot is facing a gray wall with a TV on a stand. No door is visible. The robot continues rotating to the right to explore the room.', 'door_position': 'not_visible'}
+{'room': 'unknown', 'movement': 'C1', 'state': 'Search open Door', 'description': 'The robot sees a gray wall and a brick wall, with a partial view of a TV and a wooden frame. No open door is visible. Continuing to rotate right to search for a door.', 'door_position': 'not_visible'}
+{'room': 'unknown', 'movement': 'C1', 'state': 'Search open Door', 'description': 'At a corner with brick and plain walls; no door visible. Continuing right rotation to search for an open door.', 'door_position': 'not_visible'}
+{'room': 'living room & kitchen', 'movement': 'C1', 'state': 'Search open Door', 'description': 'Brick wall (fireplace) and two plain walls visible. No door detected. Continuing to rotate right to search for an open door.', 'door_position': 'not_visible'}
+{'room': 'living room & kitchen', 'movement': 'A1', 'state': 'Search open Door', 'description': 'A brick fireplace is on the left, and an open doorway to the right leads to a room with a window and a table. The room beyond the door is not clearly identifiable as the bedroom or bathroom, so we move forward to improve the view.', 'door_position': 'right'}
+{'movement': 'wait', 'state': 'Search open Door', 'reasoning': 'Error: Server disconnected without sending a response.'}

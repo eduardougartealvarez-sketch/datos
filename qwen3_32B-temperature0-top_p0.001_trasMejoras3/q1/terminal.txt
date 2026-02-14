@@ -1,0 +1,41 @@
+python Simulator.py -a http://127.0.0.1:5001 -l -v -s 100 -q 1 -n mejoras3-qwen3_32B-temperature0-top_p0.001-q1
+
+[GIN] 2026/01/17 - 20:34:53 | 200 |         2m17s |       127.0.0.1 | POST     "/api/chat"
+[GIN] 2026/01/17 - 20:35:59 | 200 | 47.516696171s |       127.0.0.1 | POST     "/api/chat"
+[GIN] 2026/01/17 - 20:37:00 | 200 | 54.556764774s |       127.0.0.1 | POST     "/api/chat"
+[GIN] 2026/01/17 - 20:37:44 | 200 | 35.993086748s |       127.0.0.1 | POST     "/api/chat"
+[GIN] 2026/01/17 - 20:38:49 | 200 | 57.248392626s |       127.0.0.1 | POST     "/api/chat"
+[GIN] 2026/01/17 - 20:40:25 | 200 |         1m33s |       127.0.0.1 | POST     "/api/chat"
+[GIN] 2026/01/17 - 20:42:18 | 200 |         1m51s |       127.0.0.1 | POST     "/api/chat"
+[GIN] 2026/01/17 - 20:48:21 | 500 |          6m0s |       127.0.0.1 | POST     "/api/chat"
+[GIN] 2026/01/17 - 20:52:45 | 200 |         4m21s |       127.0.0.1 | POST     "/api/chat"
+[GIN] 2026/01/17 - 20:54:18 | 200 |         1m30s |       127.0.0.1 | POST     "/api/chat"
+[GIN] 2026/01/17 - 20:55:34 | 200 |         1m14s |       127.0.0.1 | POST     "/api/chat"
+[GIN] 2026/01/17 - 20:58:01 | 200 |         2m24s |       127.0.0.1 | POST     "/api/chat"
+[GIN] 2026/01/17 - 21:04:09 | 500 |          6m0s |       127.0.0.1 | POST     "/api/chat"
+[GIN] 2026/01/17 - 21:10:11 | 500 |          6m0s |       127.0.0.1 | POST     "/api/chat"
+[GIN] 2026/01/17 - 21:16:13 | 500 |          6m0s |       127.0.0.1 | POST     "/api/chat"
+[GIN] 2026/01/17 - 21:19:11 | 500 |          6m0s |       127.0.0.1 | POST     "/api/chat"
+time=2026-01-17T21:22:15.823+01:00 level=INFO source=server.go:1504 msg="aborting completion request due to client closing the connection"
+[GIN] 2026/01/17 - 21:22:15 | 500 |          6m0s |       127.0.0.1 | POST     "/api/chat"
+[GIN] 2026/01/17 - 21:23:44 | 500 |         4m30s |       127.0.0.1 | POST     "/api/chat"
+time=2026-01-17T21:23:44.004+01:00 level=INFO source=server.go:1504 msg="aborting completion request due to client closing the connection"
+[GIN] 2026/01/17 - 21:23:44 | 500 |         1m26s |       127.0.0.1 | POST     "/api/chat"
+^C^Ctfg_eugarte@yisus:~/ollama2/bin$ 
+
+{'room': 'living room & kitchen', 'movement': 'C2', 'state': 'Search open Door', 'description': "The room has a sofa, a window, and a closed door on the left. The current room is identified as 'living room & kitchen'. Rotating right to check for other doors.", 'door_position': 'left'}
+Only C and default locale supported with the posix collation implementation
+Only C and default locale supported with the posix collation implementation
+Case insensitive sorting unsupported in the posix collation implementation
+Numeric mode unsupported in the posix collation implementation
+{'room': 'living room & kitchen', 'movement': 'C2', 'state': 'Search open Door', 'description': 'A living room with a TV, sofa, and windows. No door is visible. Continuing to scan the room by rotating right to find an open door.', 'door_position': 'not_visible'}
+{'room': 'living room & kitchen', 'movement': 'C2', 'state': 'Search open Door', 'description': 'A gray wall and a TV on a stand are visible. No door is present in the current view. The robot is continuing the 360° scan by rotating right.', 'door_position': 'not_visible'}
+{'room': 'living room & kitchen', 'movement': 'C2', 'state': 'Search open Door', 'description': 'The robot sees a brick fireplace and two plain walls. No door is visible. The robot has been rotating to the right and continues to do so to complete a 360° scan.', 'door_position': 'not_visible'}
+{'room': 'living room & kitchen', 'movement': 'E', 'state': 'Oriented Towards Door', 'description': 'The central open door leads to a room with a window, chair, and small table, identified as the bedroom (goal room).', 'door_position': 'center'}
+{'room': 'living room & kitchen', 'movement': 'A1', 'state': 'Oriented Towards Door', 'description': 'The robot sees an open door centered in the frame leading to a room with a chair and window. The door is centered so moving forward to approach the threshold.', 'door_position': 'center'}
+{'room': 'living room & kitchen', 'movement': 'B1', 'state': 'Oriented Towards Door', 'description': 'In living room & kitchen, two open doorways visible (left to bedroom, right to bathroom). The bedroom door (left) is visible but not centered. Rotating left to center the door for alignment.', 'door_position': 'left'}
+{'room': 'living room & kitchen', 'movement': 'C1', 'state': 'Oriented Towards Door', 'description': 'The robot is in the living room, facing a gray partition. To the right, an open doorway leads to the bedroom. The doorway is on the right side of the image, so the robot must rotate right to center it.', 'door_position': 'right'}
+{'room': 'living room & kitchen', 'movement': 'A1', 'state': 'Go Through Door', 'description': 'The robot is in the living room & kitchen, facing the open doorway to the bedroom which is centered in the view. The bedroom is visible with a window, chair, and table. The door to the bathroom is on the right. The robot is aligned and ready to move forward to enter the bedroom.', 'door_position': 'center'}
+{'room': 'living room & kitchen', 'movement': 'A1', 'state': 'Position in the center of room', 'description': 'The open door is centered and clearly visible, leading to a bedroom with a bed, chair, and window. Moving forward 10 cm to cross the threshold into the bedroom.', 'door_position': 'center'}
+{'room': 'bedroom', 'movement': 'A3', 'state': 'Recognize Room', 'description': 'The robot is at the entrance of the bedroom, facing the interior. A bed, chair, and window are visible. A door to the living room is on the right. The robot is moving forward to reach the center of the room.', 'door_position': 'right'}
+ El simulador se cansó de esperar al servidor.

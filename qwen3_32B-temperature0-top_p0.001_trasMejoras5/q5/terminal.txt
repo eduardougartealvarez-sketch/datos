@@ -1,0 +1,32 @@
+python Simulator.py -a http://127.0.0.1:5001 -l -v -s 100 -q 5 -n mejoras5-qwen3_32B-temperature0-top_p0.001-q5
+
+[GIN] 2026/01/24 - 12:45:00 | 200 |         3m44s |       127.0.0.1 | POST     "/api/chat"
+[GIN] 2026/01/24 - 12:46:21 | 200 |          1m7s |       127.0.0.1 | POST     "/api/chat"
+[GIN] 2026/01/24 - 12:47:25 | 200 | 49.335164097s |       127.0.0.1 | POST     "/api/chat"
+[GIN] 2026/01/24 - 12:48:56 | 200 |         1m16s |       127.0.0.1 | POST     "/api/chat"
+[GIN] 2026/01/24 - 12:55:23 | 200 |         6m10s |       127.0.0.1 | POST     "/api/chat"
+[GIN] 2026/01/24 - 12:59:02 | 200 |         3m23s |       127.0.0.1 | POST     "/api/chat"
+[GIN] 2026/01/24 - 13:03:16 | 200 |         3m59s |       127.0.0.1 | POST     "/api/chat"
+[GIN] 2026/01/24 - 13:04:07 | 200 | 47.612517188s |       127.0.0.1 | POST     "/api/chat"
+[GIN] 2026/01/24 - 13:04:53 | 200 | 42.527869601s |       127.0.0.1 | POST     "/api/chat"
+[GIN] 2026/01/24 - 13:06:16 | 200 |         1m19s |       127.0.0.1 | POST     "/api/chat"
+[GIN] 2026/01/24 - 13:08:00 | 200 |         1m41s |       127.0.0.1 | POST     "/api/chat"
+[GIN] 2026/01/24 - 13:09:13 | 200 |          1m8s |       127.0.0.1 | POST     "/api/chat"
+[GIN] 2026/01/24 - 13:11:14 | 200 |         1m57s |       127.0.0.1 | POST     "/api/chat"
+[GIN] 2026/01/24 - 13:11:48 | 200 | 29.582240561s |       127.0.0.1 | POST     "/api/chat"
+
+{'room': 'living room & kitchen', 'movement': 'C2', 'state': 'Search Object', 'description': "A living room with a brown leather sofa, a window with white curtains, and a wooden door on the left. The room is identified as 'living room & kitchen' based on the presence of a sofa and the topology. (Rule: Room Identification by visual cues and topology)", 'door_position': 'left'}
+{'room': 'living room & kitchen', 'movement': 'C2', 'state': 'Search Object', 'description': 'Living room with couch, TV, and window; no faucet visible. Following rule 2 (Exploration) and consistency rule: continue rotating right.', 'door_position': 'not_visible'}
+{'room': 'living room & kitchen', 'movement': 'C2', 'state': 'Search Object', 'description': 'TV on stand against gray wall; faucet not visible. Continuing right rotation (45°) per rule 2 (Exploration: same direction).', 'door_position': 'not_visible'}
+{'room': 'living room & kitchen', 'movement': 'C2', 'state': 'Search Object', 'description': 'View of a brick fireplace; faucet not visible. Continuing right rotation scan (45°) to cover more area (Rule 2).', 'door_position': 'not_visible'}
+{'room': 'living room & kitchen', 'movement': 'C2', 'state': 'Search Object', 'description': 'View of a room with a doorway to a room with a chair and window (center) and a doorway to a checkered floor room (right). Faucet not visible. Continuing right rotation per consistency rule (2nd priority).', 'door_position': 'center'}
+{'room': 'living room & kitchen', 'movement': 'C2', 'state': 'Search Object', 'description': 'The room has a wooden ceiling and floor. On the left, an open door to a checkered room. Center: white cabinet. Right: counter with sink and mirror. Faucet not visible. Rule 2: continue rotating right (C2) for exploration.', 'door_position': 'left'}
+{'room': 'living room & kitchen', 'movement': 'A1', 'state': 'Reach Object', 'description': 'Faucet is visible and centered in the image. Rule 1A: move forward 10 cm to approach.', 'door_position': 'not_visible'}
+{'room': 'living room & kitchen', 'movement': 'A1', 'state': 'Reach Object', 'description': 'kitchen with sink and faucet visible in the background, centered; applying rule 1 (FAR APPROACH)', 'door_position': 'not_visible'}
+{'room': 'living room & kitchen', 'movement': 'A1', 'state': 'Reach Object', 'description': 'kitchen with sink and faucet visible in the background, centered; moving forward to approach (Rule 1: FAR APPROACH)', 'door_position': 'not_visible'}
+{'room': 'living room & kitchen', 'movement': 'A1', 'state': 'Reach Object', 'description': 'kitchen with sink and faucet visible in center; moving forward to approach (Rule 1: FAR APPROACH)', 'door_position': 'not_visible'}
+{'room': 'living room & kitchen', 'movement': 'B1', 'state': 'Reach Object', 'description': 'kitchen counter with sink and faucet visible; faucet is to the left of center; close range (distance < 1m) - applying Rule 3 (Close Range Precision)', 'door_position': 'not_visible'}
+{'room': 'living room & kitchen', 'movement': 'A1', 'state': 'Reach Object', 'description': 'kitchen counter with sink and faucet visible in center; moving forward to approach (Rule 1)', 'door_position': 'not_visible'}
+{'room': 'living room & kitchen', 'movement': 'E', 'state': 'Describe Object', 'description': 'Faucet is centered and close in the kitchen. Transitioning to Describe Object (Output State Rule).', 'door_position': 'not_visible'}
+{'room': 'living room & kitchen', 'movement': 'E', 'state': 'Final', 'description': 'Faucet is centered in the sink on the kitchen countertop, visible in the middle of the image. Rule: Do not move, describe object.', 'door_position': 'not_visible'}
+Goal reached! Ending simulation.

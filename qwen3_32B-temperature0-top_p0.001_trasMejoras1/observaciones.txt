@@ -1,0 +1,39 @@
+
+Al poner #'num_predict': 250, para intentar arreglar el bug de que se queda en una llamada tiempo infinito pasa esto, por lo que lo tuve que quitar :
+
+Error calling Ollama or parsing JSON: Expecting value: line 1 column 1 (char 0)
+127.0.0.1 - - [10/Jan/2026 12:03:23] "POST /cmd_vel HTTP/1.1" 200 -
+current state: Recognize Room
+Current FSM state: Recognize Room
+Ollama raw response: 
+Error calling Ollama or parsing JSON: Expecting value: line 1 column 1 (char 0)
+127.0.0.1 - - [10/Jan/2026 12:03:36] "POST /cmd_vel HTTP/1.1" 200 -
+current state: Recognize Room
+Current FSM state: Recognize Room
+Ollama raw response: 
+Error calling Ollama or parsing JSON: Expecting value: line 1 column 1 (char 0)
+
+
+
+Con q3 ha hecho 2 movimientos de C1 y sin girar 360 grados dentro de search object ha cambiado a B1 (girar izquierda) sabiendo que el objetivo (la TV) estaba a la derecha:
+
+{'room': 'living room & kitchen', 'movement': 'C1', 'state': 'Search Object', 'description': 'A living room with a brown couch, two windows with white curtains, and a wooden ceiling. The TV is not visible.', 'door_position': 'not_visible'}
+{'room': 'living room & kitchen', 'movement': 'B1', 'state': 'Search Object', 'description': 'A living room with a dark red couch, two windows with white curtains, and a TV partially visible on the right.', 'door_position': 'not_visible'}
+
+y la regla 1 es:
+1️⃣ **FIRST PRIORITY: Object Detected**
+If the target object is currently visible in the frame:
+- If it is clearly visible but not centered, use **small rotations** (`B1` or `C1`) to center it.
+- **CRITICAL:** Do NOT oscillate. If you just rotated Left (`B1`) and the object is lost or ambiguous, do NOT immediately rotate Right (`C1`). Continue exploring.
+
+
+0 "Go to the bathroom",                                      -> Parado por tiempo llamada ecesivoParado por tiempo llamada ecesivo
+1 "Go to the bedroom",                                       -> 
+2 "Go to the living room or kitchen",                        -> 
+3 "Find the TV in the living room",                          -> Parado por b1c1b1c1
+5 "Find the faucet in the living room or kitchen",           -> 
+6 "Find the mirror in the bedroom",                          -> 
+7 "Find the cabinet in the bedroom",                         -> 
+8 "Find the sink in the bathroom",                           -> 
+9 "Find the toilet in the bathroom"                          -> 
+

@@ -1,0 +1,33 @@
+Con el cambio en el output:
+- `"description"`: A brief and neutral description of what the robot sees and the reasoning on the instructions, Explain the policy you have aplied for the movement.
+
+que en principio era para debuggear per oresulta que ahora lo hace bien si le pones que explique la regla que ha usado para el movimiento.
+
+
+
+En el q4 por ejemplo que al hacer todo el rato c1 se observa que reconoce perfectamente las habitaciones y distingue entre en baño y el dormitorio
+
+
+En q0: After multiple rotations without change, moving forward to explore further. Esto esta mal, solo tiene que hacer esto si ha girado 360 en el mismo sentido.
+
+
+0 "Go to the bathroom",                                      ->  Parado por tiempo llamada ecesivo (pintaba mal)
+1 "Go to the bedroom",                                       ->  Parado por tiempo llamada ecesivo
+2 "Go to the living room or kitchen",                        ->  Logrado
+3 "Find the TV in the living room",                          ->  Logrado
+4 "Find the refrigerator in the living room or kitchen",     ->  Parado por tiempo llamada ecesivo(pintaba bien)
+5 "Find the faucet in the living room or kitchen",           ->  Parado por tiempo llamada ecesivo(pintaba bien)
+6 "Find the mirror in the bedroom",                          ->  Parado por tiempo llamada ecesivo
+7 "Find the cabinet in the bedroom",                         ->  Parado por tiempo llamada ecesivo (Lo estaba haciendo perfecto, se estaba orientando para centrar la puerta porque sabia que era el bedroom)
+8 "Find the sink in the bathroom",                           ->  Parado por tiempo llamada ecesivo (pintaba mal)
+9 "Find the toilet in the bathroom"                          ->  Parado por tiempo llamada ecesivo (pintaba mal)
+
+Posible mejoras:
+
+Hacer que si esta en una hab buscando algo y tiene que escanearla, si no hay nada relevante en el frame que gire con c2 c3 b2 b3 en vez de c1 en c1 o b1 b1
+
+Hay que cambiar el 6 porque si ve una puerta abierta hace A1 tiempre a pesar de que no esté centrada, primero centraria la puerta , y una vez esta centrada si no reconoce todavia que habitacion es, que vaya hacia adelante ,  sino no.
+Hay que cambiar para que no pase esto si no ha girado 360 en el mismo sentido (After multiple rotations without change, moving forward to explore further)
+Se puede aumentar el tamaño de mov history para que tenga sufidiente contexto de movimientos para saber si ha hehcho 360  grados en el mismo sentido (minimo 24 movimientos de 15 grados )
+cambiar esto ----if len(mov_history) > 10:--- por  if len(mov_history) > 30: en Simulator.py
+Porque en q5 se ve como el siempre cree que lleva 150 dando igual cuantos lleve en realidad, que llevaba más : The robot has been rotating to the right for 10 steps (150°) and continues to rotate right to cover more area.

@@ -1,0 +1,20 @@
+python Simulator.py -a http://127.0.0.1:5001 -l -v -s 100 -q 7 -n qwen3_8B-temperature0-top_p0.001-q7
+
+
+[GIN] 2026/01/24 - 20:23:12 | 200 |         1m57s |       127.0.0.1 | POST     "/api/chat"
+[GIN] 2026/01/24 - 20:24:33 | 200 |         1m15s |       127.0.0.1 | POST     "/api/chat"
+[GIN] 2026/01/24 - 20:27:04 | 200 |         2m25s |       127.0.0.1 | POST     "/api/chat"
+[GIN] 2026/01/24 - 20:28:33 | 200 |         1m12s |       127.0.0.1 | POST     "/api/chat"
+[GIN] 2026/01/24 - 20:29:53 | 200 |          1m2s |       127.0.0.1 | POST     "/api/chat"
+[GIN] 2026/01/24 - 20:32:14 | 200 |          2m3s |       127.0.0.1 | POST     "/api/chat"
+[GIN] 2026/01/24 - 20:34:25 | 200 |          2m6s |       127.0.0.1 | POST     "/api/chat"
+[GIN] 2026/01/24 - 20:45:41 | 200 |        11m10s |       127.0.0.1 | POST     "/api/chat"
+
+{'room': 'living room & kitchen', 'movement': 'B1', 'state': 'Search open Door', 'description': 'Living room with sofa, window, and closed door on left. Rule: Use small forward steps or in-place rotations to scan the environment.', 'door_position': 'left'}
+{'room': 'living room & kitchen', 'movement': 'B1', 'state': 'Search open Door', 'description': 'Closed door visible on left, no open door detected. Continuing left rotation (B1) to complete 360° scan. Rule 3: no door visible -> continue rotating in same direction.', 'door_position': 'not_visible'}
+{'room': 'living room & kitchen', 'movement': 'B2', 'state': 'Search open Door', 'description': 'Closed wooden door in center, refrigerator left, window right. Rule 3: Continue exploration as no open door is visible.', 'door_position': 'center'}
+{'room': 'living room & kitchen', 'movement': 'B2', 'state': 'Search open Door', 'description': 'Kitchen/dining area with table, chairs, refrigerator, and cabinets. No door visible. Rule 3: Continue rotating left for scanning.', 'door_position': 'not_visible'}
+{'room': 'living room & kitchen', 'movement': 'B2', 'state': 'Search open Door', 'description': 'Kitchen area with closed white double doors on left; no open door visible. Continuing left rotation (B2) to complete 360° scan per rule 3.', 'door_position': 'not_visible'}
+{'room': 'living room & kitchen', 'movement': 'E', 'state': 'Oriented Towards Door', 'description': 'Left door visible leading to bedroom (goal room). Rule 2: confident identification of goal room beyond left door.', 'door_position': 'left'}
+{'room': 'living room & kitchen', 'movement': 'B1', 'state': 'Oriented Towards Door', 'description': 'Visible: left door leads to bedroom (target), right door leads to bathroom (distractor). Target is bedroom. Ignoring bathroom door. (Rule 1 CASE A)', 'door_position': 'left'}
+

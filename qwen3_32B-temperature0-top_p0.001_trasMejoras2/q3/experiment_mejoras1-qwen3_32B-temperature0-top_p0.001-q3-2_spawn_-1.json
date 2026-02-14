@@ -1,0 +1,123 @@
+{
+  "Experiment_Info": {
+    "experiment_name": "mejoras1-qwen3_32B-temperature0-top_p0.001-q3-2",
+    "query": "Find the TV in the living room",
+    "query_id": 3,
+    "topology": {
+      "living room & kitchen": [
+        "bedroom",
+        "bathroom"
+      ],
+      "bedroom": [
+        "living room & kitchen"
+      ],
+      "bathroom": [
+        "living room & kitchen"
+      ]
+    },
+    "spawn_id": -1
+  },
+  "Step_1": {
+    "step": "1",
+    "position": "[0.  1.5 0. ]",
+    "yaw": "0.0",
+    "collision_state": "1.0",
+    "command": "C1",
+    "state": "Search Object",
+    "room": "living room & kitchen",
+    "pred_room": "living room & kitchen",
+    "description": "Living room with sofa, window, and left door. TV not visible. Rotating right to scan for TV.",
+    "door_position": "left",
+    "goal_state": false,
+    "elapsed_time": 129.42676830291748
+  },
+  "Step_2": {
+    "step": "2",
+    "position": "[0.  1.5 0. ]",
+    "yaw": "14.999727",
+    "collision_state": "1.0",
+    "command": "C1",
+    "state": "Search Object",
+    "room": "living room & kitchen",
+    "pred_room": "living room & kitchen",
+    "description": "A living room with a dark red sofa and two windows with white curtains. The TV is not visible. Continuing right rotation to scan the room.",
+    "door_position": "not_visible",
+    "goal_state": false,
+    "elapsed_time": 32.18041682243347
+  },
+  "Step_3": {
+    "step": "3",
+    "position": "[0.  1.5 0. ]",
+    "yaw": "29.999462",
+    "collision_state": "1.0",
+    "command": "C1",
+    "state": "Search Object",
+    "room": "living room & kitchen",
+    "pred_room": "living room & kitchen",
+    "description": "TV visible on the right. Room has couch, windows, and TV stand. Applying 1st priority: object visible but not centered -> use C1 (right rotation) for object on the right.",
+    "door_position": "not_visible",
+    "goal_state": false,
+    "elapsed_time": 293.9389138221741
+  },
+  "Step_4": {
+    "step": "4",
+    "position": "[0.  1.5 0. ]",
+    "yaw": "44.999203",
+    "collision_state": "1.0",
+    "command": "C1",
+    "state": "Search Object",
+    "room": "living room & kitchen",
+    "pred_room": "living room & kitchen",
+    "description": "TV is visible on the right side of the frame. The policy for a visible object on the right requires a right rotation (C1) to center it, and the previous movement was a right rotation, so we continue rotating right.",
+    "door_position": "not_visible",
+    "goal_state": true,
+    "elapsed_time": 284.2999918460846
+  },
+  "Step_5": {
+    "step": "5",
+    "position": "[0.  1.5 0. ]",
+    "yaw": "59.998962",
+    "collision_state": "1.0",
+    "command": "A1",
+    "state": "Reach Object",
+    "room": "living room & kitchen",
+    "pred_room": "living room & kitchen",
+    "description": "TV is centered in the frame. The room has a window with white curtains and a TV on a stand.",
+    "door_position": "not_visible",
+    "goal_state": true,
+    "elapsed_time": 223.84832239151
+  },
+  "Step_6": {
+    "step": "6",
+    "position": "[0.43300834 1.5        0.2500079 ]",
+    "yaw": "59.998962",
+    "collision_state": "1.0",
+    "command": "E",
+    "state": "Describe Object",
+    "room": "living room & kitchen",
+    "pred_room": "living room & kitchen",
+    "description": "TV is centered and fills a significant portion of the frame, meeting the criteria for being close enough to describe.",
+    "door_position": "not_visible",
+    "goal_state": true,
+    "elapsed_time": 52.427499294281006
+  },
+  "Step_7": {
+    "step": "7",
+    "position": "[0.43300834 1.5        0.2500079 ]",
+    "yaw": "59.998962",
+    "collision_state": "1.0",
+    "command": "E",
+    "state": "Final",
+    "room": "living room & kitchen",
+    "pred_room": "living room & kitchen",
+    "description": "The TV is centered in the image, a large flat-screen on a wooden stand. It is positioned against a gray wall near a window with white curtains. The object is fully visible and in focus.",
+    "door_position": "not_visible",
+    "goal_state": true,
+    "elapsed_time": 16.265987873077393
+  },
+  "End_Info": {
+    "total_steps": 7,
+    "total_time": 1032.387900352478,
+    "result": "goal_reached"
+  }
+}

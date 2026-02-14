@@ -1,0 +1,24 @@
+python Simulator.py -a http://127.0.0.1:5001 -l -v -s 100 -q 3 -n mejoras4-qwen3_32B-temperature0-top_p0.001-q3
+
+[GIN] 2026/01/18 - 14:54:44 | 200 |         2m20s |       127.0.0.1 | POST     "/api/chat"
+[GIN] 2026/01/18 - 14:55:45 | 200 | 54.274758239s |       127.0.0.1 | POST     "/api/chat"
+[GIN] 2026/01/18 - 14:56:42 | 200 | 49.788990581s |       127.0.0.1 | POST     "/api/chat"
+[GIN] 2026/01/18 - 14:58:05 | 200 |         1m14s |       127.0.0.1 | POST     "/api/chat"
+[GIN] 2026/01/18 - 15:00:29 | 200 |         2m16s |       127.0.0.1 | POST     "/api/chat"
+[GIN] 2026/01/18 - 15:01:41 | 200 |          1m3s |       127.0.0.1 | POST     "/api/chat"
+[GIN] 2026/01/18 - 15:05:33 | 200 |         3m45s |       127.0.0.1 | POST     "/api/chat"
+[GIN] 2026/01/18 - 15:09:02 | 200 |         3m25s |       127.0.0.1 | POST     "/api/chat"
+[GIN] 2026/01/18 - 15:11:39 | 200 |         2m35s |       127.0.0.1 | POST     "/api/chat"
+[GIN] 2026/01/18 - 15:12:01 | 200 | 20.634065936s |       127.0.0.1 | POST     "/api/chat"
+
+{'room': 'living room & kitchen', 'movement': 'B2', 'state': 'Search Object', 'description': "Living room with sofa, window, and door on left. Room recognized as 'living room & kitchen'. Rotating left 45° to scan for TV. Applying policy: 'maximize field of view coverage'.", 'door_position': 'left'}
+{'room': 'living room & kitchen', 'movement': 'B2', 'state': 'Search Object', 'description': 'TV not visible. Continuing left rotation (B2) as per 2nd Priority: Exploration (No Object Visible) - Consistency Rule (previous movement was B2).', 'door_position': 'right'}
+{'room': 'living room & kitchen', 'movement': 'B2', 'state': 'Search Object', 'description': 'Applying Priority 2: Exploration (No Object Visible) - continuing left rotation (B2) as per the consistency rule for same direction rotation. TV not visible in kitchen area.', 'door_position': 'not_visible'}
+{'room': 'living room & kitchen', 'movement': 'B2', 'state': 'Search Object', 'description': 'The TV is not visible. Continuing left rotation (45°) to cover the room. Applying Priority 2: Exploration (No Object Visible) - Consistency Rule: continue rotating in the same direction (left) as previous movement was B2.', 'door_position': 'left'}
+{'room': 'living room & kitchen', 'movement': 'B2', 'state': 'Search Object', 'description': 'TV not visible. Continuing left rotation (B2) to cover more area. Applying Rule 2: Exploration (Consistency Rule).', 'door_position': 'not_visible'}
+{'room': 'living room & kitchen', 'movement': 'B2', 'state': 'Search Object', 'description': 'A brick wall (fireplace) and gray walls. No TV visible. Applying Priority 2: Exploration (No Object Visible) and Consistency Rule (must continue same direction) and Priority 3 (360° scan not complete).', 'door_position': 'not_visible'}
+{'room': 'living room & kitchen', 'movement': 'B1', 'state': 'Search Object', 'description': 'TV visible on left side of frame. Applying Priority 1: Object visible but not centered (TV on left) -> rotate left (B1) to center.', 'door_position': 'not_visible'}
+{'room': 'living room & kitchen', 'movement': 'A1', 'state': 'Reach Object', 'description': 'TV is centered in the frame. Applying Priority 1: move forward (A1) as the object is visible and there are no obstacles in front.', 'door_position': 'not_visible'}
+{'room': 'living room & kitchen', 'movement': 'E', 'state': 'Describe Object', 'description': 'TV is centered and large in the frame, meeting the condition for Describe Object (as per output state rules).', 'door_position': 'not_visible'}
+{'room': 'living room & kitchen', 'movement': 'E', 'state': 'Final', 'description': 'TV is centered on a wooden stand, large in size, and fully visible. Applying Policy Rule: Do not move the robot. Only assess and describe the visible object in the image.', 'door_position': 'not_visible'}
+Goal reached! Ending simulation.

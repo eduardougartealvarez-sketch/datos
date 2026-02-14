@@ -1,0 +1,202 @@
+{
+  "Experiment_Info": {
+    "experiment_name": "mejoras1-qwen3_32B-temperature0-top_p0.001-q0",
+    "query": "Go to the bathroom",
+    "query_id": 0,
+    "topology": {
+      "living room & kitchen": [
+        "bedroom",
+        "bathroom"
+      ],
+      "bedroom": [
+        "living room & kitchen"
+      ],
+      "bathroom": [
+        "living room & kitchen"
+      ]
+    },
+    "spawn_id": -1
+  },
+  "Step_1": {
+    "step": "1",
+    "position": "[0.  1.5 0. ]",
+    "yaw": "0.0",
+    "collision_state": "1.0",
+    "command": "C1",
+    "state": "Search open Door",
+    "room": "living room & kitchen",
+    "pred_room": "living room & kitchen",
+    "description": "A living room with a brown leather sofa, a window with white curtains, and a closed wooden door on the left.",
+    "door_position": "left",
+    "goal_state": false,
+    "elapsed_time": 74.30487418174744
+  },
+  "Step_2": {
+    "step": "2",
+    "position": "[0.  1.5 0. ]",
+    "yaw": "14.999727",
+    "collision_state": "1.0",
+    "command": "C1",
+    "state": "Search open Door",
+    "room": "living room & kitchen",
+    "pred_room": "living room & kitchen",
+    "description": "A living room with a brown leather sofa and two windows with white curtains. No door is visible.",
+    "door_position": "not_visible",
+    "goal_state": false,
+    "elapsed_time": 46.32802677154541
+  },
+  "Step_3": {
+    "step": "3",
+    "position": "[0.  1.5 0. ]",
+    "yaw": "29.999462",
+    "collision_state": "1.0",
+    "command": "C1",
+    "state": "Search open Door",
+    "room": "living room & kitchen",
+    "pred_room": "living room & kitchen",
+    "description": "A living room with a brown leather sofa, two large windows with white curtains, and a TV on a stand. No door is visible.",
+    "door_position": "not_visible",
+    "goal_state": false,
+    "elapsed_time": 75.2565131187439
+  },
+  "Step_4": {
+    "step": "4",
+    "position": "[0.  1.5 0. ]",
+    "yaw": "44.999203",
+    "collision_state": "1.0",
+    "command": "C1",
+    "state": "Search open Door",
+    "room": "living room & kitchen",
+    "pred_room": "living room & kitchen",
+    "description": "A room with a large window, a TV on a stand, and a red sofa. No door is visible in the current view.",
+    "door_position": "not_visible",
+    "goal_state": false,
+    "elapsed_time": 44.082507610321045
+  },
+  "Step_5": {
+    "step": "5",
+    "position": "[0.  1.5 0. ]",
+    "yaw": "59.998962",
+    "collision_state": "1.0",
+    "command": "C1",
+    "state": "Search open Door",
+    "room": "living room & kitchen",
+    "pred_room": "living room & kitchen",
+    "description": "A room with a window covered by white curtains, a flat-screen TV on a wooden stand, and a concrete wall. No door is visible.",
+    "door_position": "not_visible",
+    "goal_state": false,
+    "elapsed_time": 31.870327711105347
+  },
+  "Step_6": {
+    "step": "6",
+    "position": "[0.  1.5 0. ]",
+    "yaw": "74.998726",
+    "collision_state": "1.0",
+    "command": "C1",
+    "state": "Search open Door",
+    "room": "living room & kitchen",
+    "pred_room": "living room & kitchen",
+    "description": "A TV on a stand and a window with white curtains are visible. No door is in sight.",
+    "door_position": "not_visible",
+    "goal_state": false,
+    "elapsed_time": 23.737032890319824
+  },
+  "Step_7": {
+    "step": "7",
+    "position": "[0.  1.5 0. ]",
+    "yaw": "89.99847",
+    "collision_state": "1.0",
+    "command": "C1",
+    "state": "Search open Door",
+    "room": "living room & kitchen",
+    "pred_room": "living room & kitchen",
+    "description": "A gray wall with a TV on a wooden stand. No door is visible in the current view.",
+    "door_position": "not_visible",
+    "goal_state": false,
+    "elapsed_time": 63.59865140914917
+  },
+  "Step_8": {
+    "step": "8",
+    "position": "[0.  1.5 0. ]",
+    "yaw": "104.99818",
+    "collision_state": "1.0",
+    "command": "C1",
+    "state": "Search open Door",
+    "room": "living room & kitchen",
+    "pred_room": "unknown",
+    "description": "The robot is in a corner with a gray wall on the left and a brick wall on the right. No door is visible.",
+    "door_position": "not_visible",
+    "goal_state": false,
+    "elapsed_time": 56.23767161369324
+  },
+  "Step_9": {
+    "step": "9",
+    "position": "[0.  1.5 0. ]",
+    "yaw": "119.99785",
+    "collision_state": "1.0",
+    "command": "C1",
+    "state": "Search open Door",
+    "room": "living room & kitchen",
+    "pred_room": "living room & kitchen",
+    "description": "The robot sees a brick wall and a gray wall. No door is visible.",
+    "door_position": "not_visible",
+    "goal_state": false,
+    "elapsed_time": 45.31178569793701
+  },
+  "Step_10": {
+    "step": "10",
+    "position": "[0.  1.5 0. ]",
+    "yaw": "134.99754",
+    "collision_state": "1.0",
+    "command": "C1",
+    "state": "Search open Door",
+    "room": "living room & kitchen",
+    "pred_room": "living room & kitchen",
+    "description": "A brick fireplace is visible in the center of the frame, with plain walls on both sides. No door is visible in the current view.",
+    "door_position": "not_visible",
+    "goal_state": false,
+    "elapsed_time": 39.98318123817444
+  },
+  "Step_11": {
+    "step": "11",
+    "position": "[0.  1.5 0. ]",
+    "yaw": "149.99724",
+    "collision_state": "1.0",
+    "command": "A1",
+    "state": "Search open Door",
+    "room": "living room & kitchen",
+    "pred_room": "living room & kitchen",
+    "description": "A brick fireplace on the left, a gray wall in the center, and an open doorway to the right leading to a room with a window and a small table. The room beyond the doorway is not clearly identifiable as the bathroom.",
+    "door_position": "right",
+    "goal_state": false,
+    "elapsed_time": 50.848597049713135
+  },
+  "Step_12": {
+    "step": "12",
+    "position": "[ 0.2500208   1.5        -0.43300083]",
+    "yaw": "149.99724",
+    "collision_state": "1.0",
+    "command": "C1",
+    "state": "Search open Door",
+    "room": "living room & kitchen",
+    "pred_room": "living room & kitchen",
+    "description": "The robot is at a corner with a brick fireplace on the left and a gray wall in the center. To the right, an open passage leads to another room with a chair and window visible.",
+    "door_position": "right",
+    "goal_state": false,
+    "elapsed_time": 112.23208808898926
+  },
+  "Step_13": {
+    "step": "13",
+    "position": "[ 0.2500208   1.5        -0.43300083]",
+    "yaw": "164.99693",
+    "collision_state": "1.0",
+    "command": "",
+    "state": "Start",
+    "room": "living room & kitchen",
+    "pred_room": "",
+    "description": "",
+    "door_position": "",
+    "goal_state": false,
+    "elapsed_time": 814.0102686882019
+  }
+}

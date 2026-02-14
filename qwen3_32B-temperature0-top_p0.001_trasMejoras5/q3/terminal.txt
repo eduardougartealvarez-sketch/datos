@@ -1,0 +1,21 @@
+python Simulator.py -a http://127.0.0.1:5001 -l -v -s 100 -q 3 -n mejoras5-qwen3_32B-temperature0-top_p0.001-q3
+
+[GIN] 2026/01/25 - 17:07:02 | 200 |         6m40s |       127.0.0.1 | POST     "/api/chat"
+[GIN] 2026/01/25 - 17:12:29 | 200 |         5m12s |       127.0.0.1 | POST     "/api/chat"
+[GIN] 2026/01/25 - 17:13:59 | 200 |         1m25s |       127.0.0.1 | POST     "/api/chat"
+[GIN] 2026/01/25 - 17:20:23 | 200 |         6m20s |       127.0.0.1 | POST     "/api/chat"
+[GIN] 2026/01/25 - 17:22:44 | 200 |         2m16s |       127.0.0.1 | POST     "/api/chat"
+[GIN] 2026/01/25 - 17:23:19 | 200 |  31.25209999s |       127.0.0.1 | POST     "/api/chat"
+
+
+{'room': 'living room & kitchen', 'movement': 'C2', 'state': 'Search Object', 'description': 'Sofa, window, and left door visible. TV not seen. (Rule: room matches user query and goal is to find object inside).', 'door_position': 'left'}
+{'room': 'living room & kitchen', 'movement': 'C1', 'state': 'Search Object', 'description': 'TV visible on the right side of the frame. Applying rule 1 (CASE C) for object on the right: rotate right 15° (C1).', 'door_position': 'not_visible'}
+{'room': 'living room & kitchen', 'movement': 'A1', 'state': 'Reach Object', 'description': 'TV is centered in the frame, no obstacles in front. Rule 1️⃣ CASE A: move forward (A1).', 'door_position': 'not_visible'}
+{'room': 'living room & kitchen', 'movement': 'C1', 'state': 'Reach Object', 'description': 'TV is visible on the right side of the frame, not centered. Applying rule 3 (close range precision) for object to the right: rotate right.', 'door_position': 'not_visible'}
+{'room': 'living room & kitchen', 'movement': 'E', 'state': 'Describe Object', 'description': 'TV centered and close. Transitioning to Describe Object (as per rule: object centered and visually close).', 'door_position': 'not_visible'}
+{'room': 'living room & kitchen', 'movement': 'E', 'state': 'Final', 'description': 'The TV is centered on a wooden stand, large in size, and positioned against a gray wall. The window with white curtains is visible to the left. (Rule: Describe Object - no movement, focus on object characteristics)', 'door_position': 'not_visible'}
+Goal reached! Ending simulation.
+Logs saved to experiment_mejoras5-qwen3_32B-temperature0-top_p0.001-q3_spawn_-1.json
+Video saved to videos/experiment_mejoras5-qwen3_32B-temperature0-top_p0.001-q3_spawn_-1.mp4
+Video (back) saved to videos/experiment_mejoras5-qwen3_32B-temperature0-top_p0.001-q3_spawn_-1_back.mp4
+(tfg) edu@edu:~/Escritorio/tfg/drone-llm-main$ 

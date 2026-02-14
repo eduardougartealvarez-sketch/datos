@@ -1,0 +1,118 @@
+{
+  "Experiment_Info": {
+    "experiment_name": "qwen3_32B-temperature0-top_p0.001-q1",
+    "query": "Go to the bedroom",
+    "query_id": 1,
+    "topology": {
+      "living room & kitchen": [
+        "bedroom",
+        "bathroom"
+      ],
+      "bedroom": [
+        "living room & kitchen"
+      ],
+      "bathroom": [
+        "living room & kitchen"
+      ]
+    },
+    "spawn_id": -1
+  },
+  "Step_1": {
+    "step": "1",
+    "position": "[0.  1.5 0. ]",
+    "yaw": "0.0",
+    "collision_state": "1.0",
+    "command": "B2",
+    "state": "Search open Door",
+    "room": "living room & kitchen",
+    "pred_room": "living room & kitchen",
+    "description": "A living room with a brown leather sofa, a large window with white curtains, and a wooden door on the left.",
+    "door_position": "left",
+    "goal_state": false,
+    "elapsed_time": 90.41101360321045
+  },
+  "Step_2": {
+    "step": "2",
+    "position": "[0.  1.5 0. ]",
+    "yaw": "315.0008",
+    "collision_state": "1.0",
+    "command": "B1",
+    "state": "Search open Door",
+    "room": "living room & kitchen",
+    "pred_room": "living room & kitchen",
+    "description": "The scene shows a kitchen with a refrigerator, a table with chairs, and a closed double door on the right. The robot is in the living room & kitchen area.",
+    "door_position": "not_visible",
+    "goal_state": false,
+    "elapsed_time": 50.765169620513916
+  },
+  "Step_3": {
+    "step": "3",
+    "position": "[0.  1.5 0. ]",
+    "yaw": "300.00104",
+    "collision_state": "1.0",
+    "command": "B1",
+    "state": "Search open Door",
+    "room": "living room & kitchen",
+    "pred_room": "living room & kitchen",
+    "description": "Kitchen area with dining table, chairs, refrigerator, and patterned tile backsplash. No door visible.",
+    "door_position": "not_visible",
+    "goal_state": false,
+    "elapsed_time": 28.925673723220825
+  },
+  "Step_4": {
+    "step": "4",
+    "position": "[0.  1.5 0. ]",
+    "yaw": "285.00128",
+    "collision_state": "1.0",
+    "command": "B1",
+    "state": "Search open Door",
+    "room": "living room & kitchen",
+    "pred_room": "living room & kitchen",
+    "description": "The robot is in a kitchen area with a table, chairs, and a refrigerator. No open door is visible in the current view.",
+    "door_position": "not_visible",
+    "goal_state": false,
+    "elapsed_time": 47.09484815597534
+  },
+  "Step_5": {
+    "step": "5",
+    "position": "[0.  1.5 0. ]",
+    "yaw": "270.00153",
+    "collision_state": "1.0",
+    "command": "B1",
+    "state": "Search open Door",
+    "room": "living room & kitchen",
+    "pred_room": "living room & kitchen",
+    "description": "The robot is in a kitchen with a dining table, cabinets, and a window. No door is visible in the current view.",
+    "door_position": "not_visible",
+    "goal_state": false,
+    "elapsed_time": 19.93370532989502
+  },
+  "Step_6": {
+    "step": "6",
+    "position": "[0.  1.5 0. ]",
+    "yaw": "255.00183",
+    "collision_state": "1.0",
+    "command": "B1",
+    "state": "Search open Door",
+    "room": "living room & kitchen",
+    "pred_room": "living room & kitchen",
+    "description": "A kitchen with a dining table, a closed door on the left, and a tiled backsplash. The robot is rotating left to search for an open door.",
+    "door_position": "left",
+    "goal_state": false,
+    "elapsed_time": 116.47484850883484
+  },
+  "Step_7": {
+    "step": "7",
+    "position": "[0.  1.5 0. ]",
+    "yaw": "240.00215",
+    "collision_state": "1.0",
+    "command": "B1",
+    "state": "Search open Door",
+    "room": "living room & kitchen",
+    "pred_room": "living room & kitchen",
+    "description": "The robot is in a kitchen area with a sink, countertop, and cabinets. Two closed white doors are visible on the left. No open door is visible in the current view.",
+    "door_position": "not_visible",
+    "goal_state": false,
+    "elapsed_time": 48.003331899642944
+  }
+}

@@ -1,0 +1,104 @@
+{
+  "Experiment_Info": {
+    "experiment_name": "mejoras4-qwen3_32B-temperature0-top_p0.001-q0",
+    "query": "Go to the bathroom",
+    "query_id": 0,
+    "topology": {
+      "living room & kitchen": [
+        "bedroom",
+        "bathroom"
+      ],
+      "bedroom": [
+        "living room & kitchen"
+      ],
+      "bathroom": [
+        "living room & kitchen"
+      ]
+    },
+    "spawn_id": -1
+  },
+  "Step_1": {
+    "step": "1",
+    "position": "[0.  1.5 0. ]",
+    "yaw": "0.0",
+    "collision_state": "1.0",
+    "command": "C2",
+    "state": "Search open Door",
+    "room": "living room & kitchen",
+    "pred_room": "living room & kitchen",
+    "description": "The room contains a sofa and a window. A closed door is visible on the left. Rotating right to scan for open doors (Applying Policy Rule: Use in-place rotations to scan the environment).",
+    "door_position": "left",
+    "goal_state": false,
+    "elapsed_time": 112.00934934616089
+  },
+  "Step_2": {
+    "step": "2",
+    "position": "[0.  1.5 0. ]",
+    "yaw": "44.999203",
+    "collision_state": "1.0",
+    "command": "C2",
+    "state": "Search open Door",
+    "room": "living room & kitchen",
+    "pred_room": "living room & kitchen",
+    "description": "In living room & kitchen. No open door visible. Continuing 360\u00b0 scan by rotating right (45\u00b0) to search for a door. Applying Priority 3: Continue rotating in the same direction to complete the scan.",
+    "door_position": "not_visible",
+    "goal_state": false,
+    "elapsed_time": 52.93414068222046
+  },
+  "Step_3": {
+    "step": "3",
+    "position": "[0.  1.5 0. ]",
+    "yaw": "89.99847",
+    "collision_state": "1.0",
+    "command": "C2",
+    "state": "Search open Door",
+    "room": "living room & kitchen",
+    "pred_room": "living room & kitchen",
+    "description": "TV and gray wall visible, no door in sight. Continuing right rotation to scan the room (Applying Priority 3: continue rotating in the same direction for consistency).",
+    "door_position": "not_visible",
+    "goal_state": false,
+    "elapsed_time": 30.77985644340515
+  },
+  "Step_4": {
+    "step": "4",
+    "position": "[0.  1.5 0. ]",
+    "yaw": "134.99754",
+    "collision_state": "1.0",
+    "command": "C2",
+    "state": "Search open Door",
+    "room": "living room & kitchen",
+    "pred_room": "living room & kitchen",
+    "description": "In living room with brick fireplace; no door visible. Continuing 360\u00b0 scan by rotating right (45\u00b0) to find an open door. Applying Priority 3: Continue rotating to complete the 360\u00b0 scan.",
+    "door_position": "not_visible",
+    "goal_state": false,
+    "elapsed_time": 59.12183451652527
+  },
+  "Step_5": {
+    "step": "5",
+    "position": "[0.  1.5 0. ]",
+    "yaw": "179.99664",
+    "collision_state": "1.0",
+    "command": "E",
+    "state": "Oriented Towards Door",
+    "room": "living room & kitchen",
+    "pred_room": "living room & kitchen",
+    "description": "The right door leads to a room with checkered floor (bathroom) which is the goal room. Applying Priority 2: The room beyond the door is the goal room, so switch to Oriented Towards Door with E.",
+    "door_position": "right",
+    "goal_state": false,
+    "elapsed_time": 63.243948221206665
+  },
+  "Step_6": {
+    "step": "6",
+    "position": "[0.  1.5 0. ]",
+    "yaw": "179.99664",
+    "collision_state": "1.0",
+    "command": "C1",
+    "state": "Oriented Towards Door",
+    "room": "living room & kitchen",
+    "pred_room": "living room & kitchen",
+    "description": "Target is bathroom. Ignoring bedroom door. Applying Priority 1: Alignment because the target door (bathroom) is on the right and the current centered door (bedroom) is not the target.",
+    "door_position": "center",
+    "goal_state": false,
+    "elapsed_time": 128.19637823104858
+  }
+}

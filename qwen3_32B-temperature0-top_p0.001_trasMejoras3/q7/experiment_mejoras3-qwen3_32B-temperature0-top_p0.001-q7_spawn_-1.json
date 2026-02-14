@@ -1,0 +1,118 @@
+{
+  "Experiment_Info": {
+    "experiment_name": "mejoras3-qwen3_32B-temperature0-top_p0.001-q7",
+    "query": "Find the cabinet in the bedroom",
+    "query_id": 7,
+    "topology": {
+      "living room & kitchen": [
+        "bedroom",
+        "bathroom"
+      ],
+      "bedroom": [
+        "living room & kitchen"
+      ],
+      "bathroom": [
+        "living room & kitchen"
+      ]
+    },
+    "spawn_id": -1
+  },
+  "Step_1": {
+    "step": "1",
+    "position": "[0.  1.5 0. ]",
+    "yaw": "0.0",
+    "collision_state": "1.0",
+    "command": "C1",
+    "state": "Search open Door",
+    "room": "living room & kitchen",
+    "pred_room": "living room & kitchen",
+    "description": "The room has a sofa, a window with curtains, and a closed door on the left. The ceiling is wooden. The robot is in the living room & kitchen.",
+    "door_position": "left",
+    "goal_state": false,
+    "elapsed_time": 149.59567952156067
+  },
+  "Step_2": {
+    "step": "2",
+    "position": "[0.  1.5 0. ]",
+    "yaw": "14.999727",
+    "collision_state": "1.0",
+    "command": "C2",
+    "state": "Search open Door",
+    "room": "living room & kitchen",
+    "pred_room": "living room & kitchen",
+    "description": "A living room with a brown leather sofa and two windows; no door visible. Continuing right rotation to scan for an open door.",
+    "door_position": "not_visible",
+    "goal_state": false,
+    "elapsed_time": 58.19636011123657
+  },
+  "Step_3": {
+    "step": "3",
+    "position": "[0.  1.5 0. ]",
+    "yaw": "59.998962",
+    "collision_state": "1.0",
+    "command": "C2",
+    "state": "Search open Door",
+    "room": "living room & kitchen",
+    "pred_room": "living room & kitchen",
+    "description": "View of a window with curtains and a TV on a cabinet. No open door visible. Continuing right rotation to search for a door to the bedroom.",
+    "door_position": "not_visible",
+    "goal_state": false,
+    "elapsed_time": 38.463658809661865
+  },
+  "Step_4": {
+    "step": "4",
+    "position": "[0.  1.5 0. ]",
+    "yaw": "104.99818",
+    "collision_state": "1.0",
+    "command": "C2",
+    "state": "Search open Door",
+    "room": "living room & kitchen",
+    "pred_room": "unknown",
+    "description": "A gray wall on the left and a brick wall on the right. No door is visible. The robot is continuing a 360\u00b0 scan by rotating right.",
+    "door_position": "not_visible",
+    "goal_state": false,
+    "elapsed_time": 58.57664728164673
+  },
+  "Step_5": {
+    "step": "5",
+    "position": "[0.  1.5 0. ]",
+    "yaw": "149.99724",
+    "collision_state": "1.0",
+    "command": "C1",
+    "state": "Search open Door",
+    "room": "living room & kitchen",
+    "pred_room": "living room & kitchen",
+    "description": "The robot is in the living room & kitchen. A brick fireplace is on the left and an open doorway to the bedroom is visible on the right. The door is not centered, so we rotate right 15\u00b0 to center it (applying rule 1).",
+    "door_position": "right",
+    "goal_state": false,
+    "elapsed_time": 197.02939319610596
+  },
+  "Step_6": {
+    "step": "6",
+    "position": "[0.  1.5 0. ]",
+    "yaw": "164.99693",
+    "collision_state": "1.0",
+    "command": "B2",
+    "state": "Search open Door",
+    "room": "living room & kitchen",
+    "pred_room": "unknown",
+    "description": "The robot is in an unknown room with no visible open door. The current view shows a hallway with a closed door on the left and a wall on the right. Since no open door is visible, the robot should continue scanning the environment by rotating 45 degrees to the left to check for potential open doors in other directions.",
+    "door_position": "not_visible",
+    "goal_state": false,
+    "elapsed_time": 663.644670009613
+  },
+  "Step_7": {
+    "step": "7",
+    "position": "[0.  1.5 0. ]",
+    "yaw": "119.99771",
+    "collision_state": "1.0",
+    "command": "B2",
+    "state": "Search open Door",
+    "room": "living room & kitchen",
+    "pred_room": "unknown",
+    "description": "Corner of a room with brick wall and plain wall; no door visible. Continuing 360\u00b0 scan by rotating left to find an open door.",
+    "door_position": "not_visible",
+    "goal_state": false,
+    "elapsed_time": 60.312166929244995
+  }
+}

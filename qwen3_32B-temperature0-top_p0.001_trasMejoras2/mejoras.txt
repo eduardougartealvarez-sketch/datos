@@ -1,0 +1,1 @@
+Se ha cambiado el output para que indique porque ha hecho el moviemto y el state 3 para recordarle que c1 es derecha y b1 izquierda

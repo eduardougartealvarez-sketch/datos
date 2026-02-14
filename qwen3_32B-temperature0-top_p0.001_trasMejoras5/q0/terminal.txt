@@ -1,0 +1,22 @@
+python Simulator.py -a http://127.0.0.1:5001 -l -v -s 100 -q 0 -n mejoras5-qwen3_32B-temperature0-top_p0.001-q0
+
+[GIN] 2026/01/24 - 10:43:46 | 200 |         5m40s |       127.0.0.1 | POST     "/api/chat"
+[GIN] 2026/01/24 - 10:45:43 | 200 |         1m43s |       127.0.0.1 | POST     "/api/chat"
+[GIN] 2026/01/24 - 10:47:21 | 200 |         1m23s |       127.0.0.1 | POST     "/api/chat"
+[GIN] 2026/01/24 - 10:48:42 | 200 |          1m6s |       127.0.0.1 | POST     "/api/chat"
+[GIN] 2026/01/24 - 10:52:08 | 200 |         3m10s |       127.0.0.1 | POST     "/api/chat"
+[GIN] 2026/01/24 - 10:55:20 | 200 |          3m7s |       127.0.0.1 | POST     "/api/chat"
+[GIN] 2026/01/24 - 10:57:52 | 200 |         2m27s |       127.0.0.1 | POST     "/api/chat"
+[GIN] 2026/01/24 - 11:00:04 | 200 |          2m8s |       127.0.0.1 | POST     "/api/chat"
+[GIN] 2026/01/24 - 11:06:10 | 500 |          6m0s |       127.0.0.1 | POST     "/api/chat"
+[GIN] 2026/01/24 - 11:12:12 | 500 |          6m0s |       127.0.0.1 | POST     "/api/chat"
+
+{'room': 'living room & kitchen', 'movement': 'C2', 'state': 'Search open Door', 'description': 'Living room with sofa, window, and closed door on left. (Rule: Room Identification; Transition to Search open Door for non-matching room)', 'door_position': 'left'}
+{'room': 'living room & kitchen', 'movement': 'C2', 'state': 'Search open Door', 'description': 'A living room with a sofa, TV, and windows. No door visible. Following rule 3 (third priority) for continued rotation in the same direction (right).', 'door_position': 'not_visible'}
+{'room': 'living room & kitchen', 'movement': 'C2', 'state': 'Search open Door', 'description': 'Gray wall and TV visible; no door detected. Continuing 360° scan (rule 3).', 'door_position': 'not_visible'}
+{'room': 'living room & kitchen', 'movement': 'C2', 'state': 'Search open Door', 'description': 'Brick fireplace and walls visible. No door in sight. Rule 3: continue rotating to complete 360° scan.', 'door_position': 'not_visible'}
+{'room': 'living room & kitchen', 'movement': 'E', 'state': 'Oriented Towards Door', 'description': 'Bathroom doorway (checkered floor) visible on the right. Rule 2: goal room identified.', 'door_position': 'right'}
+{'room': 'living room & kitchen', 'movement': 'C1', 'state': 'Oriented Towards Door', 'description': 'Target is bathroom. Ignoring bedroom door. (Rule 1B)', 'door_position': 'right'}
+{'room': 'living room & kitchen', 'movement': 'A1', 'state': 'Oriented Towards Door', 'description': 'Target is bathroom. Ignoring bedroom door. Moving forward to approach the bathroom door (2nd priority rule).', 'door_position': 'center'}
+{'room': 'living room & kitchen', 'movement': 'C1', 'state': 'Oriented Towards Door', 'description': 'Target is bathroom. Ignoring bedroom door. (Rule 1B)', 'door_position': 'right'}
+

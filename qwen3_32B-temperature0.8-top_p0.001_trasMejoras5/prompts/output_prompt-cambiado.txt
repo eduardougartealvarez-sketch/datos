@@ -1,0 +1,30 @@
+## 📤 Output Format
+
+You must respond with a **single valid JSON object** following the exact structure below:
+
+```json
+{
+  "room": "estimated_room_name_or_unknown",
+  "movement": "valid_single_movement_command",
+  "state": "next_FSM_state",
+  "description": "concise description of the visible environment + specific rule citation",
+  "door_position": "left | center | right | not_visible"
+}
+```
+
+### ✅ Field Definitions
+
+- "room": CRITICAL RULE:
+    1. IF the current state provided in context is "Recognize Room": Analyze the image to identify the room (e.g., "bedroom", "bathroom"). Output "unknown" if unsure.
+    2. IF the current state is ANY OTHER STATE (e.g., "Search Object", "Stay on Room", etc.): You MUST output EXACTLY the same string provided in the "Current Estimated Room" input. DO NOT analyze the room again. DO NOT change it.
+- "movement": A single valid movement command (A1, B2, etc.) allowed by the current FSM state.
+- "state": The predicted FSM state after this movement.
+- "description": A brief description of the visible environment + specific rule citation.
+- "door_position": Where the door appears in the frame (left | center | right | not_visible).
+### ⚠️ Important
+
+- Do **not** add extra text or explanations outside the JSON block.
+- Do **not** return multiple movement commands.
+- Always follow the allowed command list and transition logic defined in the state prompt.
+
+Use all available context (image, state, previous movement, user query, and map) to ensure safe and meaningful output.

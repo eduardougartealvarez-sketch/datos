@@ -1,0 +1,132 @@
+{
+  "Experiment_Info": {
+    "experiment_name": "mejoras3-qwen3_32B-temperature0-top_p0.001-q0",
+    "query": "Go to the bathroom",
+    "query_id": 0,
+    "topology": {
+      "living room & kitchen": [
+        "bedroom",
+        "bathroom"
+      ],
+      "bedroom": [
+        "living room & kitchen"
+      ],
+      "bathroom": [
+        "living room & kitchen"
+      ]
+    },
+    "spawn_id": -1
+  },
+  "Step_1": {
+    "step": "1",
+    "position": "[0.  1.5 0. ]",
+    "yaw": "0.0",
+    "collision_state": "1.0",
+    "command": "C2",
+    "state": "Search open Door",
+    "room": "living room & kitchen",
+    "pred_room": "living room & kitchen",
+    "description": "The room has a sofa, a window with curtains, and a closed wooden door on the left. The robot is in the living room and needs to find an open door to the bathroom. Rotating right to scan for other doors.",
+    "door_position": "left",
+    "goal_state": false,
+    "elapsed_time": 444.92062306404114
+  },
+  "Step_2": {
+    "step": "2",
+    "position": "[0.  1.5 0. ]",
+    "yaw": "44.999203",
+    "collision_state": "1.0",
+    "command": "C2",
+    "state": "Search open Door",
+    "room": "living room & kitchen",
+    "pred_room": "living room & kitchen",
+    "description": "The room has a sofa, TV, and a large window. No door is visible. Continuing to rotate right to search for an open door.",
+    "door_position": "not_visible",
+    "goal_state": false,
+    "elapsed_time": 55.447901010513306
+  },
+  "Step_3": {
+    "step": "3",
+    "position": "[0.  1.5 0. ]",
+    "yaw": "89.99847",
+    "collision_state": "1.0",
+    "command": "C2",
+    "state": "Search open Door",
+    "room": "living room & kitchen",
+    "pred_room": "living room & kitchen",
+    "description": "Gray wall and TV on stand visible; no door in sight. Continuing right rotation to complete 360\u00b0 scan (3rd priority rule).",
+    "door_position": "not_visible",
+    "goal_state": false,
+    "elapsed_time": 37.552881479263306
+  },
+  "Step_4": {
+    "step": "4",
+    "position": "[0.  1.5 0. ]",
+    "yaw": "134.99754",
+    "collision_state": "1.0",
+    "command": "C2",
+    "state": "Search open Door",
+    "room": "living room & kitchen",
+    "pred_room": "living room & kitchen",
+    "description": "Brick fireplace and plain walls visible; no door in sight. Continuing right rotation to scan the room.",
+    "door_position": "not_visible",
+    "goal_state": false,
+    "elapsed_time": 53.70722222328186
+  },
+  "Step_5": {
+    "step": "5",
+    "position": "[0.  1.5 0. ]",
+    "yaw": "179.99664",
+    "collision_state": "1.0",
+    "command": "B1",
+    "state": "Search open Door",
+    "room": "living room & kitchen",
+    "pred_room": "living room & kitchen",
+    "description": "Two open doors visible: left (bedroom) and right (bathroom). The bathroom door (goal) is on the right and not centered. Rotating left 15\u00b0 to center the bathroom door.",
+    "door_position": "right",
+    "goal_state": false,
+    "elapsed_time": 122.94045448303223
+  },
+  "Step_6": {
+    "step": "6",
+    "position": "[0.  1.5 0. ]",
+    "yaw": "164.99692",
+    "collision_state": "1.0",
+    "command": "E",
+    "state": "Oriented Towards Door",
+    "room": "living room & kitchen",
+    "pred_room": "living room & kitchen",
+    "description": "The robot is in the living room & kitchen. A white door on the right is open and leads to the bathroom (the goal room). The room beyond the door is not visible but the map and context confirm it is the bathroom. Therefore, the robot should transition to the next state to approach the door.",
+    "door_position": "right",
+    "goal_state": false,
+    "elapsed_time": 491.4393811225891
+  },
+  "Step_7": {
+    "step": "7",
+    "position": "[0.  1.5 0. ]",
+    "yaw": "164.99692",
+    "collision_state": "1.0",
+    "command": "A1",
+    "state": "Oriented Towards Door",
+    "room": "living room & kitchen",
+    "pred_room": "living room & kitchen",
+    "description": "The robot is facing an open doorway to the bedroom (centered). The bathroom door is visible on the right. The robot is in the living room & kitchen. The door is centered but not close enough to cross, so the next state remains 'Oriented Towards Door'.",
+    "door_position": "center",
+    "goal_state": false,
+    "elapsed_time": 282.931259393692
+  },
+  "Step_8": {
+    "step": "8",
+    "position": "[ 0.12943555  1.5        -0.48295587]",
+    "yaw": "164.99692",
+    "collision_state": "1.0",
+    "command": "B1",
+    "state": "Oriented Towards Door",
+    "room": "living room & kitchen",
+    "pred_room": "unknown",
+    "description": "The robot is facing a wall with a door on the left side of the frame. The door is visible but not centered, so the robot must rotate left to align with it. The policy prioritizes alignment over forward movement when the door is off-center.",
+    "door_position": "left",
+    "goal_state": false,
+    "elapsed_time": 316.33151173591614
+  }
+}

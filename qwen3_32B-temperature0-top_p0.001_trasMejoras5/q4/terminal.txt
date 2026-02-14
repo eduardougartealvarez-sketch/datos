@@ -1,0 +1,57 @@
+python Simulator.py -a http://127.0.0.1:5001 -l -v -s 100 -q 4 -n mejoras5-qwen3_32B-temperature0-top_p0.001-q4
+
+
+[GIN] 2026/01/25 - 17:27:30 | 200 |         3m12s |       127.0.0.1 | POST     "/api/chat"
+[GIN] 2026/01/25 - 17:28:54 | 200 |         1m10s |       127.0.0.1 | POST     "/api/chat"
+[GIN] 2026/01/25 - 17:29:48 | 200 | 40.227511781s |       127.0.0.1 | POST     "/api/chat"
+[GIN] 2026/01/25 - 17:31:11 | 200 |          1m7s |       127.0.0.1 | POST     "/api/chat"
+[GIN] 2026/01/25 - 17:36:33 | 200 |          5m6s |       127.0.0.1 | POST     "/api/chat"
+[GIN] 2026/01/25 - 17:40:22 | 200 |         3m33s |       127.0.0.1 | POST     "/api/chat"
+[GIN] 2026/01/25 - 17:42:02 | 200 |         1m25s |       127.0.0.1 | POST     "/api/chat"
+time=2026-01-25T17:51:04.593+01:00 level=WARN source=runner.go:186 msg="truncating input prompt" limit=8192 prompt=8371 keep=4 new=8192
+[GIN] 2026/01/25 - 17:51:34 | 200 |         9m17s |       127.0.0.1 | POST     "/api/chat"
+[GIN] 2026/01/25 - 17:55:10 | 200 |         3m32s |       127.0.0.1 | POST     "/api/chat"
+[GIN] 2026/01/25 - 17:56:28 | 200 |         1m12s |       127.0.0.1 | POST     "/api/chat"
+[GIN] 2026/01/25 - 17:58:41 | 200 |          2m9s |       127.0.0.1 | POST     "/api/chat"
+[GIN] 2026/01/25 - 18:01:51 | 200 |          3m6s |       127.0.0.1 | POST     "/api/chat"
+[GIN] 2026/01/25 - 18:04:00 | 200 |          2m2s |       127.0.0.1 | POST     "/api/chat"
+[GIN] 2026/01/25 - 18:04:50 | 200 | 45.289862218s |       127.0.0.1 | POST     "/api/chat"
+[GIN] 2026/01/25 - 18:06:14 | 200 |         1m19s |       127.0.0.1 | POST     "/api/chat"
+[GIN] 2026/01/25 - 18:08:34 | 200 |         2m15s |       127.0.0.1 | POST     "/api/chat"
+[GIN] 2026/01/25 - 18:09:13 | 200 | 34.324648311s |       127.0.0.1 | POST     "/api/chat"
+[GIN] 2026/01/25 - 18:12:56 | 200 |         3m38s |       127.0.0.1 | POST     "/api/chat"
+[GIN] 2026/01/25 - 18:13:46 | 200 |  43.94111392s |       127.0.0.1 | POST     "/api/chat"
+[GIN] 2026/01/25 - 18:14:32 | 200 | 42.313151501s |       127.0.0.1 | POST     "/api/chat"
+ [GIN] 2026/01/25 - 18:20:45 | 200 |          6m9s |       127.0.0.1 | POST     "/api/chat"
+[GIN] 2026/01/25 - 18:25:11 | 200 |         4m22s |       127.0.0.1 | POST     "/api/chat"
+[GIN] 2026/01/25 - 18:29:19 | 200 |          4m3s |       127.0.0.1 | POST     "/api/chat"
+[GIN] 2026/01/25 - 18:30:44 | 200 |         1m19s |       127.0.0.1 | POST     "/api/chat"
+[GIN] 2026/01/25 - 18:31:05 | 200 | 17.930588141s |       127.0.0.1 | POST     "/api/chat"
+
+
+{'room': 'living room & kitchen', 'movement': 'C2', 'state': 'Search Object', 'description': 'Living room with sofa, window, and wooden door on left. (Rule: Room identification by furniture and layout)', 'door_position': 'left'}
+{'room': 'living room & kitchen', 'movement': 'C2', 'state': 'Search Object', 'description': 'Living room with window, TV, and couch. Refrigerator not visible. Continuing right rotation (45°) to explore (Rule 2: Exploration).', 'door_position': 'not_visible'}
+{'room': 'living room & kitchen', 'movement': 'C2', 'state': 'Search Object', 'description': 'TV on stand against gray wall; refrigerator not visible. Continuing right rotation (45°) as per rule 2 (Exploration).', 'door_position': 'not_visible'}
+{'room': 'living room & kitchen', 'movement': 'C2', 'state': 'Search Object', 'description': 'Brick fireplace visible, no refrigerator in sight. Continuing right rotation (45°) to cover more area (Rule 2: Exploration, consistency rule).', 'door_position': 'not_visible'}
+{'room': 'living room & kitchen', 'movement': 'C2', 'state': 'Search Object', 'description': 'View of a bedroom through a central doorway and a bathroom doorway on the right; refrigerator not visible. Rule: 2nd priority (Exploration) - continue rotating same direction (C2).', 'door_position': 'center'}
+{'room': 'living room & kitchen', 'movement': 'C2', 'state': 'Search Object', 'description': 'White cabinet in center, kitchen counter on right, open door on left. (Rule 2: No object visible, continue rotating in same direction)', 'door_position': 'left'}
+{'room': 'living room & kitchen', 'movement': 'C2', 'state': 'Search Object', 'description': 'Kitchen with dining table and counter; refrigerator not visible. Continuing right rotation (45°) to cover area (Rule 2).', 'door_position': 'not_visible'}
+{'room': 'living room & kitchen', 'movement': 'A1', 'state': 'Search Object', 'description': 'The refrigerator is visible in the center-left of the image (31.25% from left) and is within the central area (25-75% of image width). There are no obstacles in front (the table is in the foreground but the refrigerator is visible beyond it). The object is not centered (18.75% off center) so we remain in Search Object. (Rule 1A: Object visible and in central area -> move forward; Rule for next state: object visible but not centered -> Search Object)', 'door_position': 'right'}
+{'room': 'living room & kitchen', 'movement': 'B1', 'state': 'Search Object', 'description': 'Refrigerator visible on the left side of the frame. Rule 1 (CASE B: Far Left) applies: rotate left 15° to bring it to center.', 'door_position': 'right'}
+{'room': 'living room & kitchen', 'movement': 'A1', 'state': 'Search Object', 'description': 'Refrigerator visible on right. Critical rule: after B1 and object on right, use A1 to break loop.', 'door_position': 'not_visible'}
+{'room': 'living room & kitchen', 'movement': 'A1', 'state': 'Search Object', 'description': 'Refrigerator visible in the kitchen, to the right of center. No obstacles in front. Rule 1A: move forward.', 'door_position': 'not_visible'}
+{'room': 'living room & kitchen', 'movement': 'C1', 'state': 'Search Object', 'description': 'The refrigerator is visible on the right side of the frame. According to rule 1C (Far Right), rotate right 15° to bring it closer to the center.', 'door_position': 'not_visible'}
+{'room': 'living room & kitchen', 'movement': 'B1', 'state': 'Search Object', 'description': 'The refrigerator is visible on the left side of the image. Rule 1B: Object is visible and on the left side (far off-center), so rotate left (B1).', 'door_position': 'right'}
+{'room': 'living room & kitchen', 'movement': 'A1', 'state': 'Search Object', 'description': 'Refrigerator visible on right; previous movement was B1 so break loop with A1 (critical rule)', 'door_position': 'not_visible'}
+{'room': 'living room & kitchen', 'movement': 'C1', 'state': 'Search Object', 'description': 'Refrigerator visible on the right side of the frame. Rule 1C (object on right) applies.', 'door_position': 'not_visible'}
+{'room': 'living room & kitchen', 'movement': 'B1', 'state': 'Search Object', 'description': 'Refrigerator visible on the left side of the frame. Rule 1B: object is on the left, so rotate left (B1).', 'door_position': 'right'}
+{'room': 'living room & kitchen', 'movement': 'A1', 'state': 'Search Object', 'description': 'Refrigerator visible on the right side of the frame; using critical rule to avoid oscillation (previous movement was B1 and object now on right) - move forward 10 cm', 'door_position': 'not_visible'}
+{'room': 'living room & kitchen', 'movement': 'C1', 'state': 'Search Object', 'description': 'The refrigerator is visible on the right side of the image. Following rule 1C (Far Right) for object visible but not centered: rotate right 15°.', 'door_position': 'not_visible'}
+{'room': 'living room & kitchen', 'movement': 'A1', 'state': 'Reach Object', 'description': 'Refrigerator is centered in the frame. 1️⃣ CASE A: Object visible and centered -> move forward (A1).', 'door_position': 'not_visible'}
+{'room': 'living room & kitchen', 'movement': 'A1', 'state': 'Reach Object', 'description': 'Refrigerator visible in the center of the frame, moving forward to get closer (rule 1)', 'door_position': 'not_visible'}
+ {'room': 'kitchen', 'movement': 'A1', 'state': 'Reach Object', 'description': 'The red cup is visible in the center of the frame, slightly below the horizon. Following rule 1 (FAR APPROACH) as the object is not close yet.', 'door_position': 'not_visible'}
+{'room': 'kitchen', 'movement': 'B1', 'state': 'Reach Object', 'description': 'Refrigerator visible on the left side of the image, close to the robot. Applying rule 3: object to the left, so rotate left (B1).', 'door_position': 'not_visible'}
+{'room': 'kitchen', 'movement': 'C1', 'state': 'Reach Object', 'description': 'The refrigerator is visible and to the right of the image center. Applying rule 3 (CLOSE RANGE PRECISION) for object to the right: rotate right (C1).', 'door_position': 'not_visible'}
+{'room': 'kitchen', 'movement': 'E', 'state': 'Describe Object', 'description': 'Refrigerator is centered and close in the frame. Transitioning to Describe Object (Rule 4).', 'door_position': 'not_visible'}
+{'room': 'kitchen', 'movement': 'E', 'state': 'Final', 'description': 'A large white refrigerator is centered in the frame, positioned against a gray wall in the kitchen. The object is fully visible and appears to be a standard kitchen appliance. (Rule: Do not move, describe visible object)', 'door_position': 'not_visible'}
+Goal reached! Ending simulation.

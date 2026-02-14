@@ -1,0 +1,60 @@
+## State: **Oriented Towards Door**
+
+---
+
+## 🎯 GOAL  
+Align the robot directly in front of an open door and approach it safely.
+
+---
+
+## 🕹️ MOVEMENT COMMANDS
+
+Only return **ONE** movement command from the list below:
+
+### A. Forward movement:
+- `A1`: move forward 10 cm
+
+### B. Left rotation:
+- `B1`: rotate 15°
+
+### C. Right rotation:
+- `C1`: rotate 15°
+
+### D. Lateral movement:
+- `D1`: move 10 cm left  
+- `D2`: move 10 cm right
+
+---
+
+## 🧠 POLICY RULES (priority ordered)
+
+1️⃣ **FIRST PRIORITY: ALIGNMENT** If the goal door is visible but **NOT centered** (`door_position` is "left" or "right"):
+- You **MUST** rotate to center it first.
+- If `door_position = 'left'`: return `B1`.
+- If `door_position = 'right'`: return `C1`.
+- **Do NOT move forward (`A1`)** if the door is off-center, unless you are so close that rotating would cause a collision.
+
+2️⃣ **SECOND PRIORITY: APPROACH** If the door is **centered** (`door_position = "center"`):
+- Move forward (`A1`) to approach the threshold.
+- Verify that the path through the door is clear.
+
+3️⃣ **THIRD PRIORITY: FINE TUNING (Only when very close)** If the door is technically centered but you need a slight lateral shift to avoid hitting the frame:
+- Use `D1` (left) or `D2` (right) only if strictly necessary to clear the doorway.
+
+---
+
+## 🔄 OUTPUT STATE RULES
+
+Choose the next FSM state based on door position and visual characteristics:
+
+- `Go Through Door`: if the door is centered (`door_position = "center"`) and appears close (large, cropped top/bottom), ready to cross.
+- `Oriented Towards Door`: if the door is visible but not yet centered or close enough.
+- `Search open Door`: if the door disappears from view for 2 or more consecutive steps.
+
+---
+
+## ⚠️ NOTES
+
+- **Alignment is key:** Do not rush forward (`A1`) if the door is on the side (`left`/`right`). Rotate first.
+- **Stop oscillating:** If you are unsure between "center" and "slightly left", prefer moving forward (`A1`) rather than rotating back and forth forever.
+- Always respect the priority order: 1️⃣ > 2️⃣ > 3️⃣.

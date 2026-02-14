@@ -1,0 +1,59 @@
+python Simulator.py -a http://127.0.0.1:5001 -l -v -s 100 -q 6 -n mejoras3-qwen3_32B-temperature0-top_p0.001-q6
+
+
+[GIN] 2026/01/18 - 11:10:29 | 200 |         1m52s |       127.0.0.1 | POST     "/api/chat"
+[GIN] 2026/01/18 - 11:11:10 | 200 | 38.918543103s |       127.0.0.1 | POST     "/api/chat"
+[GIN] 2026/01/18 - 11:12:29 | 200 |         1m12s |       127.0.0.1 | POST     "/api/chat"
+[GIN] 2026/01/18 - 11:14:43 | 200 |          2m6s |       127.0.0.1 | POST     "/api/chat"
+[GIN] 2026/01/18 - 11:18:16 | 200 |         3m25s |       127.0.0.1 | POST     "/api/chat"
+[GIN] 2026/01/18 - 11:19:52 | 200 |         1m33s |       127.0.0.1 | POST     "/api/chat"
+[GIN] 2026/01/18 - 11:23:01 | 200 |          3m7s |       127.0.0.1 | POST     "/api/chat"
+[GIN] 2026/01/18 - 11:24:34 | 200 |         1m29s |       127.0.0.1 | POST     "/api/chat"
+[GIN] 2026/01/18 - 11:26:37 | 200 |          2m0s |       127.0.0.1 | POST     "/api/chat"
+[GIN] 2026/01/18 - 11:27:23 | 200 | 43.891135481s |       127.0.0.1 | POST     "/api/chat"
+[GIN] 2026/01/18 - 11:29:53 | 200 |         2m22s |       127.0.0.1 | POST     "/api/chat"
+[GIN] 2026/01/18 - 11:31:54 | 200 |         1m54s |       127.0.0.1 | POST     "/api/chat"
+[GIN] 2026/01/18 - 11:32:51 | 200 |  49.40570887s |       127.0.0.1 | POST     "/api/chat"
+[GIN] 2026/01/18 - 11:33:51 | 200 | 52.983221806s |       127.0.0.1 | POST     "/api/chat"
+[GIN] 2026/01/18 - 11:35:58 | 200 |         1m59s |       127.0.0.1 | POST     "/api/chat"
+[GIN] 2026/01/18 - 11:37:33 | 200 |         1m28s |       127.0.0.1 | POST     "/api/chat"
+[GIN] 2026/01/18 - 11:39:52 | 200 |         2m12s |       127.0.0.1 | POST     "/api/chat"
+[GIN] 2026/01/18 - 11:41:09 | 200 |         1m14s |       127.0.0.1 | POST     "/api/chat"
+[GIN] 2026/01/18 - 11:43:14 | 200 |         1m58s |       127.0.0.1 | POST     "/api/chat"
+[GIN] 2026/01/18 - 11:46:32 | 200 |         3m11s |       127.0.0.1 | POST     "/api/chat"
+[GIN] 2026/01/18 - 11:47:33 | 200 | 54.312678167s |       127.0.0.1 | POST     "/api/chat"
+[GIN] 2026/01/18 - 11:48:11 | 200 |  32.53801866s |       127.0.0.1 | POST     "/api/chat"
+[GIN] 2026/01/18 - 11:49:00 | 200 | 42.438031162s |       127.0.0.1 | POST     "/api/chat"
+[GIN] 2026/01/18 - 11:49:58 | 200 | 50.888626255s |       127.0.0.1 | POST     "/api/chat"
+[GIN] 2026/01/18 - 11:52:28 | 200 |         2m23s |       127.0.0.1 | POST     "/api/chat"
+[GIN] 2026/01/18 - 11:53:50 | 500 |         1m16s |       127.0.0.1 | POST     "/api/chat"
+
+
+
+{'room': 'living room & kitchen', 'movement': 'C1', 'state': 'Search open Door', 'description': 'The room has a sofa, a large window with curtains, and a closed wooden door on the left. The ceiling is wooden. The robot is in the living room and needs to find an open door to the bedroom.', 'door_position': 'left'}
+{'room': 'living room & kitchen', 'movement': 'C2', 'state': 'Search open Door', 'description': 'The room has a sofa and two windows; no door visible. Continuing right rotation to search for an open door as per the policy for no door visible.', 'door_position': 'not_visible'}
+{'room': 'living room & kitchen', 'movement': 'C2', 'state': 'Search open Door', 'description': 'The room has a large window with white curtains and a flat-screen TV on a stand. No door is visible. The robot is continuing a 360° scan by rotating right to search for an open door.', 'door_position': 'not_visible'}
+{'room': 'unknown', 'movement': 'C2', 'state': 'Search open Door', 'description': 'The current view shows a gray wall and a brick wall. No open door is visible. The robot is continuing to rotate to the right to complete a full 360° scan as per the policy for when no door is visible.', 'door_position': 'not_visible'}
+{'room': 'living room & kitchen', 'movement': 'C1', 'state': 'Search open Door', 'description': 'The robot is in the living room & kitchen, with a brick fireplace on the left and an open doorway to the right. The door is visible on the right and not centered. The room beyond the door is ambiguous (could be bedroom or bathroom).', 'door_position': 'right'}
+{'room': 'living room & kitchen', 'movement': 'E', 'state': 'Oriented Towards Door', 'description': 'The robot is in the living room & kitchen. A clear passage to the bedroom (goal room) is visible in the center of the frame. The room beyond has a window, a chair, and a small table, matching the bedroom. The white door on the right is also open but the room beyond is not visible (dark).', 'door_position': 'center'}
+{'room': 'living room & kitchen', 'movement': 'C1', 'state': 'Oriented Towards Door', 'description': 'The robot is in the living room with a brick wall on the left. The door to the bedroom is visible on the right
+ side of the frame. According to the policy, since the door is on the right, we rotate right (C1) to center it.', 'door_position': 'right'}
+{'room': 'living room & kitchen', 'movement': 'A1', 'state': 'Go Through Door', 'description': 'Centered open door to the bedroom (with window, chair, table). The door is centered so moving forward (A1) to approach the threshold per policy rule 2. The mirror is not visible.', 'door_position': 'center'}
+{'room': 'living room & kitchen', 'movement': 'A1', 'state': 'Position in the center of room', 'description': "Centered open door to bedroom. The door is clearly visible and unobstructed, so moving forward 10 cm (A1) as per the 'Go Through Door' state policy.", 'door_position': 'center'}
+{'room': 'bedroom', 'movement': 'A3', 'state': 'Search Object', 'description': 'Viewing the bedroom with a bed, chair, and window; the door to the living room is on the right. Moving forward to reach the center of the room.', 'door_position': 'right'}
+{'room': 'bedroom', 'movement': 'C2', 'state': 'Search Object', 'description': 'Bedroom: bed, nightstand, chair, window. Mirror not visible. Continuing right rotation (45°) to complete 360° scan.', 'door_position': 'not_visible'}
+{'room': 'unknown', 'movement': 'C2', 'state': 'Search Object', 'description': 'Close-up of a white door with a black handle; mirror not visible. Continuing right rotation to scan the room.', 'door_position': 'center'}
+{'room': 'unknown', 'movement': 'C2', 'state': 'Search Object', 'description': 'Blurred view of a light-colored surface, no distinct objects visible. Continuing right rotation to explore the room as per policy for consistent exploration.', 'door_position': 'not_visible'}
+{'room': 'living room & kitchen', 'movement': 'C2', 'state': 'Search Object', 'description': 'The current view shows a kitchen with cabinets, a refrigerator, and a dining table with chairs. The mirror (target object) is not visible. Continuing right rotation (45°) to explore the room as per the policy for consistent rotation in the same direction (previous movement was C2).', 'door_position': 'rig
+ht'}
+{'room': 'living room & kitchen', 'movement': 'C2', 'state': 'Search Object', 'description': 'Living room with sofa, dining table, and a closed door on the left. Mirror not visible.', 'door_position': 'left'}
+{'room': 'living room & kitchen', 'movement': 'C2', 'state': 'Search Object', 'description': 'The robot is in a room with a brick fireplace, a TV on a stand, and a window with curtains. The mirror is not visible. The robot is continuing a right rotation scan to cover the room.', 'door_position': 'not_visible'}
+{'room': 'bedroom', 'movement': 'B1', 'state': 'Search Object', 'description': 'The mirror is visible on the right side of the frame. To center it, a small left rotation (B1) is needed.', 'door_position': 'not_visible'}
+{'room': 'unknown', 'movement': 'B2', 'state': 'Search Object', 'description': 'A corner of a room with a gray wall on the left and a tall wooden cabinet on the right. The mirror is not visible. The previous movement was a left rotation (B1), so we continue rotating left (B2) to cover the area faster.', 'door_position': 'not_visible'}
+{'room': 'living room & kitchen', 'movement': 'B2', 'state': 'Search Object', 'description': 'The robot is in the living room with a couch, TV, and brick fireplace. The mirror is not visible. The previous movement was a left rotation (B2), so we continue rotating left to cover the room as per the consistency rule for exploration.', 'door_position': 'not_visible'}
+{'room': 'living room & kitchen', 'movement': 'B2', 'state': 'Search Object', 'description': 'Living room and kitchen. Mirror not visible. Continuing left rotation (B2) as per exploration rule (2nd priority) and consistency rule (same direction).', 'door_position': 'center'}
+{'room': 'living room & kitchen', 'movement': 'B2', 'state': 'Search Object', 'description': 'kitchen area with cabinets, table, and patterned tile backsplash; mirror not visible; continuing left rotation to scan the room', 'door_position': 'not_visible'}
+{'room': 'unknown', 'movement': 'B2', 'state': 'Search Object', 'description': 'Blurry light gray image with no clear features; continuing left rotation scan to cover more area (45° left) as the mirror is not visible.', 'door_position': 'not_visible'}
+{'room': 'bedroom', 'movement': 'B2', 'state': 'Search Object', 'description': 'Bed visible on left, closed door on right. Mirror not visible. Continuing left rotation to scan the room.', 'door_position': 'right'}
+{'room': 'bedroom', 'movement': 'B2', 'state': 'Search Object', 'description': 'Bedroom with bed, nightstands, window, and chair. Mirror not visible. Continuing left rotation (45°) as per consistency rule (previous movement was B2).', 'door_position': 'not_visible'}
+{'room': 'living room & kitchen', 'movement': 'B2', 'state': 'Search Object', 'description': 'Continuing 360° scan in the living room (8th step of 45° left rotations) to ensure full coverage; door to bedroom visible on left.', 'door_position': 'left'}

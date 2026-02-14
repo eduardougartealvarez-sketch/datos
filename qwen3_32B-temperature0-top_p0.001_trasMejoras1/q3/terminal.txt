@@ -1,0 +1,56 @@
+python Simulator.py -a http://127.0.0.1:5001 -l -v -s 100 -q 3 -n mejoras1-qwen3_32B-temperature0-top_p0.001-q3
+
+GIN] 2026/01/10 - 12:07:50 | 200 |          1m6s |       127.0.0.1 | POST     "/api/chat"
+[GIN] 2026/01/10 - 12:08:25 | 200 | 31.785206686s |       127.0.0.1 | POST     "/api/chat"
+[GIN] 2026/01/10 - 12:09:20 | 200 | 52.199862877s |       127.0.0.1 | POST     "/api/chat"
+[GIN] 2026/01/10 - 12:09:58 | 200 |  34.86848947s |       127.0.0.1 | POST     "/api/chat"
+[GIN] 2026/01/10 - 12:10:40 | 200 | 39.695484384s |       127.0.0.1 | POST     "/api/chat"
+[GIN] 2026/01/10 - 12:11:25 | 200 | 42.284355448s |       127.0.0.1 | POST     "/api/chat"
+[GIN] 2026/01/10 - 12:12:05 | 200 | 36.580235038s |       127.0.0.1 | POST     "/api/chat"
+[GIN] 2026/01/10 - 12:12:41 | 200 | 33.561327778s |       127.0.0.1 | POST     "/api/chat"
+[GIN] 2026/01/10 - 12:13:29 | 200 | 44.193427364s |       127.0.0.1 | POST     "/api/chat"
+[GIN] 2026/01/10 - 12:14:07 | 200 | 35.513218914s |       127.0.0.1 | POST     "/api/chat"
+[GIN] 2026/01/10 - 12:14:55 | 200 | 45.117940828s |       127.0.0.1 | POST     "/api/chat"
+[GIN] 2026/01/10 - 12:15:51 | 200 | 52.982777094s |       127.0.0.1 | POST     "/api/chat"
+[GIN] 2026/01/10 - 12:16:43 | 200 | 48.330435486s |       127.0.0.1 | POST     "/api/chat"
+[GIN] 2026/01/10 - 12:17:31 | 200 |   44.5946457s |       127.0.0.1 | POST     "/api/chat"
+[GIN] 2026/01/10 - 12:18:48 | 200 |         1m14s |       127.0.0.1 | POST     "/api/chat"
+[GIN] 2026/01/10 - 12:20:24 | 200 |         1m32s |       127.0.0.1 | POST     "/api/chat"
+[GIN] 2026/01/10 - 12:23:05 | 200 |         2m37s |       127.0.0.1 | POST     "/api/chat"
+[GIN] 2026/01/10 - 12:23:50 | 200 | 42.252721018s |       127.0.0.1 | POST     "/api/chat"
+[GIN] 2026/01/10 - 12:24:51 | 200 | 56.746654039s |       127.0.0.1 | POST     "/api/chat"
+[GIN] 2026/01/10 - 12:25:29 | 200 | 34.834893301s |       127.0.0.1 | POST     "/api/chat"
+[GIN] 2026/01/10 - 12:26:05 | 200 | 32.926258605s |       127.0.0.1 | POST     "/api/chat"
+[GIN] 2026/01/10 - 12:29:11 | 200 |          3m2s |       127.0.0.1 | POST     "/api/chat"
+[GIN] 2026/01/10 - 12:32:13 | 200 |         2m58s |       127.0.0.1 | POST     "/api/chat"
+[GIN] 2026/01/10 - 12:33:12 | 200 | 55.670138617s |       127.0.0.1 | POST     "/api/chat"
+[GIN] 2026/01/10 - 12:37:25 | 200 |         4m10s |       127.0.0.1 | POST     "/api/chat"
+[GIN] 2026/01/10 - 12:38:16 | 200 | 47.127077996s |       127.0.0.1 | POST     "/api/chat"
+[GIN] 2026/01/10 - 12:38:34 | 500 | 15.460460202s |       127.0.0.1 | POST     "/api/chat"
+
+{'room': 'living room & kitchen', 'movement': 'C1', 'state': 'Search Object', 'description': 'A living room with a brown leather sofa, a large window with white curtains, and a wooden door on the left. The TV is not visible.', 'door_position': 'left'}
+{'room': 'living room & kitchen', 'movement': 'C1', 'state': 'Search Object', 'description': 'A living room with a brown couch, two windows with white curtains, and a wooden ceiling. The TV is not visible.', 'door_position': 'not_visible'}
+{'room': 'living room & kitchen', 'movement': 'B1', 'state': 'Search Object', 'description': 'A living room with a dark red couch, two windows with white curtains, and a TV partially visible on the right.', 'door_position': 'not_visible'}
+{'room': 'living room & kitchen', 'movement': 'B1', 'state': 'Search Object', 'description': 'A living room with a dark red couch, two windows with white curtains, and wooden ceiling. No TV is visible.', 'door_position': 'not_visible'}
+{'room': 'living room & kitchen', 'movement': 'B1', 'state': 'Search Object', 'description': 'A living room with a brown leather sofa, a window with white curtains, and a wooden door on the left. The TV is not visible.', 'door_position': 'left'}
+{'room': 'living room & kitchen', 'movement': 'B1', 'state': 'Search Object', 'description': 'The room contains a brown leather couch, a window with white curtains, and a wooden door on the left. The TV is not visible.', 'door_position': 'left'}
+{'room': 'living room & kitchen', 'movement': 'B1', 'state': 'Search Object', 'description': 'Refrigerator on left, double doors in center, couch and window on right. TV not visible.', 'door_position': 'center'}
+{'room': 'living room & kitchen', 'movement': 'B1', 'state': 'Search Object', 'description': 'kitchen area with refrigerator, table, chairs, and double doors on the right; TV not visible', 'door_position': 'right'}
+{'room': 'living room & kitchen', 'movement': 'B1', 'state': 'Search Object', 'description': 'kitchen area with table, chairs, refrigerator, and patterned tile; TV not visible', 'door_position': 'not_visible'}
+{'room': 'living room & kitchen', 'movement': 'B1', 'state': 'Search Object', 'description': 'Kitchen area with table, chairs, refrigerator, and patterned tile backsplash. TV not visible.', 'door_position': 'not_visible'}
+{'room': 'living room & kitchen', 'movement': 'B1', 'state': 'Search Object', 'description': 'The robot is in a kitchen area with a dining table, black chairs, and a window. The TV is not visible.', 'door_position': 'not_visible'}
+{'room': 'living room & kitchen', 'movement': 'B1', 'state': 'Search Object', 'description': 'kitchen area with countertop, cabinets, dishwasher, and table; a closed door visible on the left', 'door_position': 'left'}
+{'room': 'living room & kitchen', 'movement': 'B1', 'state': 'Search Object', 'description': 'A kitchen area with a sink and countertop on the right, and two closed white doors on the left. The TV is not visible.', 'door_position': 'left'}
+{'room': 'living room & kitchen', 'movement': 'B1', 'state': 'Search Object', 'description': 'The room has a wooden ceiling, a white cabinet in the center, a window with patterned tiles on the right, and an open doorway on the left leading to a room with a checkered floor. The TV is not visible.', 'door_position': 'left'}
+{'room': 'living room & kitchen', 'movement': 'B1', 'state': 'Search Object', 'description': 'The room has wooden flooring, a ceiling with exposed beams, and an open door on the left leading to a room with a chair. A checkered floor is visible through a doorway in the background. The TV is not visible.', 'door_position': 'left'}
+{'room': 'living room & kitchen', 'movement': 'B1', 'state': 'Search Object', 'description': 'Bedroom on left, bathroom doorway in center. TV not visible.', 'door_position': 'left'}
+{'room': 'living room & kitchen', 'movement': 'B1', 'state': 'Search Object', 'description': 'In the living room & kitchen with a window, chair, and small table; TV not visible; door to bathroom on the right', 'door_position': 'right'}
+{'room': 'living room & kitchen', 'movement': 'B1', 'state': 'Search Object', 'description': 'Brick wall (fireplace) on left, open doorway to bedroom on right. TV not visible.', 'door_position': 'right'}
+{'room': 'living room & kitchen', 'movement': 'B1', 'state': 'Search Object', 'description': 'A brick fireplace on the left, a white wall in the center, and an open passage to the right leading to another room with a window and a small table.', 'door_position': 'right'}
+{'room': 'living room & kitchen', 'movement': 'B1', 'state': 'Search Object', 'description': 'A brick fireplace wall and gray walls; TV not visible', 'door_position': 'not_visible'}
+{'room': 'living room & kitchen', 'movement': 'B1', 'state': 'Search Object', 'description': 'The robot is facing a brick wall (fireplace) and a gray wall. The TV is not visible. Continuing left rotation to scan the room.', 'door_position': 'not_visible'}
+{'room': 'living room & kitchen', 'movement': 'B1', 'state': 'Search Object', 'description': 'Gray wall in the center, brick wall on the right, and a partial screen on the left (possibly the TV, but not confirmed).', 'door_position': 'not_visible'}
+{'room': 'living room & kitchen', 'movement': 'C1', 'state': 'Reach Object', 'description': 'A TV on a wooden stand against a gray wall. The TV is currently on the left side of the frame.', 'door_position': 'not_visible'}
+{'room': 'living room & kitchen', 'movement': 'B1', 'state': 'Reach Object', 'description': 'Partial TV visible on the left edge, gray wall on the left, brick wall on the right. TV is not centered and only partially visible.', 'door_position': 'not_visible'}
+{'room': 'living room & kitchen', 'movement': 'C1', 'state': 'Reach Object', 'description': 'The TV is visible on the left side of the frame against a gray wall. The TV is not centered and not large enough to be considered close.', 'door_position': 'not_visible'}
+{'room': 'living room & kitchen', 'movement': 'B1', 'state': 'Reach Object', 'description': 'Partial TV visible on the left, gray wall in the center, brick wall on the right.', 'door_position': 'not_visible'}

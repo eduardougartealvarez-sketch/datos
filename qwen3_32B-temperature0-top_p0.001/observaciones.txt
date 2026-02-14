@@ -1,0 +1,32 @@
+Cuando se encuentra en el estado Search Object a pesar de que se le dice que intente hacer los giros en la misma direccion no siempre lo hace y hace C1-B1-C1-B1 (como con q3) a diferencia de cuadno esta en el state Search for Open door que Si que suele girar siempre en el mismo sentido
+
+
+Detecta que esta mirando a una pared cerca de ella y decide ir hacia ella para aalante A1 ( como con q4 q0)
+
+
+A veces se queda colgado tras unas cuantas llamadas voy a probar en los siguientes experimentos a poner esto: 
+
+'num_predict': 200,    # <- Corta la generación a las 200 palabras
+
+En general cuando se encuentra en el estado Search open Door funciona bastante bien girando en la misma direccion hasta encontrar puertas abiertas
+
+El robot como con q0 analiza y entiende bien que la puerta en la que probablemenete este el baño esta a su izquierda y decide parar (para cambiar a oriented towards door)y despues de parar decide aun sabiendo que la puerta esta a la izquieda ir hacia alante, cuando lo que deberia hacer seria seguir girando hasta que la puerta abierta que parece la del baño esté en el centro y ahi ya pasar a go trught door cuadno este a una distancia considerable:
+
+{'room': 'living room & kitchen', 'movement': 'B1', 'state': 'Search open Door', 'description': 'The room has a kitchen counter with a sink and a dishwasher, a table, and two closed white doors on the left. No open door is visible.', 'door_position': 'not_visible'}
+{'room': 'living room & kitchen', 'movement': 'E', 'state': 'Oriented Towards Door', 'description': 'The robot is in the living room & kitchen, with an open door on the left leading to the bathroom (goal room). The room has a sink and mirror on the right and a white cabinet in the center.', 'door_position': 'left'}
+{'room': 'unknown', 'movement': 'A1', 'state': 'Oriented Towards Door', 'description': 'The robot is in a room with a wooden ceiling, gray walls, and a sink with a mirror on the right. A door is visible on the left leading to a room with a checkered floor.', 'door_position': 'left'}
+
+
+La mayoria de veces que pasa girando por el armario de la izquierda de la cocina lo confuncde con puertas y empieza a hace A1 oriented towards door a pesar de que sabe que door position esta a la izquerda que es la posicion de la puerta abierta (Ahi se seuele quedar colgado)
+
+
+0 "Go to the bathroom",                                      -> Parado por tiempo llamada ecesivo
+1 "Go to the bedroom",                                       -> Parado por tiempo llamada ecesivo
+2 "Go to the living room or kitchen",                        -> Logrado
+3 "Find the TV in the living room",                          -> Parado por tiempo llamada ecesivo (a veces hace b1c1b1c1 y otas lo consigue)
+4 "Find the refrigerator in the living room or kitchen",     -> Parado por b1c1b1c1 (a veces lo encuentra)
+5 "Find the faucet in the living room or kitchen",           -> Parado por b1c1b1c1 (a veces lo encuentra)
+6 "Find the mirror in the bedroom",                          -> Parado por tiempo llamada ecesivo
+7 "Find the cabinet in the bedroom",                         -> Parado por tiempo llamada ecesivo 
+8 "Find the sink in the bathroom",                           -> Parado por tiempo llamada ecesivo
+9 "Find the toilet in the bathroom"                          -> Parado por tiempo llamada ecesivo

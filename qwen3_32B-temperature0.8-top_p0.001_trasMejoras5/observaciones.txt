@@ -1,0 +1,13 @@
+
+
+0 "Go to the bathroom",                                      ->  Iba bien (5timeouts)
+1 "Go to the bedroom",                                       ->  Iba bien (5timeouts)
+2 "Go to the living room or kitchen",                        ->  Conseguido
+3 "Find the TV in the living room",                          ->  Conseguido
+4 "Find the refrigerator in the living room or kitchen",     ->  Conseguido
+5 "Find the faucet in the living room or kitchen",           ->  Conseguido
+6 "Find the mirror in the bedroom",                          ->  Iba bien (5timeouts)
+7 "Find the cabinet in the bedroom",                         ->  Iba bien (5timeouts)
+8 "Find the sink in the bathroom",                           ->  Iba bien (5timeouts)
+9 "Find the toilet in the bathroom"                          ->  Iba bien (5timeouts)
+

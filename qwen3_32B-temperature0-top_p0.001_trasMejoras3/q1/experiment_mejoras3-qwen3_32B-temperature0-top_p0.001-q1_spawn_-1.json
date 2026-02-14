@@ -1,0 +1,188 @@
+{
+  "Experiment_Info": {
+    "experiment_name": "mejoras3-qwen3_32B-temperature0-top_p0.001-q1",
+    "query": "Go to the bedroom",
+    "query_id": 1,
+    "topology": {
+      "living room & kitchen": [
+        "bedroom",
+        "bathroom"
+      ],
+      "bedroom": [
+        "living room & kitchen"
+      ],
+      "bathroom": [
+        "living room & kitchen"
+      ]
+    },
+    "spawn_id": -1
+  },
+  "Step_1": {
+    "step": "1",
+    "position": "[0.  1.5 0. ]",
+    "yaw": "0.0",
+    "collision_state": "1.0",
+    "command": "C2",
+    "state": "Search open Door",
+    "room": "living room & kitchen",
+    "pred_room": "living room & kitchen",
+    "description": "The room has a sofa, a window, and a closed door on the left. The current room is identified as 'living room & kitchen'. Rotating right to check for other doors.",
+    "door_position": "left",
+    "goal_state": false,
+    "elapsed_time": 137.51548957824707
+  },
+  "Step_2": {
+    "step": "2",
+    "position": "[0.  1.5 0. ]",
+    "yaw": "44.999203",
+    "collision_state": "1.0",
+    "command": "C2",
+    "state": "Search open Door",
+    "room": "living room & kitchen",
+    "pred_room": "living room & kitchen",
+    "description": "A living room with a TV, sofa, and windows. No door is visible. Continuing to scan the room by rotating right to find an open door.",
+    "door_position": "not_visible",
+    "goal_state": false,
+    "elapsed_time": 50.10312628746033
+  },
+  "Step_3": {
+    "step": "3",
+    "position": "[0.  1.5 0. ]",
+    "yaw": "89.99847",
+    "collision_state": "1.0",
+    "command": "C2",
+    "state": "Search open Door",
+    "room": "living room & kitchen",
+    "pred_room": "living room & kitchen",
+    "description": "A gray wall and a TV on a stand are visible. No door is present in the current view. The robot is continuing the 360\u00b0 scan by rotating right.",
+    "door_position": "not_visible",
+    "goal_state": false,
+    "elapsed_time": 54.98033785820007
+  },
+  "Step_4": {
+    "step": "4",
+    "position": "[0.  1.5 0. ]",
+    "yaw": "134.99754",
+    "collision_state": "1.0",
+    "command": "C2",
+    "state": "Search open Door",
+    "room": "living room & kitchen",
+    "pred_room": "living room & kitchen",
+    "description": "The robot sees a brick fireplace and two plain walls. No door is visible. The robot has been rotating to the right and continues to do so to complete a 360\u00b0 scan.",
+    "door_position": "not_visible",
+    "goal_state": false,
+    "elapsed_time": 36.246203660964966
+  },
+  "Step_5": {
+    "step": "5",
+    "position": "[0.  1.5 0. ]",
+    "yaw": "179.99664",
+    "collision_state": "1.0",
+    "command": "E",
+    "state": "Oriented Towards Door",
+    "room": "living room & kitchen",
+    "pred_room": "living room & kitchen",
+    "description": "The central open door leads to a room with a window, chair, and small table, identified as the bedroom (goal room).",
+    "door_position": "center",
+    "goal_state": false,
+    "elapsed_time": 58.340229988098145
+  },
+  "Step_6": {
+    "step": "6",
+    "position": "[0.  1.5 0. ]",
+    "yaw": "179.99664",
+    "collision_state": "1.0",
+    "command": "A1",
+    "state": "Oriented Towards Door",
+    "room": "living room & kitchen",
+    "pred_room": "living room & kitchen",
+    "description": "The robot sees an open door centered in the frame leading to a room with a chair and window. The door is centered so moving forward to approach the threshold.",
+    "door_position": "center",
+    "goal_state": false,
+    "elapsed_time": 93.964914560318
+  },
+  "Step_7": {
+    "step": "7",
+    "position": "[ 2.9265744e-05  1.5000000e+00 -4.9999979e-01]",
+    "yaw": "179.99664",
+    "collision_state": "1.0",
+    "command": "B1",
+    "state": "Oriented Towards Door",
+    "room": "living room & kitchen",
+    "pred_room": "living room & kitchen",
+    "description": "In living room & kitchen, two open doorways visible (left to bedroom, right to bathroom). The bedroom door (left) is visible but not centered. Rotating left to center the door for alignment.",
+    "door_position": "left",
+    "goal_state": false,
+    "elapsed_time": 111.55146598815918
+  },
+  "Step_8": {
+    "step": "8",
+    "position": "[ 2.9265744e-05  1.5000000e+00 -4.9999979e-01]",
+    "yaw": "164.99692",
+    "collision_state": "1.0",
+    "command": "C1",
+    "state": "Oriented Towards Door",
+    "room": "living room & kitchen",
+    "pred_room": "living room & kitchen",
+    "description": "The robot is in the living room, facing a gray partition. To the right, an open doorway leads to the bedroom. The doorway is on the right side of the image, so the robot must rotate right to center it.",
+    "door_position": "right",
+    "goal_state": false,
+    "elapsed_time": 623.8269045352936
+  },
+  "Step_9": {
+    "step": "9",
+    "position": "[ 2.9265744e-05  1.5000000e+00 -4.9999979e-01]",
+    "yaw": "179.99661",
+    "collision_state": "1.0",
+    "command": "A1",
+    "state": "Go Through Door",
+    "room": "living room & kitchen",
+    "pred_room": "living room & kitchen",
+    "description": "The robot is in the living room & kitchen, facing the open doorway to the bedroom which is centered in the view. The bedroom is visible with a window, chair, and table. The door to the bathroom is on the right. The robot is aligned and ready to move forward to enter the bedroom.",
+    "door_position": "center",
+    "goal_state": false,
+    "elapsed_time": 90.44806337356567
+  },
+  "Step_10": {
+    "step": "10",
+    "position": "[ 5.8755020e-05  1.5000000e+00 -9.9999934e-01]",
+    "yaw": "179.99661",
+    "collision_state": "1.0",
+    "command": "A1",
+    "state": "Position in the center of room",
+    "room": "living room & kitchen",
+    "pred_room": "living room & kitchen",
+    "description": "The open door is centered and clearly visible, leading to a bedroom with a bed, chair, and window. Moving forward 10 cm to cross the threshold into the bedroom.",
+    "door_position": "center",
+    "goal_state": false,
+    "elapsed_time": 74.35769486427307
+  },
+  "Step_11": {
+    "step": "11",
+    "position": "[ 8.8244466e-05  1.5000000e+00 -1.4999989e+00]",
+    "yaw": "179.99661",
+    "collision_state": "1.0",
+    "command": "A3",
+    "state": "Recognize Room",
+    "room": "living room & kitchen",
+    "pred_room": "bedroom",
+    "description": "The robot is at the entrance of the bedroom, facing the interior. A bed, chair, and window are visible. A door to the living room is on the right. The robot is moving forward to reach the center of the room.",
+    "door_position": "right",
+    "goal_state": false,
+    "elapsed_time": 145.10507535934448
+  },
+  "Step_12": {
+    "step": "12",
+    "position": "[ 2.3569174e-04  1.5000000e+00 -3.9999967e+00]",
+    "yaw": "179.99661",
+    "collision_state": "1.0",
+    "command": "",
+    "state": "Recognize Room",
+    "room": "bedroom",
+    "pred_room": "",
+    "description": "",
+    "door_position": "",
+    "goal_state": true,
+    "elapsed_time": 900.0510504245758
+  }
+}
