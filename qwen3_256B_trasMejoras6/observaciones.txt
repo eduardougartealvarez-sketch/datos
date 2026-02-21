@@ -1,0 +1,40 @@
+SPAWN = -1
+
+0 "Go to the bathroom",                                      ->  Choque lateral
+1 "Go to the bedroom",                                       ->  Choque lateral
+2 "Go to the living room or kitchen",                        ->  Logrado
+3 "Find the TV in the living room",                          ->  Logrado
+4 "Find the refrigerator in the living room or kitchen",     ->  Logrado
+5 "Find the faucet in the living room or kitchen",           ->  Logrado
+6 "Find the mirror in the bedroom",                          ->  Logrado pero no transiciono a el estado final
+7 "Find the cabinet in the bedroom",                         ->  Choque lateral
+8 "Find the sink in the bathroom",                           ->  Choque lateral
+9 "Find the toilet in the bathroom"                          ->  Choque lateral
+
+SPAWN = 1
+
+0 "Go to the bathroom",                                      ->  Logrado
+1 "Go to the bedroom",                                       ->  Logrado
+2 "Go to the living room or kitchen",                        ->  Logrado
+3 "Find the TV in the living room",                          ->  Logrado
+4 "Find the refrigerator in the living room or kitchen",     ->  Logrado
+5 "Find the faucet in the living room or kitchen",           ->  Bucle rotando sin parar en search object
+6 "Find the mirror in the bedroom",                          ->  Logrado
+7 "Find the cabinet in the bedroom",                         ->  Logrado pero no transiciono a el estado final
+8 "Find the sink in the bathroom",                           ->  Logrado
+9 "Find the toilet in the bathroom"                          ->  Stuck en la puerta del baño
+
+SPAWN = 2
+
+0 "Go to the bathroom",                                      ->  Logrado
+1 "Go to the bedroom",                                       ->  Logrado
+2 "Go to the living room or kitchen",                        ->  Logrado
+3 "Find the TV in the living room",                          ->  Logrado
+4 "Find the refrigerator in the living room or kitchen",     ->  Logrado
+5 "Find the faucet in the living room or kitchen",           ->  Bucle rotando sin parar en search object
+
+
+MEJORAS:_______________________________
+Cambiar logica de movimiento lateral en 'Oriented Towards Door'
+
+Cambiar orden para unstuck en search object

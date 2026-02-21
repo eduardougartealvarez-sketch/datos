@@ -1,0 +1,89 @@
+{
+  "Experiment_Info": {
+    "experiment_name": "qwen3_256B-mejoras6",
+    "query": "Go to the living room or kitchen",
+    "query_id": 2,
+    "topology": "{\"living room & kitchen\": [\"bedroom\", \"bathroom\"], \"bedroom\": [\"living room & kitchen\"], \"bathroom\": [\"living room & kitchen\"]}",
+    "spawn_id": 1
+  },
+  "Step_1": {
+    "step": "1",
+    "position": "[1.  1.5 3. ]",
+    "yaw": "90.0",
+    "collision_state": "1.0",
+    "command": "B2",
+    "state": "Recognize Room",
+    "room": "living room & kitchen",
+    "pred_room": "unknown",
+    "actual_room": "unknown",
+    "description": "Gray wall with large window and white curtain visible; no distinctive room features detected. Scanning environment per policy rule to gather visual clues for room identification.",
+    "door_position": "not_visible",
+    "goal_state": false,
+    "elapsed_time": 7.973121881484985
+  },
+  "Step_2": {
+    "step": "2",
+    "position": "[1.  1.5 3. ]",
+    "yaw": "45.000954",
+    "collision_state": "1.0",
+    "command": "B1",
+    "state": "Recognize Room",
+    "room": "living room & kitchen",
+    "pred_room": "unknown",
+    "actual_room": "unknown",
+    "description": "Gray walls with two windows covered by white curtains, no visible furniture or doors. Continuing left rotation to scan environment (Rule: Continue same-direction rotation after B2)",
+    "door_position": "not_visible",
+    "goal_state": false,
+    "elapsed_time": 9.855183839797974
+  },
+  "Step_3": {
+    "step": "3",
+    "position": "[1.  1.5 3. ]",
+    "yaw": "30.001265",
+    "collision_state": "1.0",
+    "command": "B1",
+    "state": "Recognize Room",
+    "room": "living room & kitchen",
+    "pred_room": "unknown",
+    "actual_room": "unknown",
+    "description": "Gray walls with two windows covered by white curtains, partial view of dark red furniture. Continuing left rotation (B1) per policy rule: 'If previous movement was rotation, continue rotating in same direction' after B1/B2 history",
+    "door_position": "not_visible",
+    "goal_state": false,
+    "elapsed_time": 8.333369016647339
+  },
+  "Step_4": {
+    "step": "4",
+    "position": "[1.  1.5 3. ]",
+    "yaw": "15.001578",
+    "collision_state": "1.0",
+    "command": "E",
+    "state": "Stay on Room",
+    "room": "living room & kitchen",
+    "pred_room": "living room & kitchen",
+    "actual_room": "living room & kitchen",
+    "description": "Gray wall with window and white curtains, partial dark furniture visible. Identified as living room & kitchen (matches user query). Rule: room matches query, issue E to transition to Stay on Room.",
+    "door_position": "not_visible",
+    "goal_state": false,
+    "elapsed_time": 42.71463680267334
+  },
+  "Step_5": {
+    "step": "5",
+    "position": "[1.  1.5 3. ]",
+    "yaw": "15.001578",
+    "collision_state": "1.0",
+    "command": "E",
+    "state": "Final",
+    "room": "living room & kitchen",
+    "pred_room": "living room & kitchen",
+    "actual_room": "living room & kitchen",
+    "description": "Stationary in living room & kitchen with window and curtains visible; policy requires stop command (E) to remain idle in correct room (Stay on Room state rule)",
+    "door_position": "not_visible",
+    "goal_state": true,
+    "elapsed_time": 6.636715650558472
+  },
+  "End_Info": {
+    "total_steps": 5,
+    "total_time": 75.51302719116211,
+    "result": "goal_reached"
+  }
+}

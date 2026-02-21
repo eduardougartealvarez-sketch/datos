@@ -1,0 +1,44 @@
+{
+  "Experiment_Info": {
+    "experiment_name": "qwen3_256B-mejoras6",
+    "query": "Go to the living room or kitchen",
+    "query_id": 2,
+    "topology": "{\"living room & kitchen\": [\"bedroom\", \"bathroom\"], \"bedroom\": [\"living room & kitchen\"], \"bathroom\": [\"living room & kitchen\"]}",
+    "spawn_id": 2
+  },
+  "Step_1": {
+    "step": "1",
+    "position": "[-1.   1.5  3. ]",
+    "yaw": "270.0",
+    "collision_state": "1.0",
+    "command": "E",
+    "state": "Stay on Room",
+    "room": "living room & kitchen",
+    "pred_room": "living room & kitchen",
+    "actual_room": "living room & kitchen",
+    "description": "Kitchen scene with stove, refrigerator, and tiled backsplash visible. Rule: Room matches user query (living room/kitchen), transition to Stay on Room.",
+    "door_position": "not_visible",
+    "goal_state": false,
+    "elapsed_time": 11.519614934921265
+  },
+  "Step_2": {
+    "step": "2",
+    "position": "[-1.   1.5  3. ]",
+    "yaw": "270.0",
+    "collision_state": "1.0",
+    "command": "E",
+    "state": "Final",
+    "room": "living room & kitchen",
+    "pred_room": "living room & kitchen",
+    "actual_room": "living room & kitchen",
+    "description": "Kitchen scene with white stove, refrigerator, and patterned tile backsplash visible. Policy rule: 'Only issue the stop command (E) to remain idle' in Stay on Room state.",
+    "door_position": "not_visible",
+    "goal_state": true,
+    "elapsed_time": 6.756242752075195
+  },
+  "End_Info": {
+    "total_steps": 2,
+    "total_time": 18.27585768699646,
+    "result": "goal_reached"
+  }
+}

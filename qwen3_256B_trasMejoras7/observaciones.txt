@@ -1,0 +1,28 @@
+
+spawn -1
+
+en q6 hace d porque el marco esta fuera del frmae
+ y en q7  lo interpreta directamente mal cuando es claramente visible:
+ {'room': 'living room & kitchen', 'movement': 'D2', 'state': 'Oriented Towards Door', 'description': 'Target is bedroom. Left frame of the target door is occluded by a foreground wall (left side blocked by close-proximity wall). Correcting laterally with D2 to clear occlusion. Rule: CASE A (Occlusion).', 'door_position': 'center'}
+q9, no paso bien a go trough door cuando ya esta ba perfecta :
+{'room': 'living room & kitchen', 'movement': 'A1', 'state': 'Oriented Towards Door', 'description': 'Bathroom visible through centered doorway with blue walls, checkered floor, and towel. Left frame visible: Yes, Right frame visible: Yes. No occlusion detected. Moving forward per Fourth Priority (Final Approach) as doorway is centered and frames fully visible.', 'door_position': 'center'
+
+
+
+
+
+SPAWN = -1
+
+0 "Go to the bathroom",                                      ->  Logrado
+1 "Go to the bedroom",                                       ->  Logrado
+2 "Go to the living room or kitchen",                        ->  Logrado
+3 "Find the TV in the living room",                          ->  Logrado
+4 "Find the refrigerator in the living room or kitchen",     ->  Logrado
+5 "Find the faucet in the living room or kitchen",           ->  Logrado
+6 "Find the mirror in the bedroom",                          ->  Logrado, pero movimientos laterales sin sentido antes de ir a la puerta
+7 "Find the cabinet in the bedroom",                         ->  No Logrado, movimientos laterales sin sentido antes de ir a la puerta
+8 "Find the sink in the bathroom",                           ->  No Logrado, choque lateral cerca de la puerta
+9 "Find the toilet in the bathroom"                          ->  No Logrado, no ha pasado correctamenete al estado go trought door
+
+MEJORAS:_______________________________
+

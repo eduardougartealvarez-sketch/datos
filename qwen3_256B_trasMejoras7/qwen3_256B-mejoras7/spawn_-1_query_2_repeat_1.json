@@ -1,0 +1,44 @@
+{
+  "Experiment_Info": {
+    "experiment_name": "qwen3_256B-mejoras7",
+    "query": "Go to the living room or kitchen",
+    "query_id": 2,
+    "topology": "{\"living room & kitchen\": [\"bedroom\", \"bathroom\"], \"bedroom\": [\"living room & kitchen\"], \"bathroom\": [\"living room & kitchen\"]}",
+    "spawn_id": -1
+  },
+  "Step_1": {
+    "step": "1",
+    "position": "[0.  1.5 0. ]",
+    "yaw": "0.0",
+    "collision_state": "1.0",
+    "command": "E",
+    "state": "Stay on Room",
+    "room": "living room & kitchen",
+    "pred_room": "living room & kitchen",
+    "actual_room": "living room & kitchen",
+    "description": "Living room with brown leather sofa, large window with white curtains, wooden ceiling, and closed door on left. Rule: Identified as 'living room & kitchen' due to sofa and layout matching topology.",
+    "door_position": "left",
+    "goal_state": false,
+    "elapsed_time": 29.832441329956055
+  },
+  "Step_2": {
+    "step": "2",
+    "position": "[0.  1.5 0. ]",
+    "yaw": "0.0",
+    "collision_state": "1.0",
+    "command": "E",
+    "state": "Final",
+    "room": "living room & kitchen",
+    "pred_room": "living room & kitchen",
+    "actual_room": "living room & kitchen",
+    "description": "Living room/kitchen area with brown leather sofa, large window with curtains, and wooden door visible. Policy rule: Remain stationary in correct room with stop command (E) as goal is achieved.",
+    "door_position": "left",
+    "goal_state": true,
+    "elapsed_time": 9.875515460968018
+  },
+  "End_Info": {
+    "total_steps": 2,
+    "total_time": 39.70795679092407,
+    "result": "goal_reached"
+  }
+}

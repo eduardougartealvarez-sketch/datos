@@ -1,0 +1,541 @@
+(tfg) edu@edu:~/Escritorio/tfg/drone-llm-main$ python Simulator.py -a http://127.0.0.1:5001 -l -v -s 60 -e -n qwen3_256B-mejoras7
+Experiment: qwen3_256B-mejoras7 | Spawn: -1 | Query: 0 | Repeat: 1
+WARNING: All log messages before absl::InitializeLog() is called are written to STDERR
+I0000 00:00:1771669727.978532   10666 fork_posix.cc:71] Other threads are currently calling into gRPC, skipping fork() handlers
+[UnityMemory] Configuration Parameters - Can be set up in boot.config
+    "memorysetup-bucket-allocator-granularity=16"
+    "memorysetup-bucket-allocator-bucket-count=8"
+    "memorysetup-bucket-allocator-block-size=4194304"
+    "memorysetup-bucket-allocator-block-count=1"
+    "memorysetup-main-allocator-block-size=16777216"
+    "memorysetup-thread-allocator-block-size=16777216"
+    "memorysetup-gfx-main-allocator-block-size=16777216"
+    "memorysetup-gfx-thread-allocator-block-size=16777216"
+    "memorysetup-cache-allocator-block-size=4194304"
+    "memorysetup-typetree-allocator-block-size=2097152"
+    "memorysetup-profiler-bucket-allocator-granularity=16"
+    "memorysetup-profiler-bucket-allocator-bucket-count=8"
+    "memorysetup-profiler-bucket-allocator-block-size=4194304"
+    "memorysetup-profiler-bucket-allocator-block-count=1"
+    "memorysetup-profiler-allocator-block-size=16777216"
+    "memorysetup-profiler-editor-allocator-block-size=1048576"
+    "memorysetup-temp-allocator-size-main=4194304"
+    "memorysetup-job-temp-allocator-block-size=2097152"
+    "memorysetup-job-temp-allocator-block-size-background=1048576"
+    "memorysetup-job-temp-allocator-reduction-small-platforms=262144"
+    "memorysetup-allocator-temp-initial-block-size-main=262144"
+    "memorysetup-allocator-temp-initial-block-size-worker=262144"
+    "memorysetup-temp-allocator-size-background-worker=32768"
+    "memorysetup-temp-allocator-size-job-worker=262144"
+    "memorysetup-temp-allocator-size-preload-manager=262144"
+    "memorysetup-temp-allocator-size-nav-mesh-worker=65536"
+    "memorysetup-temp-allocator-size-audio-worker=65536"
+    "memorysetup-temp-allocator-size-cloud-worker=32768"
+    "memorysetup-temp-allocator-size-gfx=262144"
+{'room': 'living room & kitchen', 'movement': 'B3', 'state': 'Search open Door', 'description': "Living room with brown leather sofa, window with white curtains, wooden ceiling, and visible door on left. Rule: Visual cues (sofa, layout) match 'living room & kitchen' in topology.", 'door_position': 'left'}
+{'room': 'living room & kitchen', 'movement': 'B2', 'state': 'Search open Door', 'description': 'No open door visible; kitchen area with table, chairs, and cabinets. Continuing left rotation (B2) per Third Priority rule to complete 360° scan before forward movement.', 'door_position': 'not_visible'}
+{'room': 'living room & kitchen', 'movement': 'B1', 'state': 'Search open Door', 'description': 'Open door visible on left side leading to room with checkered floor; rotating left to center door per Rule 1 (not yet confident room beyond is bathroom)', 'door_position': 'left'}
+{'room': 'living room & kitchen', 'movement': 'E', 'state': 'Oriented Towards Door', 'description': 'Open door centered in frame showing checkered floor beyond, matching bathroom connection in topology. Rule 2️⃣: Visible door leads to goal room (bathroom) via direct connection.', 'door_position': 'center'}
+{'room': 'living room & kitchen', 'movement': 'A1', 'state': 'Oriented Towards Door', 'description': 'Target is bathroom. Ignoring the left door (bedroom). Both left and right frames of the target door are visible. The door is centered. Moving forward to approach (Fourth Priority).', 'door_position': 'center'}
+{'room': 'living room & kitchen', 'movement': 'B1', 'state': 'Oriented Towards Door', 'description': 'The bathroom door is visible on the left. Left frame visible: Yes, Right frame visible: Yes. Target is bathroom. Rotating left to center the door (rule: alignment).', 'door_position': 'left'}
+{'room': 'living room & kitchen', 'movement': 'D2', 'state': 'Oriented Towards Door', 'description': 'Target is bathroom. Left frame of target door is occluded by foreground wall (closer white structure). Correcting laterally with D2 to clear obstruction. Left frame visible: No, Right frame visible: Yes. Rule: CASE A (Occlusion - Lateral Move).', 'door_position': 'center'}
+{'room': 'living room & kitchen', 'movement': 'D2', 'state': 'Oriented Towards Door', 'description': 'The robot is in the living room & kitchen. Target is bathroom. Left frame visible: No (occluded by foreground wall), Right frame visible: Yes. Moving right to clear left-side occlusion. Rule: CASE A (Occlusion - Lateral Move).', 'door_position': 'center'}
+{'room': 'living room & kitchen', 'movement': 'A1', 'state': 'Oriented Towards Door', 'description': 'Target is bathroom. Left frame visible: Yes, Right frame visible: Yes. Doorway centered with no foreground occlusion. Moving forward per Final Approach rule.', 'door_position': 'center'}
+{'room': 'living room & kitchen', 'movement': 'A1', 'state': 'Oriented Towards Door', 'description': 'Centered open doorway to bathroom visible with both frames (left: yes, right: yes). No occlusion detected. Moving forward per Final Approach rule. Ignoring closed white door on right.', 'door_position': 'center'}
+{'room': 'living room & kitchen', 'movement': 'B1', 'state': 'Oriented Towards Door', 'description': 'Target is bathroom. Left frame visible: Yes, Right frame visible: Yes. Doorway positioned left of center with clear passage visible. Rotating left (B1) to center target door per alignment rule.', 'door_position': 'left'}
+{'room': 'living room & kitchen', 'movement': 'D2', 'state': 'Oriented Towards Door', 'description': 'Left frame of target bathroom door is occluded by foreground wall (closer than door interior). Correcting laterally right to reveal full doorway. Target is bathroom. Ignoring potential bedroom door on left. Left frame visible: No, Right frame visible: Yes.', 'door_position': 'center'}
+{'room': 'living room & kitchen', 'movement': 'A1', 'state': 'Oriented Towards Door', 'description': 'Target is bathroom. Doorway centered with both left and right frames visible at same height. No occlusion detected. Final approach per priority 4. Left frame visible: Yes, Right frame visible: Yes.', 'door_position': 'center'}
+{'room': 'living room & kitchen', 'movement': 'A1', 'state': 'Oriented Towards Door', 'description': 'Target is bathroom. Both left and right door frames visible, no occlusion. Door is centered and approachable. Final approach rule (4) applies: moving forward to close distance.', 'door_position': 'center'}
+{'room': 'living room & kitchen', 'movement': 'A1', 'state': 'Go Through Door', 'description': 'The robot is facing the bathroom door. Left frame visible: Yes, Right frame visible: Yes. Top of the frame not visible. No occlusion. Target is bathroom. Rule 4: Final Approach - moving forward to cross.', 'door_position': 'center'}
+{'room': 'living room & kitchen', 'movement': 'A1', 'state': 'Position in the center of room', 'description': 'Hallway with checkered floor and centered open doorway leading to another room; door is fully visible and unobstructed (Rule: A1 allowed when door is clearly open and centered)', 'door_position': 'center'}
+{'room': 'living room & kitchen', 'movement': 'A3', 'state': 'Recognize Room', 'description': 'Hallway with checkered floor and gray walls; moving forward to center of room per Position in the center of room state policy', 'door_position': 'right'}
+{'room': 'bathroom', 'movement': 'B1', 'state': 'Stay on Room', 'description': 'Bathroom with gray tiled walls, checkered black-and-white floor, and towel rack visible; rule: visual cues (towel, tile pattern) confirm bathroom identification', 'door_position': 'not_visible'}
+{'room': 'bathroom', 'movement': 'E', 'state': 'Final', 'description': 'Bathroom with gray walls, tiled wall section, and hanging towel visible. Rule: Stay on Room state requires stopping movement to confirm correct room positioning.', 'door_position': 'not_visible'}
+Goal reached! Ending simulation.
+Logs saved to experiments/qwen3_256B-mejoras7/spawn_-1_query_0_repeat_1.json
+Video saved to experiments/qwen3_256B-mejoras7/spawn_-1_query_0_repeat_1.mp4
+Video (back) saved to experiments/qwen3_256B-mejoras7/spawn_-1_query_0_repeat_1_back.mp4
+Experiment: qwen3_256B-mejoras7 | Spawn: -1 | Query: 1 | Repeat: 1
+I0000 00:00:1771670468.263369   10666 fork_posix.cc:71] Other threads are currently calling into gRPC, skipping fork() handlers
+[UnityMemory] Configuration Parameters - Can be set up in boot.config
+    "memorysetup-bucket-allocator-granularity=16"
+    "memorysetup-bucket-allocator-bucket-count=8"
+    "memorysetup-bucket-allocator-block-size=4194304"
+    "memorysetup-bucket-allocator-block-count=1"
+    "memorysetup-main-allocator-block-size=16777216"
+    "memorysetup-thread-allocator-block-size=16777216"
+    "memorysetup-gfx-main-allocator-block-size=16777216"
+    "memorysetup-gfx-thread-allocator-block-size=16777216"
+    "memorysetup-cache-allocator-block-size=4194304"
+    "memorysetup-typetree-allocator-block-size=2097152"
+    "memorysetup-profiler-bucket-allocator-granularity=16"
+    "memorysetup-profiler-bucket-allocator-bucket-count=8"
+    "memorysetup-profiler-bucket-allocator-block-size=4194304"
+    "memorysetup-profiler-bucket-allocator-block-count=1"
+    "memorysetup-profiler-allocator-block-size=16777216"
+    "memorysetup-profiler-editor-allocator-block-size=1048576"
+    "memorysetup-temp-allocator-size-main=4194304"
+    "memorysetup-job-temp-allocator-block-size=2097152"
+    "memorysetup-job-temp-allocator-block-size-background=1048576"
+    "memorysetup-job-temp-allocator-reduction-small-platforms=262144"
+    "memorysetup-allocator-temp-initial-block-size-main=262144"
+    "memorysetup-allocator-temp-initial-block-size-worker=262144"
+    "memorysetup-temp-allocator-size-background-worker=32768"
+    "memorysetup-temp-allocator-size-job-worker=262144"
+    "memorysetup-temp-allocator-size-preload-manager=262144"
+    "memorysetup-temp-allocator-size-nav-mesh-worker=65536"
+    "memorysetup-temp-allocator-size-audio-worker=65536"
+    "memorysetup-temp-allocator-size-cloud-worker=32768"
+    "memorysetup-temp-allocator-size-gfx=262144"
+{'room': 'living room & kitchen', 'movement': 'B1', 'state': 'Search open Door', 'description': "Living room with brown leather sofa, window with white curtains, wooden ceiling, and closed door on left. Rule: Identified room via furniture layout matching 'living room & kitchen' in topology.", 'door_position': 'left'}
+{'room': 'living room & kitchen', 'movement': 'B1', 'state': 'Search open Door', 'description': 'Living room with closed double doors, window with curtains, and leather sofa. No open door visible. Continuing left rotation to complete 360° scan (Rule 3).', 'door_position': 'not_visible'}
+{'room': 'living room & kitchen', 'movement': 'B2', 'state': 'Search open Door', 'description': 'No open door visible; continuing left rotation (B2) to complete 360° scan per Third Priority rule. Closed double doors observed but not valid passage.', 'door_position': 'not_visible'}
+{'room': 'living room & kitchen', 'movement': 'B2', 'state': 'Search open Door', 'description': 'No open door visible in kitchen/dining area with wooden ceiling and tiled backsplash. Continuing left rotation (B2) per third priority rule for 360° scan completion.', 'door_position': 'not_visible'}
+{'room': 'living room & kitchen', 'movement': 'B2', 'state': 'Search open Door', 'description': 'Kitchen area with white cabinets and window visible. No open door detected; continuing left rotation to complete 360° scan (rule 3).', 'door_position': 'not_visible'}
+{'room': 'living room & kitchen', 'movement': 'B1', 'state': 'Search open Door', 'description': 'Two open doorways visible; left doorway leads to room with chair/window (potential bedroom), right doorway shows checkered floor. Door on left requires centering. Rule 1: Rotate to center visible door not yet aligned.', 'door_position': 'left'}
+{'room': 'living room & kitchen', 'movement': 'E', 'state': 'Oriented Towards Door', 'description': 'Open door centered in frame leading to room with chair and window; topology confirms direct connection to bedroom (Rule 2️⃣)', 'door_position': 'center'}
+{'room': 'living room & kitchen', 'movement': 'A1', 'state': 'Oriented Towards Door', 'description': 'Target is bedroom. Central doorway shows both left and right frames visible at same height with no foreground occlusion. Doorway is centered and approachable. Moving forward per Final Approach rule (Priority 4).', 'door_position': 'center'}
+{'room': 'living room & kitchen', 'movement': 'A1', 'state': 'Oriented Towards Door', 'description': 'Target is bedroom. Ignoring bathroom door (checkered floor visible right). Both left frame (gray wall) and right frame (white door) visible at same height. Doorway centered with clear passage. Moving forward per Final Approach rule.', 'door_position': 'center'}
+{'room': 'living room & kitchen', 'movement': 'E', 'state': 'Go Through Door', 'description': 'Target door to bedroom is centered with both left and right frames visible. No occlusion detected. Transitioning to door crossing state per Fourth Priority rule.', 'door_position': 'center'}
+{'room': 'living room & kitchen', 'movement': 'A1', 'state': 'Position in the center of room', 'description': 'Clearly open door centered in frame leading to bedroom with bed, chair, and window visible. Rule: A1 valid as door is fully visible, unobstructed, and dominant in center.', 'door_position': 'center'}
+{'room': 'living room & kitchen', 'movement': 'A3', 'state': 'Recognize Room', 'description': 'Bedroom visible through doorway on right; moving forward to center in current room per Position in center of room state policy', 'door_position': 'right'}
+{'room': 'bedroom', 'movement': 'E', 'state': 'Stay on Room', 'description': "Scene shows bed, nightstand, chair, and window with curtains; typical bedroom furnishings confirm room identity. Rule: Transition to Stay on Room when current room matches user query 'Go to the bedroom'.", 'door_position': 'not_visible'}
+{'room': 'bedroom', 'movement': 'E', 'state': 'Final', 'description': 'Bedroom with bed, chair, nightstand, and window with curtains visible. Rule: In Stay on Room state, robot remains stationary to confirm correct room positioning.', 'door_position': 'not_visible'}
+Goal reached! Ending simulation.
+Logs saved to experiments/qwen3_256B-mejoras7/spawn_-1_query_1_repeat_1.json
+Video saved to experiments/qwen3_256B-mejoras7/spawn_-1_query_1_repeat_1.mp4
+Video (back) saved to experiments/qwen3_256B-mejoras7/spawn_-1_query_1_repeat_1_back.mp4
+Experiment: qwen3_256B-mejoras7 | Spawn: -1 | Query: 2 | Repeat: 1
+I0000 00:00:1771670848.414163   10666 fork_posix.cc:71] Other threads are currently calling into gRPC, skipping fork() handlers
+[UnityMemory] Configuration Parameters - Can be set up in boot.config
+    "memorysetup-bucket-allocator-granularity=16"
+    "memorysetup-bucket-allocator-bucket-count=8"
+    "memorysetup-bucket-allocator-block-size=4194304"
+    "memorysetup-bucket-allocator-block-count=1"
+    "memorysetup-main-allocator-block-size=16777216"
+    "memorysetup-thread-allocator-block-size=16777216"
+    "memorysetup-gfx-main-allocator-block-size=16777216"
+    "memorysetup-gfx-thread-allocator-block-size=16777216"
+    "memorysetup-cache-allocator-block-size=4194304"
+    "memorysetup-typetree-allocator-block-size=2097152"
+    "memorysetup-profiler-bucket-allocator-granularity=16"
+    "memorysetup-profiler-bucket-allocator-bucket-count=8"
+    "memorysetup-profiler-bucket-allocator-block-size=4194304"
+    "memorysetup-profiler-bucket-allocator-block-count=1"
+    "memorysetup-profiler-allocator-block-size=16777216"
+    "memorysetup-profiler-editor-allocator-block-size=1048576"
+    "memorysetup-temp-allocator-size-main=4194304"
+    "memorysetup-job-temp-allocator-block-size=2097152"
+    "memorysetup-job-temp-allocator-block-size-background=1048576"
+    "memorysetup-job-temp-allocator-reduction-small-platforms=262144"
+    "memorysetup-allocator-temp-initial-block-size-main=262144"
+    "memorysetup-allocator-temp-initial-block-size-worker=262144"
+    "memorysetup-temp-allocator-size-background-worker=32768"
+    "memorysetup-temp-allocator-size-job-worker=262144"
+    "memorysetup-temp-allocator-size-preload-manager=262144"
+    "memorysetup-temp-allocator-size-nav-mesh-worker=65536"
+    "memorysetup-temp-allocator-size-audio-worker=65536"
+    "memorysetup-temp-allocator-size-cloud-worker=32768"
+    "memorysetup-temp-allocator-size-gfx=262144"
+{'room': 'living room & kitchen', 'movement': 'E', 'state': 'Stay on Room', 'description': "Living room with brown leather sofa, large window with white curtains, wooden ceiling, and closed door on left. Rule: Identified as 'living room & kitchen' due to sofa and layout matching topology.", 'door_position': 'left'}
+{'room': 'living room & kitchen', 'movement': 'E', 'state': 'Final', 'description': 'Living room/kitchen area with brown leather sofa, large window with curtains, and wooden door visible. Policy rule: Remain stationary in correct room with stop command (E) as goal is achieved.', 'door_position': 'left'}
+Goal reached! Ending simulation.
+Logs saved to experiments/qwen3_256B-mejoras7/spawn_-1_query_2_repeat_1.json
+Video saved to experiments/qwen3_256B-mejoras7/spawn_-1_query_2_repeat_1.mp4
+Video (back) saved to experiments/qwen3_256B-mejoras7/spawn_-1_query_2_repeat_1_back.mp4
+Experiment: qwen3_256B-mejoras7 | Spawn: -1 | Query: 3 | Repeat: 1
+I0000 00:00:1771670897.390858   10666 fork_posix.cc:71] Other threads are currently calling into gRPC, skipping fork() handlers
+[UnityMemory] Configuration Parameters - Can be set up in boot.config
+    "memorysetup-bucket-allocator-granularity=16"
+    "memorysetup-bucket-allocator-bucket-count=8"
+    "memorysetup-bucket-allocator-block-size=4194304"
+    "memorysetup-bucket-allocator-block-count=1"
+    "memorysetup-main-allocator-block-size=16777216"
+    "memorysetup-thread-allocator-block-size=16777216"
+    "memorysetup-gfx-main-allocator-block-size=16777216"
+    "memorysetup-gfx-thread-allocator-block-size=16777216"
+    "memorysetup-cache-allocator-block-size=4194304"
+    "memorysetup-typetree-allocator-block-size=2097152"
+    "memorysetup-profiler-bucket-allocator-granularity=16"
+    "memorysetup-profiler-bucket-allocator-bucket-count=8"
+    "memorysetup-profiler-bucket-allocator-block-size=4194304"
+    "memorysetup-profiler-bucket-allocator-block-count=1"
+    "memorysetup-profiler-allocator-block-size=16777216"
+    "memorysetup-profiler-editor-allocator-block-size=1048576"
+    "memorysetup-temp-allocator-size-main=4194304"
+    "memorysetup-job-temp-allocator-block-size=2097152"
+    "memorysetup-job-temp-allocator-block-size-background=1048576"
+    "memorysetup-job-temp-allocator-reduction-small-platforms=262144"
+    "memorysetup-allocator-temp-initial-block-size-main=262144"
+    "memorysetup-allocator-temp-initial-block-size-worker=262144"
+    "memorysetup-temp-allocator-size-background-worker=32768"
+    "memorysetup-temp-allocator-size-job-worker=262144"
+    "memorysetup-temp-allocator-size-preload-manager=262144"
+    "memorysetup-temp-allocator-size-nav-mesh-worker=65536"
+    "memorysetup-temp-allocator-size-audio-worker=65536"
+    "memorysetup-temp-allocator-size-cloud-worker=32768"
+    "memorysetup-temp-allocator-size-gfx=262144"
+{'room': 'living room & kitchen', 'movement': 'C2', 'state': 'Search Object', 'description': "Living room with brown leather sofa, window with curtains, wooden ceiling, and door on left. Room identified as 'living room & kitchen' based on furniture layout (sofa, open space). Rule: Recognize Room state requires room identification using visual cues.", 'door_position': 'left'}
+{'room': 'living room & kitchen', 'movement': 'C1', 'state': 'Search Object', 'description': 'TV visible on the right side of the frame; applying CASE C (Far Right) from FIRST PRIORITY to rotate right and center the object', 'door_position': 'not_visible'}
+{'room': 'living room & kitchen', 'movement': 'A1', 'state': 'Reach Object', 'description': 'TV visible and centered on stand against gray wall; Rule 1A (object roughly centered, move forward)', 'door_position': 'not_visible'}
+{'room': 'living room & kitchen', 'movement': 'C1', 'state': 'Reach Object', 'description': 'TV visible on right side of frame; applying close-range precision rule (Third Priority) to rotate right for centering', 'door_position': 'not_visible'}
+{'room': 'living room & kitchen', 'movement': 'E', 'state': 'Describe Object', 'description': 'TV visible on wooden stand against gray wall, centered and close. Transitioning to Describe Object as per rule 3.', 'door_position': 'not_visible'}
+{'room': 'living room & kitchen', 'movement': 'E', 'state': 'Final', 'description': 'A large flat-screen TV is centered in the frame, resting on a wooden table against a gray wall. A window with white curtains is visible on the left side. The object is fully visible and unobstructed (Rule: Describe Object state requires stopping to assess visible object characteristics).', 'door_position': 'not_visible'}
+Goal reached! Ending simulation.
+Logs saved to experiments/qwen3_256B-mejoras7/spawn_-1_query_3_repeat_1.json
+Video saved to experiments/qwen3_256B-mejoras7/spawn_-1_query_3_repeat_1.mp4
+Video (back) saved to experiments/qwen3_256B-mejoras7/spawn_-1_query_3_repeat_1_back.mp4
+Experiment: qwen3_256B-mejoras7 | Spawn: -1 | Query: 4 | Repeat: 1
+I0000 00:00:1771671024.876291   10666 fork_posix.cc:71] Other threads are currently calling into gRPC, skipping fork() handlers
+[UnityMemory] Configuration Parameters - Can be set up in boot.config
+    "memorysetup-bucket-allocator-granularity=16"
+    "memorysetup-bucket-allocator-bucket-count=8"
+    "memorysetup-bucket-allocator-block-size=4194304"
+    "memorysetup-bucket-allocator-block-count=1"
+    "memorysetup-main-allocator-block-size=16777216"
+    "memorysetup-thread-allocator-block-size=16777216"
+    "memorysetup-gfx-main-allocator-block-size=16777216"
+    "memorysetup-gfx-thread-allocator-block-size=16777216"
+    "memorysetup-cache-allocator-block-size=4194304"
+    "memorysetup-typetree-allocator-block-size=2097152"
+    "memorysetup-profiler-bucket-allocator-granularity=16"
+    "memorysetup-profiler-bucket-allocator-bucket-count=8"
+    "memorysetup-profiler-bucket-allocator-block-size=4194304"
+    "memorysetup-profiler-bucket-allocator-block-count=1"
+    "memorysetup-profiler-allocator-block-size=16777216"
+    "memorysetup-profiler-editor-allocator-block-size=1048576"
+    "memorysetup-temp-allocator-size-main=4194304"
+    "memorysetup-job-temp-allocator-block-size=2097152"
+    "memorysetup-job-temp-allocator-block-size-background=1048576"
+    "memorysetup-job-temp-allocator-reduction-small-platforms=262144"
+    "memorysetup-allocator-temp-initial-block-size-main=262144"
+    "memorysetup-allocator-temp-initial-block-size-worker=262144"
+    "memorysetup-temp-allocator-size-background-worker=32768"
+    "memorysetup-temp-allocator-size-job-worker=262144"
+    "memorysetup-temp-allocator-size-preload-manager=262144"
+    "memorysetup-temp-allocator-size-nav-mesh-worker=65536"
+    "memorysetup-temp-allocator-size-audio-worker=65536"
+    "memorysetup-temp-allocator-size-cloud-worker=32768"
+    "memorysetup-temp-allocator-size-gfx=262144"
+{'room': 'living room & kitchen', 'movement': 'B3', 'state': 'Search Object', 'description': 'Living room with brown leather sofa, window with curtains, wooden ceiling, and visible door on left. Rule: Identified combined living room/kitchen space based on furniture layout and topology context.', 'door_position': 'left'}
+{'room': 'living room & kitchen', 'movement': 'B2', 'state': 'Search Object', 'description': 'Kitchen area with cabinets, dining table, and window; no refrigerator visible. Continuing left rotation (B2) per exploration rule after previous B3 movement.', 'door_position': 'not_visible'}
+{'room': 'living room & kitchen', 'movement': 'A1', 'state': 'Reach Object', 'description': 'White refrigerator visible and centered in the frame; moving forward per Rule 1A (object roughly centered with no obstacles)', 'door_position': 'left'}
+{'room': 'living room & kitchen', 'movement': 'C1', 'state': 'Reach Object', 'description': 'Room with wooden flooring/ceiling, white double-door cabinet, kitchen counter with sink/tiles on right, and open doorway on left. Refrigerator not visible; rotating right to search after one step of object disappearance (Rule: object missing for <2 steps, continue searching in Reach Object state)', 'door_position': 'left'}
+{'room': 'living room & kitchen', 'movement': 'B1', 'state': 'Reach Object', 'description': 'Kitchen area with white cabinets, dishwasher, and double-door refrigerator visible on left edge of frame. Applying Rule 2 (Keep in Frame) for left-edge object visibility', 'door_position': 'left'}
+{'room': 'living room & kitchen', 'movement': 'E', 'state': 'Search Object', 'description': 'Refrigerator not visible in current frame; object lost for 2+ consecutive steps after previous rotations (B1, C1), triggering transition to search mode (Rule 4)', 'door_position': 'left'}
+{'room': 'living room & kitchen', 'movement': 'B2', 'state': 'Search Object', 'description': 'Room with wooden ceiling, gray walls, large white cabinet in center, kitchen counter on right, and doorway to checkered-floor room on left. Refrigerator not visible. Exploration: continuing left rotation (B2) per policy for no object visible and last rotation direction consistency.', 'door_position': 'left'}
+{'room': 'living room & kitchen', 'movement': 'B2', 'state': 'Search Object', 'description': 'Scene shows doorways to bedroom (left) and bathroom (right) with no refrigerator visible. Continuing left rotation (B2) per exploration rule for consistent scanning direction after previous B2 movement.', 'door_position': 'left'}
+{'room': 'living room & kitchen', 'movement': 'B2', 'state': 'Search Object', 'description': 'Brick fireplace and gray wall visible; no refrigerator in frame. Continuing left rotation (B2) per exploration rule for consistent scanning direction after previous B2 movement.', 'door_position': 'not_visible'}
+{'room': 'living room & kitchen', 'movement': 'B2', 'state': 'Search Object', 'description': 'Gray wall with TV on wooden stand and brick wall section visible. No refrigerator detected. Continuing left rotation scan per consistency rule (previous movement B2).', 'door_position': 'not_visible'}
+{'room': 'living room & kitchen', 'movement': 'B2', 'state': 'Search Object', 'description': 'Living room scene with couch, TV, and windows visible. No refrigerator detected. Continuing left rotation scan (B2) per exploration policy for consistent direction after previous B2 movement.', 'door_position': 'not_visible'}
+{'room': 'living room & kitchen', 'movement': 'B2', 'state': 'Search Object', 'description': 'Living room with couch, window, and closed door visible. No refrigerator in frame. Continuing left rotation (B2) per exploration rule for consistent scanning direction after previous B2 movement.', 'door_position': 'left'}
+{'room': 'living room & kitchen', 'movement': 'B1', 'state': 'Search Object', 'description': 'Refrigerator visible on left side of frame; applying first priority rule CASE B (object far left) to rotate left for centering', 'door_position': 'right'}
+{'room': 'living room & kitchen', 'movement': 'A1', 'state': 'Search Object', 'description': 'Kitchen area with dining table, chairs, and visible refrigerator on the right side. Previous movement B1 caused object to shift right; A1 selected to avoid oscillation per critical rule.', 'door_position': 'not_visible'}
+{'room': 'living room & kitchen', 'movement': 'C1', 'state': 'Reach Object', 'description': 'Kitchen area with refrigerator visible on the right side of the frame; applying policy 1️⃣ CASE C (object far right) to rotate right and center the refrigerator', 'door_position': 'not_visible'}
+{'room': 'living room & kitchen', 'movement': 'A1', 'state': 'Reach Object', 'description': 'Kitchen area with white refrigerator visible in background, centered in frame at distance >1m. First Priority: move forward to approach object.', 'door_position': 'right'}
+{'room': 'living room & kitchen', 'movement': 'A1', 'state': 'Reach Object', 'description': 'Kitchen scene with white refrigerator, stove, and wooden ceiling visible. Refrigerator is visible in central-left frame but still distant (>1m). Applying FIRST PRIORITY: moving forward to close distance while object remains within central 60% of view.', 'door_position': 'right'}
+{'room': 'living room & kitchen', 'movement': 'A1', 'state': 'Reach Object', 'description': 'Kitchen scene with white refrigerator visible in center frame; applying FAR APPROACH rule 1️⃣ (object visible in central 60%, distance >1m)', 'door_position': 'right'}
+{'room': 'living room & kitchen', 'movement': 'A1', 'state': 'Reach Object', 'description': 'Refrigerator visible in center of frame, kitchen appliances present. Applying First Priority: Far Approach rule as object is visible within central 60% and not yet close (distance > 1m).', 'door_position': 'right'}
+{'room': 'living room & kitchen', 'movement': 'A1', 'state': 'Reach Object', 'description': 'Kitchen scene with white refrigerator and stove visible; refrigerator centered in frame, moving forward per First Priority rule (distance >1m, object in central 60%)', 'door_position': 'not_visible'}
+{'room': 'living room & kitchen', 'movement': 'A1', 'state': 'Reach Object', 'description': 'Kitchen scene with white refrigerator and stove visible. Refrigerator is centered and >1m away, moving forward per Rule 1 (Far Approach)', 'door_position': 'not_visible'}
+{'room': 'living room & kitchen', 'movement': 'E', 'state': 'Describe Object', 'description': 'Refrigerator is large and centered in frame, indicating close proximity (<1m). Transitioning to Describe Object per output state rules.', 'door_position': 'not_visible'}
+{'room': 'living room & kitchen', 'movement': 'E', 'state': 'Final', 'description': 'White refrigerator visible in center of frame, large size, positioned next to stove with gray walls and wooden ceiling. Rule: Stop movement and describe object in current state.', 'door_position': 'not_visible'}
+Goal reached! Ending simulation.
+Logs saved to experiments/qwen3_256B-mejoras7/spawn_-1_query_4_repeat_1.json
+Video saved to experiments/qwen3_256B-mejoras7/spawn_-1_query_4_repeat_1.mp4
+Video (back) saved to experiments/qwen3_256B-mejoras7/spawn_-1_query_4_repeat_1_back.mp4
+Experiment: qwen3_256B-mejoras7 | Spawn: -1 | Query: 5 | Repeat: 1
+I0000 00:00:1771672726.440261   10666 fork_posix.cc:71] Other threads are currently calling into gRPC, skipping fork() handlers
+[UnityMemory] Configuration Parameters - Can be set up in boot.config
+    "memorysetup-bucket-allocator-granularity=16"
+    "memorysetup-bucket-allocator-bucket-count=8"
+    "memorysetup-bucket-allocator-block-size=4194304"
+    "memorysetup-bucket-allocator-block-count=1"
+    "memorysetup-main-allocator-block-size=16777216"
+    "memorysetup-thread-allocator-block-size=16777216"
+    "memorysetup-gfx-main-allocator-block-size=16777216"
+    "memorysetup-gfx-thread-allocator-block-size=16777216"
+    "memorysetup-cache-allocator-block-size=4194304"
+    "memorysetup-typetree-allocator-block-size=2097152"
+    "memorysetup-profiler-bucket-allocator-granularity=16"
+    "memorysetup-profiler-bucket-allocator-bucket-count=8"
+    "memorysetup-profiler-bucket-allocator-block-size=4194304"
+    "memorysetup-profiler-bucket-allocator-block-count=1"
+    "memorysetup-profiler-allocator-block-size=16777216"
+    "memorysetup-profiler-editor-allocator-block-size=1048576"
+    "memorysetup-temp-allocator-size-main=4194304"
+    "memorysetup-job-temp-allocator-block-size=2097152"
+    "memorysetup-job-temp-allocator-block-size-background=1048576"
+    "memorysetup-job-temp-allocator-reduction-small-platforms=262144"
+    "memorysetup-allocator-temp-initial-block-size-main=262144"
+    "memorysetup-allocator-temp-initial-block-size-worker=262144"
+    "memorysetup-temp-allocator-size-background-worker=32768"
+    "memorysetup-temp-allocator-size-job-worker=262144"
+    "memorysetup-temp-allocator-size-preload-manager=262144"
+    "memorysetup-temp-allocator-size-nav-mesh-worker=65536"
+    "memorysetup-temp-allocator-size-audio-worker=65536"
+    "memorysetup-temp-allocator-size-cloud-worker=32768"
+    "memorysetup-temp-allocator-size-gfx=262144"
+{'room': 'living room & kitchen', 'movement': 'B1', 'state': 'Search Object', 'description': "Living room with brown leather sofa, window with curtains, wooden ceiling, and closed door on left. Rule: Identified room via furniture layout matching 'living room & kitchen' topology node.", 'door_position': 'left'}
+{'room': 'living room & kitchen', 'movement': 'B2', 'state': 'Search Object', 'description': 'Living room with couch, window, and closed door visible. No faucet detected. Continuing left rotation (B2) per exploration rule for consistent scanning direction after previous B1.', 'door_position': 'left'}
+{'room': 'living room & kitchen', 'movement': 'B2', 'state': 'Search Object', 'description': 'Kitchen scene with dining table, chairs, refrigerator, and tiled backsplash. No faucet visible. Continuing left rotation (B2) per exploration rule for consistent scanning direction after previous B2 movement.', 'door_position': 'not_visible'}
+{'room': 'living room & kitchen', 'movement': 'A1', 'state': 'Reach Object', 'description': 'Kitchen counter with sink and faucet visible in the center of the frame; faucet is centered (±15% of image center) with no obstacles ahead, triggering forward movement per First Priority Case A', 'door_position': 'left'}
+{'room': 'living room & kitchen', 'movement': 'A1', 'state': 'Reach Object', 'description': 'Kitchen area visible with sink and faucet in center-right of frame; applying FAR APPROACH rule (1️⃣) as object is visible and more than 1m away', 'door_position': 'left'}
+{'room': 'living room & kitchen', 'movement': 'A1', 'state': 'Reach Object', 'description': 'Kitchen area with white cabinets, sink, and patterned tile backsplash visible. Faucet is centered in the frame at medium distance. Applying FIRST PRIORITY: FAR APPROACH (distance >1m, object visible in central 60%).', 'door_position': 'left'}
+{'room': 'living room & kitchen', 'movement': 'A1', 'state': 'Reach Object', 'description': 'Kitchen area with white cabinets, patterned tile backsplash, and visible sink faucet in center of frame. Applying First Priority: Far Approach rule as faucet is visible in central frame but not yet close.', 'door_position': 'not_visible'}
+{'room': 'living room & kitchen', 'movement': 'A1', 'state': 'Reach Object', 'description': 'Kitchen area with white cabinets, sink, and faucet visible in center of frame; applying Rule 1 (Far Approach) as faucet is visible in central frame and appears >1m away', 'door_position': 'not_visible'}
+{'room': 'living room & kitchen', 'movement': 'E', 'state': 'Describe Object', 'description': 'Kitchen sink with centered faucet visible at close range (<1m), indicating readiness to describe. Rule 3: Object is centered and close, transition to Describe Object.', 'door_position': 'not_visible'}
+{'room': 'living room & kitchen', 'movement': 'E', 'state': 'Final', 'description': 'Faucet visible at center of image, mounted on kitchen sink with blue-tiled backsplash. Object is fully in frame and unobstructed. Rule: Stop movement and describe object in Describe Object state.', 'door_position': 'not_visible'}
+Goal reached! Ending simulation.
+Logs saved to experiments/qwen3_256B-mejoras7/spawn_-1_query_5_repeat_1.json
+Video saved to experiments/qwen3_256B-mejoras7/spawn_-1_query_5_repeat_1.mp4
+Video (back) saved to experiments/qwen3_256B-mejoras7/spawn_-1_query_5_repeat_1_back.mp4
+Experiment: qwen3_256B-mejoras7 | Spawn: -1 | Query: 6 | Repeat: 1
+I0000 00:00:1771672930.545546   10666 fork_posix.cc:71] Other threads are currently calling into gRPC, skipping fork() handlers
+[UnityMemory] Configuration Parameters - Can be set up in boot.config
+    "memorysetup-bucket-allocator-granularity=16"
+    "memorysetup-bucket-allocator-bucket-count=8"
+    "memorysetup-bucket-allocator-block-size=4194304"
+    "memorysetup-bucket-allocator-block-count=1"
+    "memorysetup-main-allocator-block-size=16777216"
+    "memorysetup-thread-allocator-block-size=16777216"
+    "memorysetup-gfx-main-allocator-block-size=16777216"
+    "memorysetup-gfx-thread-allocator-block-size=16777216"
+    "memorysetup-cache-allocator-block-size=4194304"
+    "memorysetup-typetree-allocator-block-size=2097152"
+    "memorysetup-profiler-bucket-allocator-granularity=16"
+    "memorysetup-profiler-bucket-allocator-bucket-count=8"
+    "memorysetup-profiler-bucket-allocator-block-size=4194304"
+    "memorysetup-profiler-bucket-allocator-block-count=1"
+    "memorysetup-profiler-allocator-block-size=16777216"
+    "memorysetup-profiler-editor-allocator-block-size=1048576"
+    "memorysetup-temp-allocator-size-main=4194304"
+    "memorysetup-job-temp-allocator-block-size=2097152"
+    "memorysetup-job-temp-allocator-block-size-background=1048576"
+    "memorysetup-job-temp-allocator-reduction-small-platforms=262144"
+    "memorysetup-allocator-temp-initial-block-size-main=262144"
+    "memorysetup-allocator-temp-initial-block-size-worker=262144"
+    "memorysetup-temp-allocator-size-background-worker=32768"
+    "memorysetup-temp-allocator-size-job-worker=262144"
+    "memorysetup-temp-allocator-size-preload-manager=262144"
+    "memorysetup-temp-allocator-size-nav-mesh-worker=65536"
+    "memorysetup-temp-allocator-size-audio-worker=65536"
+    "memorysetup-temp-allocator-size-cloud-worker=32768"
+    "memorysetup-temp-allocator-size-gfx=262144"
+{'room': 'living room & kitchen', 'movement': 'B2', 'state': 'Search open Door', 'description': 'Living room with brown leather sofa, window with white curtains, wooden ceiling, and closed door on left. Room identified as living room & kitchen based on furniture layout (rule: analyze visual cues for room identification).', 'door_position': 'left'}
+{'room': 'living room & kitchen', 'movement': 'B2', 'state': 'Search open Door', 'description': 'Kitchen area with refrigerator, dining table, and closed wooden door visible on right. No open door detected. Continuing left rotation to complete 360° scan per rule 3 (previous rotation was B2).', 'door_position': 'not_visible'}
+{'room': 'living room & kitchen', 'movement': 'B2', 'state': 'Search open Door', 'description': 'No visible open door; kitchen area with table, chairs, and tiled backsplash. Continuing 45° left rotation to complete 360° scan (Rule 3️⃣).', 'door_position': 'not_visible'}
+{'room': 'living room & kitchen', 'movement': 'E', 'state': 'Oriented Towards Door', 'description': 'Open doorway visible on left showing checkered floor (bathroom). Room beyond is indirectly connected to goal room (bedroom) via living room & kitchen. Rule 2: second priority applies as path exists.', 'door_position': 'left'}
+{'room': 'living room & kitchen', 'movement': 'C1', 'state': 'Oriented Towards Door', 'description': 'Target is bedroom. Ignoring bathroom door on left (checkered floor visible). Target door not visible; rotating right to search for bedroom entrance. Rule: Target door not centered/visible, initiating rotation to locate correct doorway.', 'door_position': 'not_visible'}
+{'room': 'living room & kitchen', 'movement': 'B1', 'state': 'Oriented Towards Door', 'description': 'Target is bedroom. Ignoring closed closet door. Door is out of frame; rotating left to reacquire after previous right rotation. Left frame visible: No, Right frame visible: No. Correcting with B1.', 'door_position': 'not_visible'}
+{'room': 'living room & kitchen', 'movement': 'A1', 'state': 'Oriented Towards Door', 'description': 'Target is bedroom. Ignoring bathroom door on left. Last two movements (C1, B1) indicate oscillation; moving forward per anti-oscillation rule. Left frame visible: No (bathroom doorway), Right frame visible: Yes (white doors). Not rotating to avoid loop.', 'door_position': 'center'}
+{'room': 'living room & kitchen', 'movement': 'B1', 'state': 'Oriented Towards Door', 'description': 'Target is bedroom. Ignoring the closed closet door in the center. The open doorway to the target room is on the left. Left frame visible: Yes, Right frame visible: Yes. Correcting rotation with B1 to center the doorway. Rule: Priority 3 - Alignment & Centering.', 'door_position': 'left'}
+{'room': 'living room & kitchen', 'movement': 'B1', 'state': 'Oriented Towards Door', 'description': 'Open doorway on left leading to checkered-floor room. White cabinet on right (not a door). Target is bedroom. Ignoring cabinet. Left frame visible: Yes, Right frame visible: Yes. Door is significantly off-center to left; rotating left to center (rule 3).', 'door_position': 'left'}
+{'room': 'living room & kitchen', 'movement': 'D2', 'state': 'Oriented Towards Door', 'description': 'Target is bedroom. Ignoring bathroom door. Left frame visible: No (occluded by foreground wall), Right frame visible: Yes. Correcting laterally with D2. Rule: Occlusion - Lateral Move (CASE A).', 'door_position': 'left'}
+{'room': 'living room & kitchen', 'movement': 'D2', 'state': 'Oriented Towards Door', 'description': 'Target is bedroom. Left frame visible: Yes, Right frame visible: Yes. Foreground pillar on left is significantly closer than door, causing potential path occlusion. Moving right (D2) to clear obstruction. Rule: CASE A (Occlusion).', 'door_position': 'center'}
+{'room': 'living room & kitchen', 'movement': 'B1', 'state': 'Oriented Towards Door', 'description': 'Open doorway to checkered-floor room on left. Both left and right frames visible. Target is bedroom. Doorway off-center left; rotating left to center. Rule: Third Priority (Alignment).', 'door_position': 'left'}
+{'room': 'living room & kitchen', 'movement': 'B1', 'state': 'Oriented Towards Door', 'description': 'Target is bedroom. Ignoring bathroom door. Left frame of bedroom door is out of frame (bedroom interior touches left image edge with no foreground occlusion). Rotating left to bring left frame into view. Rule: Out of Frame (Left).', 'door_position': 'left'}
+{'room': 'living room & kitchen', 'movement': 'B1', 'state': 'Oriented Towards Door', 'description': 'Target is bedroom. Ignoring bathroom door. Left frame visible: Yes, Right frame visible: Yes, Top visible: Yes. Rotating left to center the door (alignment rule).', 'door_position': 'left'}
+{'room': 'living room & kitchen', 'movement': 'B1', 'state': 'Oriented Towards Door', 'description': 'Target is bedroom. Left frame visible: Yes, Right frame visible: Yes. Top of frame visible. Doorway is on the right, rotating left to center (B1) per alignment rule.', 'door_position': 'right'}
+{'room': 'living room & kitchen', 'movement': 'C1', 'state': 'Oriented Towards Door', 'description': 'Target is bedroom. Right frame of the doorway is out of frame (bedroom interior visible at right edge). Top of the frame not visible. Rotating right to bring right frame into view. (Rule: CASE B - Out of Frame)', 'door_position': 'right'}
+{'room': 'living room & kitchen', 'movement': 'A1', 'state': 'Oriented Towards Door', 'description': 'Target is bedroom. Both left and right frames visible. Top of frame visible. Last two movements (B1, C1) indicate oscillation; moving forward per anti-oscillation rule. Door position: right.', 'door_position': 'right'}
+{'room': 'living room & kitchen', 'movement': 'A1', 'state': 'Oriented Towards Door', 'description': 'Target is bedroom. Left frame visible: Yes, Right frame visible: Yes. Doorway centered with clear path. Moving forward to approach threshold (Rule 4: Final Approach).', 'door_position': 'center'}
+{'room': 'living room & kitchen', 'movement': 'D2', 'state': 'Oriented Towards Door', 'description': 'Left frame occluded by foreground wall; moving right to clear obstruction. Target is bedroom. Ignoring living room walls. Left frame visible: No, Right frame visible: Yes. Correcting laterally with D2 per CASE A occlusion rule.', 'door_position': 'center'}
+{'room': 'living room & kitchen', 'movement': 'A1', 'state': 'Oriented Towards Door', 'description': 'Target is bedroom. Ignoring bathroom door (not visible). Left frame visible: Yes, Right frame visible: Yes. No occlusion detected. Doorway is centered and fully visible; moving forward to approach. (Fourth Priority: Final Approach)', 'door_position': 'center'}
+{'room': 'living room & kitchen', 'movement': 'A1', 'state': 'Go Through Door', 'description': 'Target is bedroom. Both left and right door frames visible and centered. No occlusion detected. Moving forward to cross doorway (Fourth Priority: Final Approach).', 'door_position': 'center'}
+{'room': 'living room & kitchen', 'movement': 'A1', 'state': 'Position in the center of room', 'description': 'Bedroom visible with bed, windows, and rug; door no longer centered/opened, transitioning per rule requiring state change after crossing threshold', 'door_position': 'not_visible'}
+{'room': 'living room & kitchen', 'movement': 'A3', 'state': 'Recognize Room', 'description': 'Bedroom with bed, windows, and mirror visible on left; room field preserved per CASE B rule (state != Recognize Room)', 'door_position': 'not_visible'}
+{'room': 'bedroom', 'movement': 'B2', 'state': 'Search Object', 'description': 'Bedroom with bed, nightstands, lamps, and windows visible. No door in frame. Rule: Room identified as bedroom due to presence of bed and typical bedroom furniture.', 'door_position': 'not_visible'}
+{'room': 'bedroom', 'movement': 'A1', 'state': 'Reach Object', 'description': 'Mirror visible and centered in frame; moving forward per FIRST PRIORITY CASE A (object roughly centered with no obstacles)', 'door_position': 'not_visible'}
+{'room': 'bedroom', 'movement': 'E', 'state': 'Describe Object', 'description': 'Large mirror centered in frame, visually close (<1m). Rule 3 satisfied; transitioning to Describe Object', 'door_position': 'not_visible'}
+{'room': 'bedroom', 'movement': 'E', 'state': 'Final', 'description': 'A full-length mirror on a wooden stand is centered in the frame, positioned in front of a window with white curtains. The mirror reflects a bright light source and clouds. (Rule: Describe Object state requires stopping movement and detailing visible object characteristics)', 'door_position': 'not_visible'}
+Goal reached! Ending simulation.
+Logs saved to experiments/qwen3_256B-mejoras7/spawn_-1_query_6_repeat_1.json
+Video saved to experiments/qwen3_256B-mejoras7/spawn_-1_query_6_repeat_1.mp4
+Video (back) saved to experiments/qwen3_256B-mejoras7/spawn_-1_query_6_repeat_1_back.mp4
+Experiment: qwen3_256B-mejoras7 | Spawn: -1 | Query: 7 | Repeat: 1
+I0000 00:00:1771674647.050006   10666 fork_posix.cc:71] Other threads are currently calling into gRPC, skipping fork() handlers
+[UnityMemory] Configuration Parameters - Can be set up in boot.config
+    "memorysetup-bucket-allocator-granularity=16"
+    "memorysetup-bucket-allocator-bucket-count=8"
+    "memorysetup-bucket-allocator-block-size=4194304"
+    "memorysetup-bucket-allocator-block-count=1"
+    "memorysetup-main-allocator-block-size=16777216"
+    "memorysetup-thread-allocator-block-size=16777216"
+    "memorysetup-gfx-main-allocator-block-size=16777216"
+    "memorysetup-gfx-thread-allocator-block-size=16777216"
+    "memorysetup-cache-allocator-block-size=4194304"
+    "memorysetup-typetree-allocator-block-size=2097152"
+    "memorysetup-profiler-bucket-allocator-granularity=16"
+    "memorysetup-profiler-bucket-allocator-bucket-count=8"
+    "memorysetup-profiler-bucket-allocator-block-size=4194304"
+    "memorysetup-profiler-bucket-allocator-block-count=1"
+    "memorysetup-profiler-allocator-block-size=16777216"
+    "memorysetup-profiler-editor-allocator-block-size=1048576"
+    "memorysetup-temp-allocator-size-main=4194304"
+    "memorysetup-job-temp-allocator-block-size=2097152"
+    "memorysetup-job-temp-allocator-block-size-background=1048576"
+    "memorysetup-job-temp-allocator-reduction-small-platforms=262144"
+    "memorysetup-allocator-temp-initial-block-size-main=262144"
+    "memorysetup-allocator-temp-initial-block-size-worker=262144"
+    "memorysetup-temp-allocator-size-background-worker=32768"
+    "memorysetup-temp-allocator-size-job-worker=262144"
+    "memorysetup-temp-allocator-size-preload-manager=262144"
+    "memorysetup-temp-allocator-size-nav-mesh-worker=65536"
+    "memorysetup-temp-allocator-size-audio-worker=65536"
+    "memorysetup-temp-allocator-size-cloud-worker=32768"
+    "memorysetup-temp-allocator-size-gfx=262144"
+{'room': 'living room & kitchen', 'movement': 'B2', 'state': 'Search open Door', 'description': 'Living room with brown leather sofa, window with white curtains, wooden ceiling, and closed door on left. Rule: Recognized room based on furniture layout matching living room characteristics.', 'door_position': 'left'}
+{'room': 'living room & kitchen', 'movement': 'B2', 'state': 'Search open Door', 'description': 'Kitchen area with refrigerator, table, chairs, and closed wooden door on right. No open door visible. Continuing left rotation to complete 360° scan (Rule 3).', 'door_position': 'not_visible'}
+{'room': 'living room & kitchen', 'movement': 'B2', 'state': 'Search open Door', 'description': 'Kitchen area with dining table, chairs, and counter with sink; no doors visible. Continuing left rotation scan per third priority rule (no door visible, completing 360° exploration).', 'door_position': 'not_visible'}
+{'room': 'living room & kitchen', 'movement': 'B1', 'state': 'Search open Door', 'description': 'Open doorway visible on left side leading to room with checkered floor; applying Rule 1 to rotate left and center the door', 'door_position': 'left'}
+{'room': 'living room & kitchen', 'movement': 'B2', 'state': 'Search open Door', 'description': 'Centered open door visible leading to room with checkered floor (likely bathroom, not goal room). Continuing left rotation to scan for other doors per third priority rule (no valid path found).', 'door_position': 'center'}
+{'room': 'living room & kitchen', 'movement': 'C1', 'state': 'Search open Door', 'description': 'Open doorway visible on right side leading to room with chair and window; applying Rule 1️⃣ to center door position', 'door_position': 'right'}
+{'room': 'living room & kitchen', 'movement': 'E', 'state': 'Oriented Towards Door', 'description': 'Open door centered in frame leading to room with chair and window (likely bedroom). Verified passage with floor continuity. Rule 2: Goal room (bedroom) is directly connected via topology.', 'door_position': 'center'}
+{'room': 'living room & kitchen', 'movement': 'A1', 'state': 'Oriented Towards Door', 'description': 'Target is bedroom. Ignoring bathroom door on right. Both left and right frames of target door visible, top frame visible. No occlusion detected. Moving forward per Fourth Priority rule.', 'door_position': 'center'}
+{'room': 'living room & kitchen', 'movement': 'D2', 'state': 'Oriented Towards Door', 'description': 'Target is bedroom. Left frame of the target door is occluded by a foreground wall (left side blocked by close-proximity wall). Correcting laterally with D2 to clear occlusion. Rule: CASE A (Occlusion).', 'door_position': 'center'}
+{'room': 'living room & kitchen', 'movement': 'D2', 'state': 'Oriented Towards Door', 'description': 'Target is bedroom. Left frame occluded by foreground wall; moving right to clear obstruction. Rule: CASE A (Occlusion).', 'door_position': 'center'}
+{'room': 'living room & kitchen', 'movement': 'D1', 'state': 'Oriented Towards Door', 'description': 'Target is bedroom. Ignoring bathroom door (checkered floor visible right). Left frame of target door visible, right frame occluded by central wall. Correcting laterally with D1 to reveal right frame. Rule: CASE A (Occlusion - Right frame blocked by foreground wall).', 'door_position': 'left'}
+{'room': 'living room & kitchen', 'movement': 'D2', 'state': 'Oriented Towards Door', 'description': 'Target is bedroom. Ignoring bathroom door. Left frame of target door occluded by foreground wall (left side), right frame visible. Correcting laterally with D2 per CASE A (Occlusion).', 'door_position': 'left'}
+{'room': 'living room & kitchen', 'movement': 'E', 'state': 'Search open Door', 'description': 'Target door to bedroom not visible; only bathroom door (checkered floor) visible. Bedroom is visible left of pillar but without door frames. Transitioning to Search open Door state due to loss of target door for 2+ steps.', 'door_position': 'not_visible'}
+Logs saved to experiments/qwen3_256B-mejoras7/spawn_-1_query_7_repeat_1.json
+Video saved to experiments/qwen3_256B-mejoras7/spawn_-1_query_7_repeat_1.mp4
+Video (back) saved to experiments/qwen3_256B-mejoras7/spawn_-1_query_7_repeat_1_back.mp4
+Experiment: qwen3_256B-mejoras7 | Spawn: -1 | Query: 8 | Repeat: 1
+I0000 00:00:1771675251.728369   10666 fork_posix.cc:71] Other threads are currently calling into gRPC, skipping fork() handlers
+[UnityMemory] Configuration Parameters - Can be set up in boot.config
+    "memorysetup-bucket-allocator-granularity=16"
+    "memorysetup-bucket-allocator-bucket-count=8"
+    "memorysetup-bucket-allocator-block-size=4194304"
+    "memorysetup-bucket-allocator-block-count=1"
+    "memorysetup-main-allocator-block-size=16777216"
+    "memorysetup-thread-allocator-block-size=16777216"
+    "memorysetup-gfx-main-allocator-block-size=16777216"
+    "memorysetup-gfx-thread-allocator-block-size=16777216"
+    "memorysetup-cache-allocator-block-size=4194304"
+    "memorysetup-typetree-allocator-block-size=2097152"
+    "memorysetup-profiler-bucket-allocator-granularity=16"
+    "memorysetup-profiler-bucket-allocator-bucket-count=8"
+    "memorysetup-profiler-bucket-allocator-block-size=4194304"
+    "memorysetup-profiler-bucket-allocator-block-count=1"
+    "memorysetup-profiler-allocator-block-size=16777216"
+    "memorysetup-profiler-editor-allocator-block-size=1048576"
+    "memorysetup-temp-allocator-size-main=4194304"
+    "memorysetup-job-temp-allocator-block-size=2097152"
+    "memorysetup-job-temp-allocator-block-size-background=1048576"
+    "memorysetup-job-temp-allocator-reduction-small-platforms=262144"
+    "memorysetup-allocator-temp-initial-block-size-main=262144"
+    "memorysetup-allocator-temp-initial-block-size-worker=262144"
+    "memorysetup-temp-allocator-size-background-worker=32768"
+    "memorysetup-temp-allocator-size-job-worker=262144"
+    "memorysetup-temp-allocator-size-preload-manager=262144"
+    "memorysetup-temp-allocator-size-nav-mesh-worker=65536"
+    "memorysetup-temp-allocator-size-audio-worker=65536"
+    "memorysetup-temp-allocator-size-cloud-worker=32768"
+    "memorysetup-temp-allocator-size-gfx=262144"
+{'room': 'living room & kitchen', 'movement': 'C3', 'state': 'Search open Door', 'description': 'Living room with brown leather sofa, window with white curtains, wooden ceiling, and closed wooden door on left. Rule: Visual cues (sofa, window) indicate living room.', 'door_position': 'left'}
+{'room': 'living room & kitchen', 'movement': 'C2', 'state': 'Search open Door', 'description': 'Plain wall with TV on wooden stand; no door visible. Rotating right 45° to continue 360° scan (third priority rule: no door visible, continuing exploration with preferred 45° rotation)', 'door_position': 'not_visible'}
+{'room': 'living room & kitchen', 'movement': 'C2', 'state': 'Search open Door', 'description': 'Brick fireplace and gray walls visible; no open door detected. Continuing right rotation (C2) per Third Priority rule for systematic exploration since door_position is not_visible.', 'door_position': 'not_visible'}
+{'room': 'living room & kitchen', 'movement': 'C1', 'state': 'Search open Door', 'description': 'Visible bathroom doorway with checkered floor on the right side of the frame; applying Rule 1️⃣ to rotate right and center the door', 'door_position': 'right'}
+{'room': 'living room & kitchen', 'movement': 'C1', 'state': 'Search open Door', 'description': 'Two open doorways visible: left leads to room with chair/window (likely bedroom), right shows checkered floor (possible bathroom). Not confident right doorway is bathroom. Rotating right to center right doorway (rule 1).', 'door_position': 'right'}
+{'room': 'living room & kitchen', 'movement': 'E', 'state': 'Oriented Towards Door', 'description': 'Open door centered in frame leading to room with checkered floor (bathroom). Rule 2️⃣: Visible open door to goal-connected room (bathroom is directly connected in topology).', 'door_position': 'center'}
+{'room': 'living room & kitchen', 'movement': 'B1', 'state': 'Oriented Towards Door', 'description': 'Target is bathroom. Ignoring closed double doors (likely bedroom) on right. Left frame visible: Yes, Right frame visible: Yes. Doorway is left of center; rotating left to align per alignment rule.', 'door_position': 'left'}
+{'room': 'living room & kitchen', 'movement': 'C1', 'state': 'Oriented Towards Door', 'description': 'Target is bathroom. Ignoring bedroom door. Left frame visible: Yes, Right frame visible: Yes. Top of frame visible. Door on right. Rotating right per alignment rule (third priority).', 'door_position': 'right'}
+{'room': 'living room & kitchen', 'movement': 'A1', 'state': 'Oriented Towards Door', 'description': 'Bathroom doorway centered with both frames visible. Last two movements (B1, C1) indicate oscillation; moving forward to break loop per anti-oscillation rule. Ignoring left open door (bedroom) and closed doors on right. Left frame visible: Yes, Right frame visible: Yes.', 'door_position': 'center'}
+{'room': 'living room & kitchen', 'movement': 'B1', 'state': 'Oriented Towards Door', 'description': 'Target is bathroom. Ignoring wardrobe on right. Left frame visible: Yes, Right frame visible: Yes. Door is significantly off-center to the left, rotating left to center (Rule 3: Alignment & Centering).', 'door_position': 'left'}
+{'room': 'living room & kitchen', 'movement': 'D2', 'state': 'Oriented Towards Door', 'description': 'Target is bathroom. Ignoring bedroom door on left. Left frame of target door occluded by central wall (closer foreground). Correcting laterally with D2 per CASE A occlusion rule.', 'door_position': 'right'}
+{'room': 'living room & kitchen', 'movement': 'A1', 'state': 'Oriented Towards Door', 'description': 'Target is bathroom. Ignoring bedroom door (left). Both left and right door frames visible and centered. Moving forward per Priority 4 (Final Approach).', 'door_position': 'center'}
+{'room': 'living room & kitchen', 'movement': 'A1', 'state': 'Oriented Towards Door', 'description': 'Target is bathroom. Left frame visible: Yes, Right frame visible: Yes. No occlusion detected. Following Fourth Priority: Final Approach rule - moving forward to approach centered doorway.', 'door_position': 'center'}
+{'room': 'living room & kitchen', 'movement': 'A1', 'state': 'Oriented Towards Door', 'description': 'Target is bathroom. Only one doorway visible (to bathroom). Both left and right door frames visible and aligned at same height. No foreground occlusion. Doorway centered. Moving forward per Final Approach rule (Priority 4).', 'door_position': 'center'}
+{'room': 'living room & kitchen', 'movement': 'A1', 'state': 'Oriented Towards Door', 'description': 'Target is bathroom. Both left and right door frames visible and centered with top frame visible. No occlusion detected - walls are part of door structure. Moving forward to approach threshold. Rule: Final Approach (Fourth Priority).', 'door_position': 'center'}
+{'room': 'living room & kitchen', 'movement': 'D2', 'state': 'Oriented Towards Door', 'description': 'Target is bathroom. Left frame occluded by foreground wall (closer than door interior), right frame visible. Correcting laterally with D2 to reveal left frame. Rule: CASE A (Occlusion - Lateral Move).', 'door_position': 'right'}
+{'room': 'living room & kitchen', 'movement': 'B1', 'state': 'Oriented Towards Door', 'description': 'Target is bathroom. Only one doorway visible. Left frame visible: Yes, Right frame visible: Yes. Doorway is significantly off-center to the left (centered at ~25% image width), so rotating left (B1) to center per alignment rule 3.', 'door_position': 'left'}
+{'room': 'living room & kitchen', 'movement': 'A1', 'state': 'Oriented Towards Door', 'description': 'Target is bathroom. Doorway is centered with both frames visible (left frame: yes, right frame: yes). Moving forward (A1) to approach the bathroom door (rule 4).', 'door_position': 'center'}
+{'room': 'living room & kitchen', 'movement': 'A1', 'state': 'Oriented Towards Door', 'description': 'Target is bathroom. Both left and right door frames visible and centered. No occlusion detected. Moving forward to approach door (Rule 4: Final Approach).', 'door_position': 'center'}
+{'room': 'living room & kitchen', 'movement': 'C1', 'state': 'Oriented Towards Door', 'description': 'Target is bathroom. The bathroom door is visible on the right but not fully framed (left frame missing). Rotating right to center the doorway and reveal both frames. Rule: Alignment & Centering (priority 3).', 'door_position': 'right'}
+{'room': 'living room & kitchen', 'movement': 'D1', 'state': 'Oriented Towards Door', 'description': 'Target is bathroom. Ignoring other doors. Left frame visible: Yes, Right frame visible: No (occluded by foreground wall). Correcting laterally with D1. Rule: Occlusion (Right occluded -> move left).', 'door_position': 'left'}
+{'room': 'living room & kitchen', 'movement': 'D2', 'state': 'Oriented Towards Door', 'description': 'A doorway is visible on the right, partially occluded by a close left wall. Left frame visible: No, Right frame visible: Yes. Target is bathroom. Correcting lateral occlusion with D2 (Rule: CASE A).', 'door_position': 'right'}
+{'room': 'living room & kitchen', 'movement': 'D1', 'state': 'Oriented Towards Door', 'description': 'Target is bathroom. Left frame visible: Yes, Right frame visible: No (occluded by foreground wall on right). Correcting laterally with D1 to reveal right frame. (Occlusion Rule: CASE A)', 'door_position': 'right'}
+{'room': 'living room & kitchen', 'movement': 'C1', 'state': 'Oriented Towards Door', 'description': 'Target is bathroom. Door positioned right. Left frame visible: Yes, Right frame visible: Yes. Correcting alignment with C1.', 'door_position': 'right'}
+{'room': 'living room & kitchen', 'movement': 'D1', 'state': 'Oriented Towards Door', 'description': 'Target is bathroom. Left frame visible: Yes, Right frame visible: No (occluded by foreground wall on right). Correcting laterally with D1 to reveal right frame. Rule: Second Priority (Occlusion).', 'door_position': 'left'}
+{'room': 'living room & kitchen', 'movement': 'D1', 'state': 'Oriented Towards Door', 'description': 'Target is bathroom. Left frame visible: Yes, Right frame visible: No (occluded by foreground wall on right). Correcting laterally with D1. Rule: Occlusion (Right occluded).', 'door_position': 'left'}
+Collision detected! Ending simulation.
+Logs saved to experiments/qwen3_256B-mejoras7/spawn_-1_query_8_repeat_1.json
+Video saved to experiments/qwen3_256B-mejoras7/spawn_-1_query_8_repeat_1.mp4
+Video (back) saved to experiments/qwen3_256B-mejoras7/spawn_-1_query_8_repeat_1_back.mp4
+Experiment: qwen3_256B-mejoras7 | Spawn: -1 | Query: 9 | Repeat: 1
+I0000 00:00:1771677210.664505   10666 fork_posix.cc:71] Other threads are currently calling into gRPC, skipping fork() handlers
+[UnityMemory] Configuration Parameters - Can be set up in boot.config
+    "memorysetup-bucket-allocator-granularity=16"
+    "memorysetup-bucket-allocator-bucket-count=8"
+    "memorysetup-bucket-allocator-block-size=4194304"
+    "memorysetup-bucket-allocator-block-count=1"
+    "memorysetup-main-allocator-block-size=16777216"
+    "memorysetup-thread-allocator-block-size=16777216"
+    "memorysetup-gfx-main-allocator-block-size=16777216"
+    "memorysetup-gfx-thread-allocator-block-size=16777216"
+    "memorysetup-cache-allocator-block-size=4194304"
+    "memorysetup-typetree-allocator-block-size=2097152"
+    "memorysetup-profiler-bucket-allocator-granularity=16"
+    "memorysetup-profiler-bucket-allocator-bucket-count=8"
+    "memorysetup-profiler-bucket-allocator-block-size=4194304"
+    "memorysetup-profiler-bucket-allocator-block-count=1"
+    "memorysetup-profiler-allocator-block-size=16777216"
+    "memorysetup-profiler-editor-allocator-block-size=1048576"
+    "memorysetup-temp-allocator-size-main=4194304"
+    "memorysetup-job-temp-allocator-block-size=2097152"
+    "memorysetup-job-temp-allocator-block-size-background=1048576"
+    "memorysetup-job-temp-allocator-reduction-small-platforms=262144"
+    "memorysetup-allocator-temp-initial-block-size-main=262144"
+    "memorysetup-allocator-temp-initial-block-size-worker=262144"
+    "memorysetup-temp-allocator-size-background-worker=32768"
+    "memorysetup-temp-allocator-size-job-worker=262144"
+    "memorysetup-temp-allocator-size-preload-manager=262144"
+    "memorysetup-temp-allocator-size-nav-mesh-worker=65536"
+    "memorysetup-temp-allocator-size-audio-worker=65536"
+    "memorysetup-temp-allocator-size-cloud-worker=32768"
+    "memorysetup-temp-allocator-size-gfx=262144"
+{'room': 'living room & kitchen', 'movement': 'C1', 'state': 'Search open Door', 'description': 'Living room with leather sofa, large window, and closed wooden door on left; identified as living room & kitchen per topology connections. Transitioning to search for bathroom access.', 'door_position': 'left'}
+{'room': 'living room & kitchen', 'movement': 'C2', 'state': 'Search open Door', 'description': 'Living room with sofa, windows, and wooden ceiling; no door visible. Continuing right rotation (C2) to complete 360° scan per Rule 3 (no door visible, previous rotation was right, prefer 45° for efficiency)', 'door_position': 'not_visible'}
+{'room': 'living room & kitchen', 'movement': 'C2', 'state': 'Search open Door', 'description': 'No door visible; continuing right rotation to complete room scan (rule 3). Current view shows TV, window with curtains, and gray wall.', 'door_position': 'not_visible'}
+{'room': 'living room & kitchen', 'movement': 'C2', 'state': 'Search open Door', 'description': 'Plain gray wall with brick accent on right; no door visible. Continuing right rotation (C2) per 3rd priority rule for 360° scan completion.', 'door_position': 'not_visible'}
+{'room': 'living room & kitchen', 'movement': 'C1', 'state': 'Search open Door', 'description': 'Open doorway visible on right side leading to room with window and small table; door not centered (Rule 1️⃣: rotate to center visible door)', 'door_position': 'right'}
+{'room': 'living room & kitchen', 'movement': 'C1', 'state': 'Search open Door', 'description': 'Open doorway visible on right side leading to room with chair and window; applying Rule 1️⃣ to rotate right and center door position', 'door_position': 'right'}
+{'room': 'living room & kitchen', 'movement': 'C1', 'state': 'Search open Door', 'description': 'Bathroom visible through right doorway (checkered floor), not centered; rotating right to center per Rule 1', 'door_position': 'right'}
+{'room': 'living room & kitchen', 'movement': 'E', 'state': 'Oriented Towards Door', 'description': 'Bathroom visible through right doorway with checkered floor (confirmed goal room via topology). Rule 2: Open door leads to goal room (bathroom), so transition to Oriented Towards Door.', 'door_position': 'right'}
+{'room': 'living room & kitchen', 'movement': 'C1', 'state': 'Oriented Towards Door', 'description': 'Target is bathroom. Ignoring bedroom door (left). Both bathroom door frames visible but off-center to right. Correcting with C1 per alignment rule 3. No occlusion detected.', 'door_position': 'right'}
+{'room': 'living room & kitchen', 'movement': 'A1', 'state': 'Oriented Towards Door', 'description': 'Target is bathroom. Ignoring closed doors on right. Left frame visible: Yes, Right frame visible: Yes. No occlusion detected. Doorway centered with both frames meeting at same height. Moving forward to approach. Rule: Final Approach.', 'door_position': 'center'}
+{'room': 'living room & kitchen', 'movement': 'B1', 'state': 'Oriented Towards Door', 'description': 'Target is bathroom. Ignoring closed door on left. Left frame visible: Yes, Right frame visible: Yes. Top of frame visible. Door is significantly off-center (left side), rotating left to center (Third Priority: Alignment & Centering).', 'door_position': 'left'}
+{'room': 'living room & kitchen', 'movement': 'C1', 'state': 'Oriented Towards Door', 'description': 'Target is bathroom. Ignoring bedroom door (left side with bed visible). Left frame visible: Yes, Right frame visible: Yes. Door is significantly off-center to the right. Rotating right to center target doorway (Rule 3: Alignment & Centering).', 'door_position': 'right'}
+{'room': 'living room & kitchen', 'movement': 'A1', 'state': 'Oriented Towards Door', 'description': 'Target is bathroom. Ignoring closed doors on right. Last two movements (B1, C1) indicate oscillation; breaking loop with A1. Left frame visible: Yes, Right frame visible: Yes. Door on left.', 'door_position': 'left'}
+{'room': 'living room & kitchen', 'movement': 'B1', 'state': 'Oriented Towards Door', 'description': 'Target is bathroom. Ignoring cabinet on the right. Left frame visible: Yes, Right frame visible: Yes. Target door is significantly off-center to the left. Rotating left (B1) to center the bathroom doorway. Rule: Third Priority (Alignment & Centering).', 'door_position': 'left'}
+{'room': 'living room & kitchen', 'movement': 'D2', 'state': 'Oriented Towards Door', 'description': 'Target is bathroom. Left frame of the target door is occluded by a foreground pillar (closer than door interior), right frame visible. Moving right to reveal left frame. Rule: Occlusion check (CASE A).', 'door_position': 'right'}
+{'room': 'living room & kitchen', 'movement': 'D2', 'state': 'Oriented Towards Door', 'description': 'The robot is in the living room & kitchen facing a doorway with checkered flooring beyond. Left frame of the doorway is occluded by a foreground pillar (closer than door interior), while right frame is visible. Target is bathroom. Moving right to clear occlusion (Rule: Occlusion on left -> D2).', 'door_position': 'center'}
+{'room': 'living room & kitchen', 'movement': 'B1', 'state': 'Oriented Towards Door', 'description': 'Target is bathroom. Ignoring closed white door on right. Left frame visible: Yes, Right frame visible: Yes. Doorway is significantly off-center to the left, rotating left (B1) to center. Rule: Alignment & Centering.', 'door_position': 'left'}
+{'room': 'living room & kitchen', 'movement': 'A1', 'state': 'Oriented Towards Door', 'description': 'Target is bathroom. Ignoring bedroom door. Left frame visible: Yes, Right frame visible: Yes. No occlusion, both frames fully visible and centered. Moving forward to approach. Rule: Fourth Priority (Final Approach).', 'door_position': 'center'}
+{'room': 'living room & kitchen', 'movement': 'A1', 'state': 'Oriented Towards Door', 'description': 'Target is bathroom. Ignoring bedroom door on left. Left frame visible: Yes, Right frame visible: Yes. Door centered with clear path. Moving forward per Final Approach rule (Fourth Priority).', 'door_position': 'center'}
+{'room': 'living room & kitchen', 'movement': 'A1', 'state': 'Oriented Towards Door', 'description': 'Target is bathroom. Ignoring bedroom door (not visible). Left frame visible: Yes, Right frame visible: Yes. Top frame visible. No occlusion. Doorway centered with clear passage to checkered-floor room. Moving forward to approach threshold. Rule: Fourth Priority (Final Approach).', 'door_position': 'center'}
+{'room': 'living room & kitchen', 'movement': 'A1', 'state': 'Oriented Towards Door', 'description': 'Centered doorway to bathroom with both left and right frames visible (left: yes, right: yes). No foreground occlusion. Target is bathroom. Moving forward per fourth priority rule as doorway is centered and unobstructed.', 'door_position': 'center'}
+{'room': 'living room & kitchen', 'movement': 'A1', 'state': 'Go Through Door', 'description': 'Target is bathroom. Both left and right door frames visible at same height. Door centered with checkered floor visible beyond. No occlusion detected. Rule: Final Approach.', 'door_position': 'center'}
+{'room': 'living room & kitchen', 'movement': 'A1', 'state': 'Oriented Towards Door', 'description': 'Door visible on the right side, not centered; policy requires realignment before proceeding (rule: door must be centered for A1)', 'door_position': 'right'}
+{'room': 'living room & kitchen', 'movement': 'C1', 'state': 'Oriented Towards Door', 'description': 'Target is bathroom. Left frame visible: No, Right frame visible: No. The hallway is open but the target door is not in view. Previous lateral movements (D2) suggest the door may be to the right. Rotating right to reacquire the door. Rule: Door not visible, attempting rotation to find target.', 'door_position': 'not_visible'}
+{'room': 'living room & kitchen', 'movement': 'D2', 'state': 'Oriented Towards Door', 'description': 'Target is bathroom. Left frame occluded by foreground wall; correcting laterally with D2. Rule: Occlusion check (CASE A).', 'door_position': 'right'}
+{'room': 'living room & kitchen', 'movement': 'B1', 'state': 'Oriented Towards Door', 'description': 'The robot is facing the bathroom door. Left frame is out of frame (left edge of image), right frame visible. Rotating left to bring left frame into view. Rule: CASE B (Out of Frame). Target is bathroom. Ignoring no other doors.', 'door_position': 'center'}
+{'room': 'living room & kitchen', 'movement': 'A1', 'state': 'Oriented Towards Door', 'description': 'Bathroom visible through centered doorway with blue walls, checkered floor, and towel. Left frame visible: Yes, Right frame visible: Yes. No occlusion detected. Moving forward per Fourth Priority (Final Approach) as doorway is centered and frames fully visible.', 'door_position': 'center'}
+{'room': 'living room & kitchen', 'movement': 'B1', 'state': 'Oriented Towards Door', 'description': 'Target is bathroom. Left frame of door out of frame (not visible due to image boundary), right frame visible. Correcting with B1 to bring left frame into view. Rule: CASE B (Out of Frame).', 'door_position': 'right'}
+{'room': 'living room & kitchen', 'movement': 'C1', 'state': 'Oriented Towards Door', 'description': 'Target is bathroom. The target door is not visible. Previous rotation (B1) turned away from the door. Rotating right (C1) to recover. Anti-oscillation rule not triggered (last two movements: A1, B1).', 'door_position': 'not_visible'}
+{'room': 'living room & kitchen', 'movement': 'A1', 'state': 'Oriented Towards Door', 'description': 'The scene shows a room with gray walls, checkered floor, and a towel hanging on the left wall. A door to the bathroom is visible on the right edge of the frame. Anti-oscillation rule triggered (last two moves: B1, C1), moving forward to break rotation loop. Target is bathroom. Left frame of target door is out of frame, but oscillation prevention takes priority.', 'door_position': 'right'}
+{'room': 'living room & kitchen', 'movement': 'B1', 'state': 'Oriented Towards Door', 'description': 'No door visible in current frame. Target door (bathroom) lost for 1 step; rotating left to reacquire per state transition rule (requires 2+ steps lost to switch states).', 'door_position': 'not_visible'}
+{'room': 'living room & kitchen', 'movement': 'C1', 'state': 'Oriented Towards Door', 'description': 'Bathroom interior visible with towel rack, checkered floor, and gray walls. Target door to bathroom is not visible (first step without door). Rotating right to search for the doorway. Target is bathroom, but current room estimate remains living room & kitchen per state rules.', 'door_position': 'not_visible'}
+{'room': 'living room & kitchen', 'movement': 'A1', 'state': 'Oriented Towards Door', 'description': 'The robot is in the living room & kitchen facing a partially visible door to the bathroom. The left frame of the target door is out of frame while the right frame is visible on the right side. Due to anti-oscillation rule (last two moves: B1 and C1), moving forward to break rotation loop. Target is bathroom.', 'door_position': 'right'}
+{'room': 'living room & kitchen', 'movement': 'B1', 'state': 'Search open Door', 'description': 'The current scene shows a bathroom interior with gray tiled walls, checkered floor, and a towel rack, but no door is visible. Target door (to bathroom) is lost after forward movement. Transitioning to Search open Door state per rule: target door completely lost from view. Rotating left to scan for doorway.', 'door_position': 'not_visible'}
+{'room': 'living room & kitchen', 'movement': 'B1', 'state': 'Search open Door', 'description': 'Gray-walled room with checkered floor and towel rack visible; no door in view. Continuing left rotation to complete systematic scan (Third Priority rule).', 'door_position': 'not_visible'}
+{'room': 'living room & kitchen', 'movement': 'B1', 'state': 'Search open Door', 'description': 'No open door visible; gray wall with light switch and towel, tiled floor corner. Continuing left rotation (B1) to complete 360° scan per third priority rule (no door visible) and previous rotation consistency.', 'door_position': 'not_visible'}
+{'room': 'living room & kitchen', 'movement': 'B2', 'state': 'Search open Door', 'description': 'Gray wall with light switch visible; no door detected. Continuing 360° exploration per Third Priority rule (no door visible, previous rotation was left, using 45° rotation for efficiency)', 'door_position': 'not_visible'}
+{'room': 'living room & kitchen', 'movement': 'B2', 'state': 'Search open Door', 'description': 'Gray wall texture with vertical seam visible; no open door detected. Continuing left rotation (B2) per Third Priority rule as previous movement was rotation and full 360° scan not completed.', 'door_position': 'not_visible'}
+{'room': 'living room & kitchen', 'movement': 'B2', 'state': 'Search open Door', 'description': 'Gray wall dominates right side; partial living room view with couch and window visible on left. No open door detected. Continuing left rotation to complete 360° scan (Third Priority Rule).', 'door_position': 'not_visible'}
+{'room': 'living room & kitchen', 'movement': 'B2', 'state': 'Search open Door', 'description': 'Living room/kitchen area with closed wooden door center, kitchen appliances left, sofa right. No open doors visible. Continuing left rotation to complete room scan (Rule 3).', 'door_position': 'not_visible'}
+{'room': 'living room & kitchen', 'movement': 'B2', 'state': 'Search open Door', 'description': 'Kitchen area with white cabinets, patterned tile backsplash, and wooden ceiling. No open door visible; continuing systematic rotation per Third Priority rule (3️⃣) to complete 360° scan.', 'door_position': 'not_visible'}
+{'room': 'living room & kitchen', 'movement': 'B2', 'state': 'Search open Door', 'description': 'White wall and cabinet visible (not an open door passage). Continuing left rotation to complete 360° scan per rule 3 (no door visible, previous rotation was B2)', 'door_position': 'not_visible'}
+{'room': 'living room & kitchen', 'movement': 'E', 'state': 'Oriented Towards Door', 'description': 'Open doorway on the left reveals a bathroom with tiled walls and floor. Rule 2: goal room (bathroom) identified beyond door.', 'door_position': 'left'}
+^[[A^[[B{'room': 'living room & kitchen', 'movement': 'D2', 'state': 'Oriented Towards Door', 'description': 'Target is bathroom. No other doors visible. Left frame visible: Yes, Right frame visible: No. The right frame is occluded by the door panel (foreground surface closer than bathroom interior). Correcting laterally with D2 to reveal right frame.', 'door_position': 'left'}

@@ -1,0 +1,3 @@
+lógida del movimiento lateral en state 7
+
+360 en search objet reafirmar

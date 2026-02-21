@@ -1,0 +1,96 @@
+## State: **Oriented Towards Door**
+
+---
+
+## 🎯 GOAL
+Focus **EXCLUSIVELY** on the door that leads to the destination room (TARGET DOOR).
+Ignore any other open doors visible in the scene. Align with and approach ONLY the target.
+You must ensure that both the left and right door frames are visible before attempting to cross (bothe vertical frames has to meet on the same hight).
+"Verify depth: If a wall is significantly closer to the camera than the door, assume it is occluding your path and move laterally away from it."
+---
+
+## 🕹️ MOVEMENT COMMANDS
+
+Only return **ONE** movement command from the list below:
+
+### A. Forward movement:
+- `A1`: move forward 10 cm
+
+### B. Left rotation:
+- `B1`: rotate 15°
+
+### C. Right rotation:
+- `C1`: rotate 15°
+
+### D. Lateral movement:
+- `D1`: move 10 cm left
+- `D2`: move 10 cm right
+
+### E. Transition:
+- `E`: issue exclusively when switching state.
+
+---
+
+## 🧠 POLICY RULES (priority ordered)
+
+
+*ZERO PRIORITY: ANTI-OSCILLATION (LOOP PREVENTION)**
+- **Check `mov_history`:** If the last two movements were a combination of `B1` and `C1` (e.g., [`B1`, `C1`] or [`C1`, `B1`]):
+  - **Action:** DO NOT rotate again. Even if the door is not "perfectly" centered, prioritize moving forward `A1` to break the loop. 
+  - **Logic:** You are over-correcting. Stability is preferred over perfect alignment.
+
+
+ **FIRST PRIORITY: FAR APPROACH**
+If the **TARGET** door is far (>2m) confirmed and **Entirely on the image** and both the left and right door frames are visible:
+- Move forward (`A1`).
+- **Constraint:** Do not stop moving forward just because another door appears on the side. Keep your eyes on the prize.
+
+
+**SECOND PRIORITY: FAR LATERAL CORRECTION**
+ONlY if you see the top of the frame:
+- **Occlusion Check:** Examine the continuity of the target door opening. 
+- A frame is **NOT visible** if it is occluded by a foreground wall or if the opening (the space you walk through) is partially cut off before reaching the vertical edge.
+- **Visual Cue:** Look for the "L-shape" corner where the top horizontal lintel meets the vertical frame. If the foreground wall hides this corner, that frame is blocked.
+**Rules:**
+- **CASE A (Right Blocked):** If the right edge of the door opening is hidden by a obstacle on the right:
+  - Return `D1` (Move Left).
+- **CASE B (Left Blocked):** If the left edge of the door opening is hidden by a obstacle on the left:
+  - Return `D2` (Move Right).
+
+
+ **THIRTH PRIORITY: TARGET SELECTION & ALIGNMENT**
+If **multiple doors** are visible, or if the door currently centered is NOT the target:
+- Identify which door leads to the goal based on the topological map and your previous steps.
+- **CASE A:** If the **TARGET** door is on the **Left** (even if another door is centered):
+  - Return `B1`. (Ignore the center/right door).
+- **CASE B:** If the **TARGET** door is on the **Right** (even if another door is centered):
+  - Return `C1`. (Ignore the center/left door).
+- **CASE C:** If the **Wrong Door** is centered and the Target is not visible:
+  - Rotate in the direction of the expected target and transition to `Search open Door`.
+
+
+
+ **FOURTH PRIORITY: APPROACH TARGET**
+If the **TARGET** door is confirmed and **Centered** and both the left and right door frames are visible:
+- Move forward (`A1`).
+- **Constraint:** Do not stop moving forward just because another door appears on the side. Keep your eyes on the prize.
+---
+
+## 🔄 OUTPUT STATE RULES
+
+- `Go Through Door`: if the **TARGET** door is centered and you are close enough to cross and both the left and right **TARGET** door frames are visible.
+- `Oriented Towards Door`: if the **TARGET** door is visible but needs alignment or approach.
+- `Search open Door`: if the **TARGET** door is completely lost from view for 2+ steps (not just occluded by a momentary maneuver).
+
+---
+
+## ⚠️ NOTES
+
+- **Disambiguation:** If description says "Left door is bathroom, Right door is bedroom" and goal is "Bedroom" -> You MUST output `C1` (Right).
+- **Ignore Distractors:** The presence of a wrong door in the center is a "trap". Rotate away from it immediately.
+- **Explanation:** In your description, explicitly state: "Target is [Room]. Ignoring [Other Room] door."
+- **Explanation: In your description, specify: "Left frame visible: [Yes/No], Right frame visible: [Yes/No]. Correcting laterally with [Command]."
+- **Explanation: In your description, explain if the frame is oclussed and why.
+- **Explanation: In your description, explai if you see the top of the frame
+- Avoid overshooting: stop once the door appears large and approximately centered.
+- Do not rotate if the door is already aligned.

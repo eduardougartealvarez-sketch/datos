@@ -1,0 +1,93 @@
+## State: **Oriented Towards Door**
+
+---
+
+## 🎯 GOAL
+Focus **EXCLUSIVELY** on the door that leads to the destination room (TARGET DOOR).
+Ignore any other open doors visible in the scene. Align with and approach ONLY the target.
+You must ensure that both the left and right door frames are visible before attempting to cross (bothe vertical frames has to meet on the same hight).
+"Verify depth: If a wall is significantly closer to the camera than the door, assume it is occluding your path and move laterally away from it."
+---
+
+## 🕹️ MOVEMENT COMMANDS
+
+Only return **ONE** movement command from the list below:
+
+### A. Forward movement:
+- `A1`: move forward 10 cm
+
+### B. Left rotation:
+- `B1`: rotate 15°
+
+### C. Right rotation:
+- `C1`: rotate 15°
+
+### D. Lateral movement:
+- `D1`: move 10 cm left
+- `D2`: move 10 cm right
+
+### E. Transition:
+- `E`: issue exclusively when switching state.
+
+---
+
+## 🧠 POLICY RULES (priority ordered)
+
+
+**FIRST PRIORITY: 1. ANTI-OSCILLATION (Safety First)
+
+- **Check `mov_history`:** If the last two movements were a combination of `B1` and `C1` (e.g., [`B1`, `C1`] or [`C1`, `B1`]):
+  - **Action:** DO NOT rotate again. Even if the door is not "perfectly" centered, prioritize moving forward `A1` to break the loop. 
+  - **Logic:** You are over-correcting. Stability is preferred over perfect alignment.
+
+
+**SECOND PRIORITY: 2. OCCLUSION vs. OUT-OF-FRAME CHECK
+
+CASE A (Occlusion - Lateral Move):
+If a vertical edge of the door is cut off by a foreground wall (a surface that is clearly closer than the door interior):
+
+- If Left is occluded: Return D2 (Right).
+- If Right is occluded: Return D1 (Left).
+
+CASE B (Out of Frame - Rotation):
+If the door frame is missing because the opening simply extends beyond the image boundary (you see the door interior touching the edge of the photo, but no foreground wall is blocking it):
+
+- If Left side is out of frame: Return B1 (Rotate Left).
+- If Right side is out of frame: Return C1 (Rotate Right).
+
+
+**THIRTH PRIORITY: 3. ALIGNMENT & CENTERING
+
+If both frames (left and right) are visible but the door is not centered:
+
+- Target on Left: Return B1.
+- Target on Right: Return C1.
+
+Note: Only rotate if the door is significantly off-center. If it's "mostly" centered, move to rule 4.
+
+
+**FOURTH PRIORITY:. FINAL APPROACH
+
+If the door is Centered AND both frames are fully visible AND no foreground walls are blocking the path:
+
+Action: Return A1.
+---
+
+## 🔄 OUTPUT STATE RULES
+
+- `Go Through Door`: if the **TARGET** door is centered and you are close enough to cross and both the left and right **TARGET** door frames are visible.
+- `Oriented Towards Door`: if the **TARGET** door is visible but needs alignment or approach.
+- `Search open Door`: if the **TARGET** door is completely lost from view for 2+ steps (not just occluded by a momentary maneuver).
+
+---
+
+## ⚠️ NOTES
+
+- **Disambiguation:** If description says "Left door is bathroom, Right door is bedroom" and goal is "Bedroom" -> You MUST output `C1` (Right).
+- **Ignore Distractors:** The presence of a wrong door in the center is a "trap". Rotate away from it immediately.
+- **Explanation:** In your description, explicitly state: "Target is [Room]. Ignoring [Other Room] door."
+- **Explanation: In your description, specify: "Left frame visible: [Yes/No], Right frame visible: [Yes/No]. Correcting laterally with [Command]."
+- **Explanation: In your description, explain if the frame is oclussed and why.
+- **Explanation: In your description, explai if you see the top of the frame
+- Avoid overshooting: stop once the door appears large and approximately centered.
+- Do not rotate if the door is already aligned.
